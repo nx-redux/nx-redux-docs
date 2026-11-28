@@ -242,7 +242,9 @@ folder, a zip or RetroArch.
   (`PSX`) needs a real one; see [PlayStation](playstation.md).
 - Wii and GameCube need no BIOS.
 - Wii U needs no BIOS. Encrypted discs (`.wud`, `.wux`) need their disc
-  key in `Bios/WIIU/keys.txt`; see [Disc keys](wii-u.md#disc-keys).
+  key in `Bios/WIIU/keys.txt`; see [Disc keys](wii-u.md#disc-keys). The
+  console's Mii resources and fonts are optional; see
+  [System files](wii-u.md#system-files).
 - If a BIOS is missing, the game doesn't start and the app names the file it
   needs.
 
