@@ -25,6 +25,7 @@ row to type a new one, up to 10 characters, with the
 | Nintendo DS | The console's nickname, which games show in [local wireless](local-wireless.md) play |
 | Nintendo 3DS | The console's profile name, and the name of its own Mii, which games such as Mario Kart 7 show |
 | PSP | The name the other players see in ad hoc play |
+| Nintendo Wii U | The name of the console account the games run as, which games ask for, such as Wind Waker HD's file name |
 
 ??? info "More detail"
     - It applies from the next game you start.

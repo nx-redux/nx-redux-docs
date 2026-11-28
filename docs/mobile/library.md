@@ -201,6 +201,9 @@ why. `A` or `B` on **Done** goes back to Library.
       same PS2 BIOS under another name counts as already there.
     - Arcade BIOS sets (`neogeo.zip`, `naomi.zip` and others) are matched by
       name at any size, since their size changes between romset versions.
+    - The Wii U's [system files](emulators/wii-u.md#system-files) (Mii
+      resources and fonts) are matched by name alone, and imported as **not
+      verified**.
     - Not imported: game data (Doom IWADs, Stella samples), Dolphin's
       GameCube IPL, and an emulator's own data files (Dreamcast's
       `dc_nvmem.bin`, PS2's memory card files).

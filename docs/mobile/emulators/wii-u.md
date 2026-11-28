@@ -8,7 +8,7 @@ the GamePad as two screens, the way it lays out the
 | --- | --- |
 | Folder | `Roms/Nintendo Wii U (WIIU)/` |
 | Saves | `Saves/WIIU/Cemu/mlc01/` (the Wii U's own storage) |
-| BIOS | Not needed. Encrypted discs (`wud`, `wux`) need their [disc key](#disc-keys) |
+| BIOS | Not needed. Encrypted discs (`wud`, `wux`) need their [disc key](#disc-keys). Optional: the console's [system files](#system-files) |
 | [File types](index.md) | `wua` (recommended), `wud` `wux`, `rpx` |
 
 - **Vulkan only.** Wii U games need a phone whose GPU runs Vulkan. See
@@ -60,6 +60,25 @@ An encrypted disc image (`.wud`, `.wux`) needs the disc's key. Either:
 Without a key the game doesn't start, and the app says **… needs its disc
 key: add it to keys.txt in Bios/WIIU/, or put a .key file with the same
 name beside the image**.
+
+## System files
+
+Games start without any Wii U system files. Two sets from your own Wii U can
+be added, both optional:
+
+| Files | What they are |
+| --- | --- |
+| `FFLResHigh.dat`, `FFLResHighLG.dat`, `FFLResMiddle.dat`, `FFLResMiddleLG.dat` | The Mii resources (system title `0005001b-10056000`), which games draw Miis with |
+| `CafeStd.ttf`, `CafeCn.ttf`, `CafeKr.ttf`, `CafeTw.ttf` | The console's fonts (system title `0005001b-10042400`). Without them, Cemu uses stand-in fonts |
+
+Put them in `Bios/WIIU/`, or let [Import BIOS](../library.md#import-bios)
+find them: they're recognised by name and imported as **not verified**. When
+a game starts, they're copied into the Wii U's storage, where games look for
+them.
+
+!!! note "Miis are still faceless"
+    For now, games draw your Mii without a face or a name, even with the Mii
+    resources in place.
 
 ## Controls
 
@@ -135,8 +154,8 @@ as the small picture-in-picture screen.
 
 Each orientation keeps its own layout, as on the DS: **Layout (portrait)**,
 **Layout (portrait, controller)** (while a controller hides the pad) and
-**Layout (landscape)**. Until you pick one, portrait is **Stacked** and
-landscape **Large screen**. `SELECT` + `LEFT` / `RIGHT` changes the one
+**Layout (landscape)**. Until you pick one, both are **Single screen**: the
+TV alone, since most games show little or nothing on the GamePad. `SELECT` + `LEFT` / `RIGHT` changes the one
 you're in and saves it for the game straight away.
 
 ??? info "More detail"
@@ -144,7 +163,7 @@ you're in and saves it for the game straight away.
       screens in portrait, on the Galaxy Z Fold and on tablets, and the
       **Layout** rows it doesn't use read **Unavailable**. On a regular
       phone in landscape the skin's screen follows **Layout (landscape)**:
-      **Stacked** until you pick another.
+      **Single screen** until you pick another.
     - Cemu's own screen layouts and GamePad position options aren't listed
       under **Emulator**: the app's layouts replace them.
 
@@ -173,6 +192,33 @@ game crashes there, try another driver or the system driver. The **GPU
 driver** row is always shown for Wii U games, under **Display** in
 [Emulator Settings](../emulator-settings.md) and
 [Game Settings](../emulator-settings.md#game-settings).
+
+### Graphic packs
+
+Cemu's community graphic packs are built in: per-game fixes, higher frame
+rates, resolutions, and tweaks such as Mario Kart 8's **Debanding** or
+**Remove All HUD Elements**. In a game, open the [in-game menu](../in-game-menu.md)
+and go to **Options → Emulator → Graphic Packs (Restart)**. It lists the
+packs that game has:
+
+- Each pack has an on/off switch. A pack with presets shows its preset rows
+  once it's on.
+- **Save Changes → Save for game** keeps your choice for that game.
+- A change applies the next time you start the game.
+
+Your own packs, or newer versions of the built-in ones, go in
+`Bios/WIIU/customGraphicPacks/`: a pack's folder (the one with its
+`rules.txt`), or a release zip of packs as it comes, such as the community
+packs' own download. A zip is unpacked when a game starts. A pack at the
+same path as a built-in one replaces it.
+
+??? info "More detail"
+    - The packs are listed only while a game runs: Cemu finds a game's packs
+      when the game loads, so [Game Settings](../emulator-settings.md#game-settings)
+      doesn't show them.
+    - Cheat packs, where a game has them, are in **Cheats (Restart)**.
+    - A pack you delete from `Bios/WIIU/customGraphicPacks/`, or a zip you
+      delete, stops being used from the next launch.
 
 ### 3D Resolution
 
@@ -209,7 +255,7 @@ When a game asks for text, such as Wind Waker HD's file name, a
 **Keyboard** box opens over the game:
 
 - Type a name and tap **OK**, or press `A`. With nothing typed, the game
-  gets the console account's name.
+  gets the console account's name: your [Player name](../about.md#player-name).
 - **Cancel**, or `B`, closes the box. The game's keyboard stays open, and a
   notice with **Type** brings the box back. `START` on the pad answers with
   the account's name.
