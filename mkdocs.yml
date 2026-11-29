@@ -26,8 +26,8 @@ theme:
     - content.code.copy
 
 extra:
-  handheld_version: v2.5.1   # shown beside Handheld on the landing page; bump with each release
-  mobile_version: v0.8.1     # shown beside Mobile on the landing page; bump with each release
+  handheld_version: v2.5.1   # shown beside Handheld on the landing page and in the header; bump with each release
+  mobile_version: v0.8.1     # shown beside Mobile on the landing page and in the header; bump with each release
   mobile_repo_url: https://github.com/nx-redux/nx-mobile
   mobile_repo_name: nx-redux/nx-mobile
   social:
@@ -62,7 +62,7 @@ extra_css:
 
 extra_javascript:
   - javascripts/sidebar-sections.js
-  - javascripts/source-mobile.js
+  - javascripts/source-facts.js
   - javascripts/vendor/img-comparison-slider/index.js
 
 plugins:
