@@ -20,7 +20,7 @@
         <div class="nx-screen__body">
           <div class="nx-screen__menu">
             <h1 id="nx-hero-title" class="nx-hero__title">Emulators built in.<br>Just add games.</h1>
-            <p class="nx-screen__tagline">No RetroArch tinkering, no extra emulator apps to install. Free for TrimUI handhelds and Android.</p>
+            <p class="nx-screen__tagline">No RetroArch tinkering, no extra emulator apps to install - play solo or together, out of the box. Free for TrimUI handhelds and Android.</p>
 
             <nav aria-label="Quick start">
               <ul class="nx-menu">
@@ -32,6 +32,7 @@
 
             <div class="nx-hints">
               <a class="nx-hint" href="#get-it"><span class="nx-hint__button" aria-hidden="true">A</span>Download</a>
+              <a class="nx-hint" href="#multiplayer"><span class="nx-hint__button" aria-hidden="true">Y</span>Multiplayer</a>
               <a class="nx-hint" href="#features"><span class="nx-hint__button" aria-hidden="true">B</span>Features</a>
               <a class="nx-hint" href="https://www.reddit.com/r/NXRedux/"><span class="nx-hint__button" aria-hidden="true">X</span>Reddit</a>
             </div>
@@ -86,6 +87,8 @@
         </div>
         <ul class="nx-bar__links">
           <li><a href="#how-it-works">How it works</a></li>
+          <li><a href="#multiplayer">Multiplayer</a></li>
+          <li data-on="mobile"><a href="#two-screens">Two screens</a></li>
           <li><a href="#features">Features</a></li>
           <li><a href="#try-it">Try it</a></li>
           <li><a href="#systems">Systems</a></li>
@@ -124,9 +127,294 @@
             <span class="nx-flow__num">3</span>
             <strong>Start playing</strong>
             <span data-on="handheld">Controls, auto-save on quit, netplay and achievements already work.</span>
-            <span data-on="mobile">Per-console pad skins, controllers, shaders and auto-save already work.</span>
+            <span data-on="mobile">Per-console pad skins, controllers, local multiplayer, shaders and auto-save already work.</span>
           </li>
         </ol>
+      </div>
+    </section>
+
+    {# ── MULTIPLAYER: DEDICATED LOCAL NETPLAY & CO-OP SECTION ─────────────── #}
+    {% set mp_shots = {
+      "handheld": [
+        {"src": "assets/landing/features/netplay-join.webp", "label": "Host / Join"},
+        {"src": "assets/landing/features/netplay-connection.webp", "label": "Connection"},
+        {"src": "assets/landing/features/netplay-select-host.webp", "label": "Select Host"},
+        {"src": "assets/landing/features/netplay-playing.webp", "label": "In Game"},
+      ],
+      "mobile": [
+        {"src": "assets/screenshots/mobile/3ds-download-play.webp", "label": "3DS Download Play"},
+        {"src": "assets/screenshots/mobile/ds-download-play.webp", "label": "DS Download Play"},
+        {"src": "assets/screenshots/mobile/netplay-sheet.webp", "label": "Netplay"},
+        {"src": "assets/screenshots/mobile/netplay-cable-link.webp", "label": "GBA Cable Link"},
+        {"src": "assets/screenshots/mobile/netplay-usb.webp", "label": "USB Cable"},
+        {"src": "assets/landing/features/multiplayer-race.webp", "label": "Couch Co-op"},
+      ],
+    } %}
+    <section id="multiplayer" class="nx-screen nx-sec" aria-labelledby="nx-mp-title">
+      <div class="nx-screen__inner">
+        <div data-on="handheld">
+          <div class="nx-mp-hero">
+            <div>
+              <h2 id="nx-mp-title" class="nx-features__title">Multiplayer</h2>
+              <p class="nx-sec__lead">Two devices, one press of Y</p>
+              <p class="nx-sec__text">Link two TrimUI handhelds - or a handheld and an Android phone - with no IP addresses to type. Save data syncs automatically before the match starts, and your own save is never overwritten.</p>
+            </div>
+            <div class="nx-mp-stage">
+              <div class="nx-features__shots">
+                {% for s in mp_shots.handheld %}
+                <img class="nx-features__shot{% if loop.first %} is-active{% endif %}" src="{{ s.src | url }}" alt="" loading="lazy" data-zoom="{{ s.src | url }}">
+                {% endfor %}
+              </div>
+              <div class="nx-shot-tabs" role="group" aria-label="Handheld multiplayer screenshots">
+                {% for s in mp_shots.handheld %}
+                <button type="button" class="nx-shot-tab{% if loop.first %} is-active{% endif %}" data-shot-idx="{{ loop.index0 }}">{{ s.label }}</button>
+                {% endfor %}
+              </div>
+            </div>
+          </div>
+
+          <ul class="nx-tiles nx-tiles--mp">
+            <li>
+              <a class="nx-tile-link" href="{{ 'handheld/netplay/#supported-systems' | url }}">
+                <div class="nx-tile-head"><small class="nx-tile-tag">NES to N64 · Dreamcast</small><span class="nx-tile-arrow" aria-hidden="true">→</span></div>
+                <strong>Console lockstep &amp; rollback</strong>
+                <span>Play two-player classics in lockstep across 8-bit, 16-bit, Arcade, PlayStation and Nintendo 64, plus responsive GGPO rollback on Dreamcast.</span>
+              </a>
+            </li>
+            <li>
+              <a class="nx-tile-link" href="{{ 'handheld/netplay/#game-boy-advance-link-cable-over-usb' | url }}">
+                <div class="nx-tile-head"><small class="nx-tile-tag">GB · GBC · GBA</small><span class="nx-tile-arrow" aria-hidden="true">→</span></div>
+                <strong>Game Boy &amp; GBA link cables</strong>
+                <span>Trade Pokémon in the Union Room over Wi-Fi or Hotspot, or plug in a USB-C cable for a hardware-speed GBA link cable in Four Swords and Mario Kart.</span>
+              </a>
+            </li>
+            <li>
+              <a class="nx-tile-link" href="{{ 'handheld/netplay/#usb-cable' | url }}">
+                <div class="nx-tile-head"><small class="nx-tile-tag">~1 ms over USB</small><span class="nx-tile-arrow" aria-hidden="true">→</span></div>
+                <strong>USB-C cable, Hotspot or Wi-Fi</strong>
+                <span>Join over home Wi-Fi, spin up a built-in Hotspot code when there is no router around, or link two devices directly with a USB-C data cable.</span>
+              </a>
+            </li>
+          </ul>
+
+          <dl class="nx-systems nx-systems--mp">
+            <div class="nx-systems__group">
+              <dt>Connections</dt>
+              <dd><ul class="nx-chips"><li>USB-C data cable</li><li>Built-in Hotspot</li><li>Local Wi-Fi</li><li>Handheld to Android phone</li></ul></dd>
+            </div>
+            <div class="nx-systems__group">
+              <dt>Link cable</dt>
+              <dd><ul class="nx-chips"><li>Game Boy</li><li>Game Boy Color</li><li>Game Boy Advance (Wireless Adapter &amp; Link Cable)</li></ul></dd>
+            </div>
+            <div class="nx-systems__group">
+              <dt>Netplay</dt>
+              <dd><ul class="nx-chips"><li>Dreamcast (GGPO Rollback)</li><li>Nintendo 64</li><li>PlayStation</li><li>Arcade (FBNeo)</li><li>Super Nintendo</li><li>NES / FDS</li><li>Genesis / Sega CD / 32X</li><li>Master System / Game Gear / SG-1000</li></ul></dd>
+            </div>
+          </dl>
+
+          <p class="nx-sec__more">
+            <a class="nx-features__link" href="{{ 'handheld/netplay/' | url }}">Handheld netplay guide</a>
+            <button type="button" class="nx-switch-inline" data-platform-pick="mobile">See Android local multiplayer (Download Play, Wii U, Wii &amp; GameCube)</button>
+          </p>
+        </div>
+
+        <div data-on="mobile">
+          <div class="nx-mp-hero">
+            <div>
+              <h2 class="nx-features__title">Multiplayer</h2>
+              <p class="nx-sec__lead">Play together in the same room - no internet, no accounts</p>
+              <p class="nx-sec__text">Every console connects the way its games expect - from one-copy Download Play and Wii U online races on local Wi-Fi to link cables, rollback netplay and four-controller couch co-op.</p>
+            </div>
+            <div class="nx-mp-stage">
+              <div class="nx-features__shots">
+                {% for s in mp_shots.mobile %}
+                <img class="nx-features__shot{% if loop.first %} is-active{% endif %}" src="{{ s.src | url }}" alt="" loading="lazy" data-zoom="{{ s.src | url }}">
+                {% endfor %}
+              </div>
+              <div class="nx-shot-tabs" role="group" aria-label="Android multiplayer screenshots">
+                {% for s in mp_shots.mobile %}
+                <button type="button" class="nx-shot-tab{% if loop.first %} is-active{% endif %}" data-shot-idx="{{ loop.index0 }}">{{ s.label }}</button>
+                {% endfor %}
+              </div>
+            </div>
+          </div>
+
+          <ul class="nx-tiles nx-tiles--mp">
+            <li>
+              <a class="nx-tile-link" href="{{ 'mobile/local-wireless/#ds-download-play' | url }}">
+                <div class="nx-tile-head"><small class="nx-tile-tag">DS · 3DS</small><span class="nx-tile-arrow" aria-hidden="true">→</span></div>
+                <strong>One copy with Download Play</strong>
+                <span>Only one person owns Mario Party DS or Mario Kart 7? Friends join nearby with no game file, BIOS or system files needed on their phone.</span>
+              </a>
+            </li>
+            <li>
+              <a class="nx-tile-link" href="{{ 'mobile/local-wireless/' | url }}">
+                <div class="nx-tile-head"><small class="nx-tile-tag">DS · 3DS · PSP</small><span class="nx-tile-arrow" aria-hidden="true">→</span></div>
+                <strong>Console local wireless</strong>
+                <span>Games meet inside their own wireless or ad hoc menus over Wi-Fi, one phone's hotspot or a direct USB-C cable.</span>
+              </a>
+            </li>
+            <li>
+              <a class="nx-tile-link" href="{{ 'mobile/emulators/wii-u/#local-online' | url }}">
+                <div class="nx-tile-head"><small class="nx-tile-tag">Wii U</small><span class="nx-tile-arrow" aria-hidden="true">→</span></div>
+                <strong>Wii U Local Online</strong>
+                <span>Play Mario Kart 8's Worldwide, Regional and Friends modes across phones on the same Wi-Fi. One phone runs the server automatically.</span>
+              </a>
+            </li>
+            <li>
+              <a class="nx-tile-link" href="{{ 'mobile/netplay/' | url }}">
+                <div class="nx-tile-head"><small class="nx-tile-tag">Lockstep &amp; Rollback</small><span class="nx-tile-arrow" aria-hidden="true">→</span></div>
+                <strong>Console netplay</strong>
+                <span>Press Y to host or join another phone or a TrimUI handheld - lockstep from NES to GameCube &amp; Wii, plus Dreamcast GGPO rollback.</span>
+              </a>
+            </li>
+            <li>
+              <a class="nx-tile-link" href="{{ 'mobile/netplay/#cable-link-over-wi-fi' | url }}">
+                <div class="nx-tile-head"><small class="nx-tile-tag">GB · GBC · GBA</small><span class="nx-tile-arrow" aria-hidden="true">→</span></div>
+                <strong>Game Boy &amp; GBA link cables</strong>
+                <span>Trade and battle over Wi-Fi or a USB-C cable, or run any two-player GBA cable game between two phones with Cable Link over Wi-Fi.</span>
+              </a>
+            </li>
+            <li>
+              <a class="nx-tile-link" href="{{ 'mobile/multiplayer/' | url }}">
+                <div class="nx-tile-head"><small class="nx-tile-tag">Up to 4 controllers</small><span class="nx-tile-arrow" aria-hidden="true">→</span></div>
+                <strong>Couch co-op on one screen</strong>
+                <span>Stand the phone up or plug into a TV and press a button on each Bluetooth or USB controller to join, each with its own rumble.</span>
+              </a>
+            </li>
+          </ul>
+
+          <dl class="nx-systems nx-systems--mp">
+            <div class="nx-systems__group">
+              <dt>Connections</dt>
+              <dd><ul class="nx-chips"><li>Same Wi-Fi</li><li>Phone hotspot</li><li>USB-C to USB-C cable</li><li>Phone to TrimUI handheld</li><li>Up to 4 Bluetooth / USB pads</li></ul></dd>
+            </div>
+            <div class="nx-systems__group">
+              <dt>Wireless &amp; online</dt>
+              <dd><ul class="nx-chips"><li>Nintendo DS (+ Download Play)</li><li>Nintendo 3DS (+ Download Play)</li><li>PSP (Ad hoc)</li><li>Wii U (Mario Kart 8 Local Online)</li></ul></dd>
+            </div>
+            <div class="nx-systems__group">
+              <dt>Link cable</dt>
+              <dd><ul class="nx-chips"><li>Game Boy</li><li>Game Boy Color</li><li>Game Boy Advance (Wireless Adapter, USB &amp; Cable Link)</li></ul></dd>
+            </div>
+            <div class="nx-systems__group">
+              <dt>Netplay</dt>
+              <dd><ul class="nx-chips"><li>GameCube</li><li>Wii</li><li>Dreamcast / NAOMI / Atomiswave (Rollback)</li><li>Nintendo 64</li><li>PlayStation</li><li>Arcade (FBNeo)</li><li>Super Nintendo</li><li>NES / FDS</li><li>Genesis / Sega CD / 32X</li><li>Master System / SG-1000</li></ul></dd>
+            </div>
+          </dl>
+
+          <p class="nx-sec__more">
+            <a class="nx-features__link" href="{{ 'mobile/netplay/' | url }}">Netplay guide</a>
+            <a class="nx-features__link" href="{{ 'mobile/local-wireless/' | url }}">Local Wireless &amp; Download Play</a>
+            <a class="nx-features__link" href="{{ 'mobile/multiplayer/' | url }}">Local Multiplayer</a>
+            <button type="button" class="nx-switch-inline" data-platform-pick="handheld">Have a TrimUI handheld? See Handheld netplay</button>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    {# ── TWO SCREENS & FOLDABLES: DEDICATED DUAL-SCREEN & CLAMSHELL SECTION ── #}
+    {% set ds_states = [
+      {"label": "DS & 3DS Split", "fold": "assets/screenshots/mobile/pad-fold-ds.webp", "dual": "assets/screenshots/mobile/dual-screen-ds-split.webp"},
+      {"label": "Library & Details", "fold": "assets/screenshots/mobile/pad-fold-menu.webp", "dual": "assets/screenshots/mobile/dual-screen-menu-details.webp"},
+      {"label": "Game + Panel", "fold": "assets/screenshots/mobile/fold-board-menu.webp", "dual": "assets/screenshots/mobile/dual-screen-regular.webp"},
+      {"label": "Quick Panel Swap", "fold": "assets/screenshots/mobile/fold-board-ds-panel.webp", "dual": "assets/screenshots/mobile/dual-screen-ds-panel.webp"},
+    ] %}
+    <section id="two-screens" class="nx-screen nx-sec" data-on="mobile" aria-labelledby="nx-ds-title">
+      <div class="nx-screen__inner">
+        <div class="nx-mp-hero">
+          <div>
+            <h2 id="nx-ds-title" class="nx-features__title">Two screens &amp; foldables</h2>
+            <p class="nx-sec__lead">Built for hinges and second screens</p>
+            <p class="nx-sec__text">One rule everywhere: the bottom screen is where you act, and the top screen shows you things. Half-fold a phone like a real handheld, play on a dual-screen Android console, or plug in a USB-C display - everything splits into place by itself.</p>
+          </div>
+          <div class="nx-ds-stage">
+            <div class="nx-ds-pair">
+              <figure class="nx-ds-col">
+                <div class="nx-features__shots">
+                  {% for s in ds_states %}
+                  <img class="nx-features__shot{% if loop.first %} is-active{% endif %}" src="{{ s.fold | url }}" alt="" loading="lazy" data-zoom="{{ s.fold | url }}">
+                  {% endfor %}
+                </div>
+                <figcaption class="nx-ds-cap">Foldable hinge</figcaption>
+              </figure>
+              <figure class="nx-ds-col">
+                <div class="nx-features__shots">
+                  {% for s in ds_states %}
+                  <img class="nx-features__shot{% if loop.first %} is-active{% endif %}" src="{{ s.dual | url }}" alt="" loading="lazy" data-zoom="{{ s.dual | url }}">
+                  {% endfor %}
+                </div>
+                <figcaption class="nx-ds-cap">Dual-screen &amp; USB-C</figcaption>
+              </figure>
+            </div>
+            <div class="nx-shot-tabs" role="group" aria-label="Two-screen layout states">
+              {% for s in ds_states %}
+              <button type="button" class="nx-shot-tab{% if loop.first %} is-active{% endif %}" data-shot-idx="{{ loop.index0 }}">{{ s.label }}</button>
+              {% endfor %}
+            </div>
+          </div>
+        </div>
+
+        <ul class="nx-tiles nx-tiles--mp">
+          <li>
+            <a class="nx-tile-link" href="{{ 'mobile/foldables/#half-folded' | url }}">
+              <div class="nx-tile-head"><small class="nx-tile-tag">Foldables · 30°–150°</small><span class="nx-tile-arrow" aria-hidden="true">→</span></div>
+              <strong>Half-folded like a real handheld</strong>
+              <span>Fold a Galaxy Z Fold or Flip partway and the pad skin splits at the crease - game above the hinge, controls and touch screen below.</span>
+            </a>
+          </li>
+          <li>
+            <a class="nx-tile-link" href="{{ 'mobile/dual-screen/#nintendo-ds-and-3ds' | url }}">
+              <div class="nx-tile-head"><small class="nx-tile-tag">DS · 3DS · Wii U</small><span class="nx-tile-arrow" aria-hidden="true">→</span></div>
+              <strong>Native split across both screens</strong>
+              <span>DS and 3DS games take one screen each, and Wii U puts the TV above and the touch GamePad below. Tap SWAP or SELECT + L to trade them.</span>
+            </a>
+          </li>
+          <li>
+            <a class="nx-tile-link" href="{{ 'mobile/dual-screen/#other-games' | url }}">
+              <div class="nx-tile-head"><small class="nx-tile-tag">Save slots · Cheats · RA</small><span class="nx-tile-arrow" aria-hidden="true">→</span></div>
+              <strong>Game Panel for 1-screen consoles</strong>
+              <span>GBA, PS2, GameCube and every other one-screen console fills the top screen while save states, fast forward, achievements and pause menus stay below.</span>
+            </a>
+          </li>
+          <li>
+            <a class="nx-tile-link" href="{{ 'mobile/dual-screen/#the-main-menu' | url }}">
+              <div class="nx-tile-head"><small class="nx-tile-tag">Synopsis · Play time</small><span class="nx-tile-arrow" aria-hidden="true">→</span></div>
+              <strong>Browse below, details on top</strong>
+              <span>Move through your library on the bottom screen while the top screen shows the highlighted game's story, stats, next achievement and resume shot.</span>
+            </a>
+          </li>
+          <li>
+            <a class="nx-tile-link" href="{{ 'mobile/dual-screen/' | url }}">
+              <div class="nx-tile-head"><small class="nx-tile-tag">Plug &amp; play live</small><span class="nx-tile-arrow" aria-hidden="true">→</span></div>
+              <strong>Dual-screen handhelds &amp; USB-C</strong>
+              <span>Built-in second screens on dual-screen Android consoles, clip-on USB-C displays, monitors and TVs switch live without restarting your game.</span>
+            </a>
+          </li>
+          <li>
+            <a class="nx-tile-link" href="{{ 'mobile/foldables/#two-pane-screens' | url }}">
+              <div class="nx-tile-head"><small class="nx-tile-tag">Tablets &amp; unfolded Fold</small><span class="nx-tile-arrow" aria-hidden="true">→</span></div>
+              <strong>Two-pane menus on wide screens</strong>
+              <span>Settings, RetroAchievements, Game Tracker, Artwork and the in-game menu open side by side when there is room, driven by touch or controller.</span>
+            </a>
+          </li>
+        </ul>
+
+        <dl class="nx-systems nx-systems--mp">
+          <div class="nx-systems__group">
+            <dt>Hardware</dt>
+            <dd><ul class="nx-chips"><li>Foldables (Galaxy Z Fold, Z Flip &amp; more)</li><li>Dual-screen Android handhelds</li><li>Clip-on USB-C screens</li><li>Monitors &amp; TVs over USB-C</li><li>Tablets</li></ul></dd>
+          </div>
+          <div class="nx-systems__group">
+            <dt>Two-screen play</dt>
+            <dd><ul class="nx-chips"><li>Nintendo DS</li><li>Nintendo 3DS</li><li>Nintendo Wii U (TV + GamePad)</li><li>Every 1-screen console (Game + Bottom Panel)</li></ul></dd>
+          </div>
+        </dl>
+
+        <p class="nx-sec__more">
+          <a class="nx-features__link" href="{{ 'mobile/foldables/' | url }}">Foldables &amp; Large Screens</a>
+          <a class="nx-features__link" href="{{ 'mobile/dual-screen/' | url }}">Dual Screens &amp; External Displays</a>
+        </p>
       </div>
     </section>
 
@@ -170,48 +458,8 @@
         "platform": "Mobile"
       },
       {
-        "title": "Foldables and two screens",
-        "cat": "look",
-        "href": "mobile/foldables/",
-        "mobile_href": "mobile/foldables/",
-        "more": "Foldables and large screens",
-        "shots": ["assets/screenshots/mobile/pad-fold-ds.webp", "assets/screenshots/mobile/dual-screen-ds-split.webp"],
-        "text": "Half-fold the phone and a DS or 3DS game puts its top screen above the hinge and its touch screen and controls below - like the real handheld.",
-        "platform": "Mobile"
-      },
-      {
-        "title": "Play together, anywhere",
-        "cat": "multiplayer",
-        "href": "handheld/netplay/",
-        "mobile_href": "mobile/netplay/",
-        "more": "How netplay works",
-        "shots": ["assets/landing/features/netplay-join.webp", "assets/landing/features/netplay-connection.webp", "assets/landing/features/netplay-connected.webp", "assets/landing/features/netplay-playing.webp"],
-        "text": "Press Y on a supported game to host or join over a USB cable, Wi-Fi or a hotspot. No IP addresses, and saves sync before the match.",
-        "platform": "Handheld and Android"
-      },
-      {
-        "title": "Couch co-op on one phone",
-        "cat": "multiplayer",
-        "href": "mobile/multiplayer/",
-        "mobile_href": "mobile/multiplayer/",
-        "more": "Play local multiplayer",
-        "shots": ["assets/landing/features/multiplayer-join.webp", "assets/landing/features/multiplayer-race.webp"],
-        "text": "Got a spare controller? Hand it over. Up to four players share one phone or tablet, each on their own pad with their own rumble.",
-        "platform": "Mobile"
-      },
-      {
-        "title": "Local wireless, nothing to set up",
-        "cat": "multiplayer",
-        "href": "mobile/local-wireless/",
-        "mobile_href": "mobile/local-wireless/",
-        "more": "How local wireless works",
-        "shots": ["assets/screenshots/mobile/netplay-sheet.webp"],
-        "text": "Remember trading across the room? DS, 3DS and PSP games on the same Wi-Fi find each other right inside the game's own wireless menu.",
-        "platform": "Mobile"
-      },
-      {
         "title": "Sync your devices",
-        "cat": "multiplayer",
+        "cat": "extras",
         "href": "handheld/apps/device-sync/",
         "mobile_href": "mobile/device-sync/",
         "more": "How Device Sync works",
@@ -322,7 +570,6 @@
             <button type="button" data-cat="all" aria-pressed="true">All</button>
             <button type="button" data-cat="playing" aria-pressed="false">Playing</button>
             <button type="button" data-cat="look" aria-pressed="false">Look &amp; Controls</button>
-            <button type="button" data-cat="multiplayer" aria-pressed="false">Multiplayer</button>
             <button type="button" data-cat="extras" aria-pressed="false">Extras</button>
           </div>
         </div>
@@ -366,6 +613,9 @@
                   {% else %}
                   <a class="nx-features__link" href="{{ f.href | url }}">{{ f.more }}</a>
                   {% endif %}
+                  {% if f.extra_href %}
+                  <a class="nx-features__link" href="{{ f.extra_href | url }}">{{ f.extra_more }}</a>
+                  {% endif %}
                 </p>
               </div>
             </li>
@@ -404,6 +654,9 @@
                 <a class="nx-features__link" data-on="mobile" href="{{ f.mobile_href | url }}">{{ f.more }}</a>
                 {% else %}
                 <a class="nx-features__link" href="{{ f.href | url }}">{{ f.more }}</a>
+                {% endif %}
+                {% if f.extra_href %}
+                <a class="nx-features__link" href="{{ f.extra_href | url }}">{{ f.extra_more }}</a>
                 {% endif %}
                 <span class="nx-feature__platform">{{ f.platform }}</span>
               </p>
@@ -709,13 +962,17 @@
         });
 
         function setShot(container, idx) {
-          var shots = container.querySelectorAll(".nx-features__shot");
-          var controls = container.querySelectorAll("[data-shot-idx]");
-          shots.forEach(function (s, k) { s.classList.toggle("is-active", k === idx); });
-          controls.forEach(function (c, k) { c.classList.toggle("is-active", k === idx); });
+          container.querySelectorAll(".nx-features__shots").forEach(function (stack) {
+            stack.querySelectorAll(".nx-features__shot").forEach(function (s, k) {
+              s.classList.toggle("is-active", k === idx);
+            });
+          });
+          container.querySelectorAll("[data-shot-idx]").forEach(function (c, k) {
+            c.classList.toggle("is-active", k === idx);
+          });
         }
 
-        section.querySelectorAll(".nx-features__pane, .nx-feature__inline").forEach(function (container) {
+        home.querySelectorAll(".nx-features__pane, .nx-feature__inline, .nx-mp-stage, .nx-ds-stage").forEach(function (container) {
           container.querySelectorAll("[data-shot-idx]").forEach(function (ctrl) {
             ctrl.addEventListener("click", function () {
               setShot(container, Number(ctrl.dataset.shotIdx));

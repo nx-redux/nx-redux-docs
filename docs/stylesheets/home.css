@@ -610,7 +610,57 @@
   outline: 1px solid var(--nx-outline);
 }
 
-.nx-tiles li:has(.nx-tile-btn) { padding: 0; }
+.nx-tiles li:has(.nx-tile-btn),
+.nx-tiles li:has(.nx-tile-link) { padding: 0; }
+
+.nx-mp-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+  align-items: center;
+  gap: 2.4rem;
+  margin-bottom: 1.8rem;
+}
+
+.nx-mp-stage .nx-features__shot { max-height: 18.5rem; }
+
+.nx-ds-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.85rem;
+}
+
+.nx-ds-col { margin: 0; }
+.nx-ds-col .nx-features__shot { width: 100%; max-height: 19rem; object-fit: contain; }
+.nx-ds-cap { margin: 0.45rem 0 0; font-size: 0.7rem; color: var(--nx-grey); text-align: center; }
+
+.nx-tiles--mp { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.nx-systems--mp .nx-systems__group { grid-template-columns: 7.5rem minmax(0, 1fr); }
+
+.nx-tile-link {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 0.95rem 1.05rem;
+  border-radius: 0.5rem;
+  color: inherit;
+  transition: background-color 120ms ease;
+}
+
+.nx-tiles li:has(.nx-tile-link) { transition: outline-color 120ms ease; }
+.nx-tiles li:has(.nx-tile-link:hover) { outline-color: var(--nx-white); }
+.nx-tile-link:hover { background: rgba(255, 255, 255, 0.05); color: inherit; }
+
+.nx-tile-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 0.3rem;
+}
+
+.nx-tile-tag { font-size: 0.7rem; color: var(--nx-grey); }
+.nx-tile-arrow { font-size: 0.78rem; color: var(--nx-grey); transition: color 120ms ease, transform 120ms ease; }
+.nx-tile-link:hover .nx-tile-arrow { color: var(--nx-accent); transform: translateX(0.15rem); }
 
 .nx-tile-btn {
   display: block;
@@ -854,6 +904,7 @@
   .nx-sec .nx-screen__inner { padding-top: 3.2rem; padding-bottom: 3.6rem; }
   .nx-screen__body { gap: 2rem; }
   .nx-devices { font-size: clamp(0.7rem, 1.65vw, 0.96rem); }
+  .nx-tiles--mp { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 
   /* Features: switch to full-width inline accordion on tablet & phone so
      titles never squash into narrow columns and previews open right in place. */
@@ -886,12 +937,13 @@
     line-height: 1.55;
     color: var(--nx-soft);
   }
-  .nx-inline-more { margin: 0.7rem 0 0; font-size: 0.82rem; }
+  .nx-inline-more { display: flex; flex-wrap: wrap; gap: 0.4rem 1.1rem; margin: 0.7rem 0 0; font-size: 0.82rem; }
 }
 
 /* Portrait tablet & narrow screens (<= 864px) */
 @media screen and (max-width: 54em) {
   .nx-screen__body { grid-template-columns: 1fr; gap: 2.6rem; }
+  .nx-mp-hero { grid-template-columns: 1fr; gap: 1.5rem; }
   .nx-showcase { justify-self: center; }
   .nx-devices { font-size: 0.82rem; }
   .nx-flow { grid-template-columns: 1fr; gap: 1.4rem; }
@@ -905,9 +957,11 @@
   .nx-devices { font-size: 0.72rem; }
   .nx-bar__inner { gap: 0.8rem; padding-inline: 0.8rem; }
   .nx-sec__lead { font-size: 1.35rem; }
-  .nx-systems__group { grid-template-columns: 1fr; gap: 0.45rem; }
+  .nx-systems__group,
+  .nx-systems--mp .nx-systems__group { grid-template-columns: 1fr; gap: 0.45rem; }
   .nx-tiles,
   .nx-news { grid-template-columns: repeat(auto-fill, minmax(11.5rem, 1fr)); }
+  .nx-tiles--mp { grid-template-columns: 1fr; }
   .nx-feature__inline .nx-features__shot { max-height: 16rem; }
 }
 

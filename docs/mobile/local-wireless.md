@@ -141,7 +141,7 @@ Some DS games play together from one copy: the host runs the game, and
 each guest downloads it from the host, with no copy of their own. Mario
 Party DS plays together only this way.
 
-![DS Download Play's picture in the list: a soft gradient with translucent shapes](../assets/screenshots/mobile/ds-download-play.webp){ .nx-wide }
+![DS Download Play in the Nintendo DS list: a 3D box reading “DS Download Play - Play together from one Game Card”, System, 2004 · Nintendo](../assets/screenshots/mobile/ds-download-play.webp){ .nx-wide }
 
 1. On the host's phone, start the game and pick its DS Download Play mode
    (in Mario Party DS, **Multiplayer**).
@@ -180,7 +180,7 @@ no DS games gets a **Nintendo DS** console with just that row.
 game join from one copy: the host plays the full game, and each guest
 receives a smaller version of it for the session.
 
-![3DS Download Play's picture in the list: a soft gradient with translucent shapes](../assets/screenshots/mobile/3ds-download-play.webp){ .nx-wide }
+![3DS Download Play in the Nintendo 3DS list: a 3D box reading “3DS Download Play - Play together from one Game Card”, System, 2011 · Nintendo](../assets/screenshots/mobile/3ds-download-play.webp){ .nx-wide }
 
 1. On the host's phone, start the game and go to its local multiplayer
    (in Mario Kart 7, **Local Multiplayer**).
