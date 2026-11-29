@@ -186,7 +186,7 @@ Everything on Home in one list, with the selected game's picture behind it.
     - The list sits on the tabs and grows up the screen. Where more rows
       scroll in, it fades out at that edge, with no scroll arrows.
     - The rows show names and tags only: List Home has no line of game
-      info, and no **+N**.
+      info.
     - On a fresh install, with only **Pick a game** in the list, its card
       fills the screen.
 
@@ -239,8 +239,7 @@ Cards and squares, the selected one in colour.
     - The page fades at the top once scrolled, and at the bottom while more
       is below. A fixed gap keeps the last row clear of the tabs.
     - While the Consoles tab is hidden, **Pick a game** opens it over Home,
-      and a long press opens the hidden-tab menu. **+N** works the same way
-      while Tools is hidden.
+      and a long press opens the hidden-tab menu.
     - Home scrolls when there are more pinned games than fit.
     - In portrait the Continue card runs across the page, with up to two
       rows of tool tiles under it. The card gets shorter to make room for

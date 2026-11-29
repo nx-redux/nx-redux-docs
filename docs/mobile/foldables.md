@@ -121,27 +121,22 @@ or the mic started from the panel bring it back too.
 
 Home lays itself out for the screen's shape. In portrait and on most
 screens it looks as in [Main Menu](main-menu.md#home). In landscape the
-first one or two pinned games sit beside the Continue card, and your pinned
-tools are a row of tiles under them.
+first one or two pinned games sit beside the Continue card.
 
 ??? info "More detail"
-    **Portrait:** the pinned tools are up to two rows of tiles under the
-    Continue card. With more, the last tile is **+N**, which opens Tools.
+    On every screen the order is the same: the Continue card, your pinned
+    games, your pinned tools, then the [shelves](#shelves). The pinned
+    tools are cards the size of a pinned game's, on the same columns: the
+    tool's icon over an abstract picture, its name at the bottom left.
+    Every pinned tool shows.
 
     **Landscape:** Continue and the first one or two pinned games fill the
-    first screen. One row of tool tiles comes under them, a scroll away,
-    then the rest of the pinned games. A narrow landscape phone keeps the
-    row of tools on the first screen and has no games beside Continue.
+    first screen; the rest come below, a scroll away. A narrow landscape
+    phone has no games beside Continue.
 
     **Large face:** a landscape screen at least 840 × 480 dp, such as an
-    unfolded Galaxy Z Fold or a tablet.
-
-    - The other pinned games fill the rows below, four to a row.
-    - Under them come the [shelves](#shelves), up to four games each in one
-      row, at the pinned games' size.
-
-    The pinned tools use the Tools tab's tile on every screen: an icon over
-    a two-line name.
+    unfolded Galaxy Z Fold or a tablet. The pinned games and tools go four
+    to a row, and each shelf shows up to four games in one row.
 
 ### Shelves
 
