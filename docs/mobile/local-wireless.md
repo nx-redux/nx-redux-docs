@@ -67,10 +67,11 @@ then nothing is sent on the network.
 
 ### The Local Wireless option
 
-Each of the three consoles has a **Local Wireless** option, **On** by
+Each of the three consoles has a **Local Wireless** option, **Off** by
 default, in the **Multiplayer** group of
-[Emulator Settings](emulator-settings.md) and Game Settings. It is read
-when a game starts.
+[Emulator Settings](emulator-settings.md), Game Settings and the in-game
+menu's **Options**. It is read when a game starts. Turn it on, on every
+phone, before playing.
 
 | Value | What it does |
 | --- | --- |

@@ -44,7 +44,8 @@ away, without Save Changes. Stylus mode is not saved.
 
 !!! tip "The layout tip"
     When a game starts, a notice reads **SELECT + Left / Right changes the
-    screen layout** and **L3 or SELECT + L swaps the screens**. Close it,
+    screen layout**, **L3 or SELECT + L swaps the screens** and **Play with
+    nearby devices: Options → Multiplayer → Local Wireless**. Close it,
     or tap **Don't show again** to hide it for good. It shows where the
     layout shortcut works: not while a pad skin places the screens.
 
@@ -369,8 +370,9 @@ Wi-Fi, or over a USB cable between two phones. Start the game on each
 phone and use the game's own wireless menu: up to 8 players meet in a
 room. See [Local Wireless](../local-wireless.md).
 
-- **Local Wireless** is **On** by default, in the **Multiplayer** group of
-  [Emulator Settings](../emulator-settings.md) and Game Settings.
+- Turn on **Local Wireless** first: it's **Off** by default, in the
+  **Multiplayer** group of [Emulator Settings](../emulator-settings.md),
+  Game Settings and the in-game menu's **Options**.
 - Your [Player name](../about.md#player-name) is the DS nickname the
   others see.
 - DS games also have `Y` **Netplay**, to host or join by hand. See

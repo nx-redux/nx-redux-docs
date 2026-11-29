@@ -59,9 +59,12 @@ phones on a USB cable, with nothing to set up: start the game on each
 phone and open its ad hoc multiplayer menu. See
 [Local Wireless](../local-wireless.md).
 
-- **Local Wireless**, in the **Multiplayer** group of
-  [Emulator Settings](../emulator-settings.md) and Game Settings, is **On**
-  by default and read when a game starts.
+- Turn on **Local Wireless** first: it's **Off** by default, in the
+  **Multiplayer** group of [Emulator Settings](../emulator-settings.md),
+  Game Settings and the in-game menu's **Options**, and read when a game
+  starts. When a game starts, a notice reads **Play with nearby devices:
+  Options → Multiplayer → Local Wireless**; tap **Don't show again** to
+  hide it for good.
 - PSP games also have `Y` **Netplay**, also in the game's context menu,
   to host or join by hand. See [Netplay](../netplay.md).
 - The other players see your
