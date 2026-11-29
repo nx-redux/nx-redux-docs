@@ -132,6 +132,13 @@ Games that use the GamePad's gyroscope read your phone's: tilt and turn the
 phone as you would the GamePad. In Mario Kart 8, for example, you can steer
 by turning the phone.
 
+Hold the phone at whatever angle is comfortable: the angle you hold it at
+when the game starts counts as the GamePad held upright, so aiming straight
+ahead in a game like Splatoon doesn't need the phone held up straight. To
+set it again, hold the phone the new way and close the in-game menu. Only the
+tilt toward or away from you is set this way; leaning the phone to the side
+still turns the GamePad.
+
 **Motion Controls** (On by default) is in the in-game menu under **Options →
 Controls**, and in [Emulator Settings](../emulator-settings.md). It isn't
 listed on a phone without both an accelerometer and a gyroscope.
@@ -192,8 +199,13 @@ On a Qualcomm Adreno GPU a custom [GPU driver](index.md#gpu-driver) such as
 Turnip may run Wii U games better than the phone's own driver. On the
 Retroid Pocket Nova (Adreno 740), the Stable Turnip driver worked best.
 Some newer Turnip builds crash while the shader cache is being built: if a
-game crashes there, try another driver or the system driver. The **GPU
-driver** row is always shown for Wii U games, under **Display** in
+game crashes there, try another driver or the system driver.
+
+Splatoon needs Turnip on an Adreno GPU: with the phone's own driver its ink
+doesn't work as ground, so you can't swim up inked walls and the tutorial
+can't be finished. Stable Turnip works.
+
+The **GPU driver** row is always shown for Wii U games, under **Display** in
 [Emulator Settings](../emulator-settings.md) and
 [Game Settings](../emulator-settings.md#game-settings).
 
