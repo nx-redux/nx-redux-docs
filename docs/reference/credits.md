@@ -48,6 +48,14 @@ and the rest of the app is written for NX Redux.
 - The [M+ FONTS Project](https://mplusfonts.github.io/) and Jikasei Font
   Koubou for the [Rounded M+ 1c](http://jikasei.me/font/rounded-mplus/) font
   (handheld).
+- zhe_kan for the
+  [SAMSUNG Galaxy Z Fold8](https://skfb.ly/pLZC6) 3D model on the landing
+  page, frame recoloured
+  ([CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)).
+- [João Martins](https://sketchfab.com/JoaoMrtns) for the
+  [New Nintendo 3DS XL](https://sketchfab.com/3d-models/new-nintendo-3ds-xl-6e8b4eba5956465da402a19af8162e04)
+  3D model on the landing page, recoloured black
+  ([CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)).
 
 ## License
 

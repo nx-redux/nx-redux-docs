@@ -13,7 +13,7 @@
 
 {% block tabs %}
   {{ super() }}
-  <div class="nx-home" data-platform="handheld">
+  <div class="nx-home" data-platform="mobile">
     {# ── HERO ─────────────────────────────────────────────────────────────── #}
     <section class="nx-screen nx-hero" aria-labelledby="nx-hero-title">
       <div class="nx-screen__inner">
@@ -24,8 +24,8 @@
 
             <nav aria-label="Quick start">
               <ul class="nx-menu">
-                <li><a href="#get-it" data-platform-pick="handheld" data-track="hero_handheld">Handheld <span class="nx-menu__badge">{{ config.extra.handheld_version }}</span></a></li>
                 <li><a href="#get-it" data-platform-pick="mobile" data-track="hero_mobile">Android <span class="nx-menu__badge">{{ config.extra.mobile_version }}</span></a></li>
+                <li><a href="#get-it" data-platform-pick="handheld" data-track="hero_handheld">Handheld <span class="nx-menu__badge">{{ config.extra.handheld_version }}</span></a></li>
                 <li><a href="#try-it" data-track="hero_try_ui">Try the UI live</a></li>
               </ul>
             </nav>
@@ -82,8 +82,8 @@
     <nav class="nx-bar" aria-label="On this page">
       <div class="nx-bar__inner">
         <div class="nx-switch" role="group" aria-label="Show NX Redux for">
-          <button type="button" data-platform="handheld" aria-pressed="true">Handheld</button>
-          <button type="button" data-platform="mobile" aria-pressed="false">Android</button>
+          <button type="button" data-platform="mobile" aria-pressed="true">Android</button>
+          <button type="button" data-platform="handheld" aria-pressed="false">Handheld</button>
         </div>
         <ul class="nx-bar__links">
           <li><a href="#how-it-works">How it works</a></li>
@@ -136,40 +136,34 @@
     {# ── MULTIPLAYER: DEDICATED LOCAL NETPLAY & CO-OP SECTION ─────────────── #}
     {% set mp_shots = {
       "handheld": [
-        {"src": "assets/landing/features/netplay-join.webp", "label": "Host / Join"},
-        {"src": "assets/landing/features/netplay-connection.webp", "label": "Connection"},
-        {"src": "assets/landing/features/netplay-select-host.webp", "label": "Select Host"},
-        {"src": "assets/landing/features/netplay-playing.webp", "label": "In Game"},
+        {"src": "assets/landing/features/netplay-playing.webp", "tile": 0},
+        {"src": "assets/landing/features/netplay-select-host.webp", "tile": 1},
+        {"src": "assets/landing/features/netplay-join.webp", "tile": 2},
+        {"src": "assets/landing/features/netplay-connection.webp"},
       ],
       "mobile": [
-        {"src": "assets/screenshots/mobile/3ds-download-play.webp", "label": "3DS Download Play"},
-        {"src": "assets/screenshots/mobile/ds-download-play.webp", "label": "DS Download Play"},
-        {"src": "assets/screenshots/mobile/netplay-sheet.webp", "label": "Netplay"},
-        {"src": "assets/screenshots/mobile/netplay-cable-link.webp", "label": "GBA Cable Link"},
-        {"src": "assets/screenshots/mobile/netplay-usb.webp", "label": "USB Cable"},
-        {"src": "assets/landing/features/multiplayer-race.webp", "label": "Couch Co-op"},
+        {"src": "assets/screenshots/mobile/3ds-download-play.webp", "tile": 0},
+        {"src": "assets/screenshots/mobile/ds-download-play.webp", "tile": 1},
+        {"src": "assets/screenshots/mobile/wiiu-local-online.webp", "tile": 2},
+        {"src": "assets/screenshots/mobile/netplay-usb.webp"},
+        {"src": "assets/screenshots/mobile/netplay-sheet.webp", "tile": 3},
+        {"src": "assets/screenshots/mobile/netplay-cable-link.webp", "tile": 4},
+        {"src": "assets/landing/features/multiplayer-race.webp", "tile": 5},
       ],
     } %}
     <section id="multiplayer" class="nx-screen nx-sec" aria-labelledby="nx-mp-title">
       <div class="nx-screen__inner">
-        <div data-on="handheld">
+        <div class="nx-mp" data-on="handheld">
           <div class="nx-mp-hero">
+            <div class="nx-mp-bg" aria-hidden="true">
+              {% for s in mp_shots.handheld %}
+              <img class="nx-mp-bg__shot{% if loop.first %} is-active{% endif %}" src="{{ s.src | url }}" alt=""{% if not loop.first %} loading="lazy"{% endif %}{% if s.tile is defined %} data-tile="{{ s.tile }}"{% endif %}>
+              {% endfor %}
+            </div>
             <div>
               <h2 id="nx-mp-title" class="nx-features__title">Multiplayer</h2>
               <p class="nx-sec__lead">Two devices, one press of Y</p>
               <p class="nx-sec__text">Link two TrimUI handhelds - or a handheld and an Android phone - with no IP addresses to type. Save data syncs automatically before the match starts, and your own save is never overwritten.</p>
-            </div>
-            <div class="nx-mp-stage">
-              <div class="nx-features__shots">
-                {% for s in mp_shots.handheld %}
-                <img class="nx-features__shot{% if loop.first %} is-active{% endif %}" src="{{ s.src | url }}" alt="" loading="lazy" data-zoom="{{ s.src | url }}">
-                {% endfor %}
-              </div>
-              <div class="nx-shot-tabs" role="group" aria-label="Handheld multiplayer screenshots">
-                {% for s in mp_shots.handheld %}
-                <button type="button" class="nx-shot-tab{% if loop.first %} is-active{% endif %}" data-shot-idx="{{ loop.index0 }}">{{ s.label }}</button>
-                {% endfor %}
-              </div>
             </div>
           </div>
 
@@ -218,24 +212,17 @@
           </p>
         </div>
 
-        <div data-on="mobile">
+        <div class="nx-mp" data-on="mobile">
           <div class="nx-mp-hero">
+            <div class="nx-mp-bg" aria-hidden="true">
+              {% for s in mp_shots.mobile %}
+              <img class="nx-mp-bg__shot{% if loop.first %} is-active{% endif %}" src="{{ s.src | url }}" alt=""{% if not loop.first %} loading="lazy"{% endif %}{% if s.tile is defined %} data-tile="{{ s.tile }}"{% endif %}>
+              {% endfor %}
+            </div>
             <div>
               <h2 class="nx-features__title">Multiplayer</h2>
               <p class="nx-sec__lead">Play together in the same room - no internet, no accounts</p>
               <p class="nx-sec__text">Every console connects the way its games expect - from one-copy Download Play and Wii U online races on local Wi-Fi to link cables, rollback netplay and four-controller couch co-op.</p>
-            </div>
-            <div class="nx-mp-stage">
-              <div class="nx-features__shots">
-                {% for s in mp_shots.mobile %}
-                <img class="nx-features__shot{% if loop.first %} is-active{% endif %}" src="{{ s.src | url }}" alt="" loading="lazy" data-zoom="{{ s.src | url }}">
-                {% endfor %}
-              </div>
-              <div class="nx-shot-tabs" role="group" aria-label="Android multiplayer screenshots">
-                {% for s in mp_shots.mobile %}
-                <button type="button" class="nx-shot-tab{% if loop.first %} is-active{% endif %}" data-shot-idx="{{ loop.index0 }}">{{ s.label }}</button>
-                {% endfor %}
-              </div>
             </div>
           </div>
 
@@ -315,106 +302,50 @@
 
     {# ── TWO SCREENS & FOLDABLES: DEDICATED DUAL-SCREEN & CLAMSHELL SECTION ── #}
     {% set ds_states = [
-      {"label": "DS & 3DS Split", "fold": "assets/screenshots/mobile/pad-fold-ds.webp", "dual": "assets/screenshots/mobile/dual-screen-ds-split.webp"},
-      {"label": "Library & Details", "fold": "assets/screenshots/mobile/pad-fold-menu.webp", "dual": "assets/screenshots/mobile/dual-screen-menu-details.webp"},
-      {"label": "Game + Panel", "fold": "assets/screenshots/mobile/fold-board-menu.webp", "dual": "assets/screenshots/mobile/dual-screen-regular.webp"},
+      {"label": "DS & 3DS Split", "fold": "assets/screenshots/mobile/pad-fold-3ds.webp", "dual": "assets/screenshots/mobile/dual-screen-3ds-split.webp"},
+      {"label": "Library & Details", "fold": "assets/screenshots/mobile/pad-fold-library-details.webp", "dual": "assets/screenshots/mobile/dual-screen-menu-details.webp"},
+      {"label": "Game + Panel", "fold": "assets/screenshots/mobile/fold-board-3ds-panel.webp", "dual": "assets/screenshots/mobile/dual-screen-3ds-panel-game.webp"},
       {"label": "Quick Panel Swap", "fold": "assets/screenshots/mobile/fold-board-ds-panel.webp", "dual": "assets/screenshots/mobile/dual-screen-ds-panel.webp"},
     ] %}
-    <section id="two-screens" class="nx-screen nx-sec" data-on="mobile" aria-labelledby="nx-ds-title">
+    <section id="two-screens" class="nx-screen nx-sec nx-2s" data-on="mobile" aria-labelledby="nx-ds-title">
       <div class="nx-screen__inner">
-        <div class="nx-mp-hero">
-          <div>
+        <div id="nx-3d-showcase" class="nx-ds-stage nx-2s__grid"
+             data-three-url="{{ 'javascripts/vendor/three/three.module.min.js' | url }}"
+             data-loader-url="{{ 'javascripts/vendor/three/GLTFLoader.js' | url }}"
+             data-fold-glb="{{ 'assets/landing/models/zfold8.glb' | url }}"
+             data-dual-glb="{{ 'assets/landing/models/new_nintendo_3ds_xl.glb' | url }}"
+             data-cover-url="{{ 'assets/landing/mobile/skin-home.webp' | url }}"
+             data-states='[{% for s in ds_states %}{"fold":"{{ s.fold | url }}","dual":"{{ s.dual | url }}"}{% if not loop.last %},{% endif %}{% endfor %}]'>
+          <div class="nx-2s__copy">
             <h2 id="nx-ds-title" class="nx-features__title">Two screens &amp; foldables</h2>
             <p class="nx-sec__lead">Built for hinges and second screens</p>
-            <p class="nx-sec__text">One rule everywhere: the bottom screen is where you act, and the top screen shows you things. Half-fold a phone like a real handheld, play on a dual-screen Android console, or plug in a USB-C display - everything splits into place by itself.</p>
-          </div>
-          <div class="nx-ds-stage">
-            <div class="nx-ds-pair">
-              <figure class="nx-ds-col">
-                <div class="nx-features__shots">
-                  {% for s in ds_states %}
-                  <img class="nx-features__shot{% if loop.first %} is-active{% endif %}" src="{{ s.fold | url }}" alt="" loading="lazy" data-zoom="{{ s.fold | url }}">
-                  {% endfor %}
-                </div>
-                <figcaption class="nx-ds-cap">Foldable hinge</figcaption>
-              </figure>
-              <figure class="nx-ds-col">
-                <div class="nx-features__shots">
-                  {% for s in ds_states %}
-                  <img class="nx-features__shot{% if loop.first %} is-active{% endif %}" src="{{ s.dual | url }}" alt="" loading="lazy" data-zoom="{{ s.dual | url }}">
-                  {% endfor %}
-                </div>
-                <figcaption class="nx-ds-cap">Dual-screen &amp; USB-C</figcaption>
-              </figure>
+
+            <div class="nx-cat-pills nx-2s__pills" role="group" aria-label="3D device view">
+              <button type="button" data-device-focus="both" aria-pressed="true">Both devices</button>
+              <button type="button" data-device-focus="fold" aria-pressed="false">Galaxy Z Fold 8</button>
+              <button type="button" data-device-focus="dual" aria-pressed="false">Dual-screen console</button>
             </div>
-            <div class="nx-shot-tabs" role="group" aria-label="Two-screen layout states">
+
+            <p class="nx-sec__text">One rule everywhere: the bottom screen is where you act, and the top screen shows you things. Half-fold a phone like a real handheld, play on a dual-screen Android console, or plug in a USB-C display - everything splits into place by itself.</p>
+
+            <div class="nx-shot-tabs nx-2s__tabs" role="group" aria-label="Two-screen layout states">
               {% for s in ds_states %}
               <button type="button" class="nx-shot-tab{% if loop.first %} is-active{% endif %}" data-shot-idx="{{ loop.index0 }}">{{ s.label }}</button>
               {% endfor %}
             </div>
+
+            <p class="nx-sec__more">
+              <a class="nx-features__link" href="{{ 'mobile/foldables/' | url }}">Foldables &amp; Large Screens</a>
+              <a class="nx-features__link" href="{{ 'mobile/dual-screen/' | url }}">Dual Screens &amp; External Displays</a>
+            </p>
+          </div>
+
+          <div class="nx-2s__stage">
+            <div class="nx-3d-canvas-wrap" aria-label="Interactive 3D models of a Samsung Galaxy Z Fold 8 and a dual-screen clamshell handheld running NX Redux">
+              <span class="nx-3d-loading" aria-live="polite">Loading 3D models…</span>
+            </div>
           </div>
         </div>
-
-        <ul class="nx-tiles nx-tiles--mp">
-          <li>
-            <a class="nx-tile-link" href="{{ 'mobile/foldables/#half-folded' | url }}">
-              <div class="nx-tile-head"><small class="nx-tile-tag">Foldables · 30°–150°</small><span class="nx-tile-arrow" aria-hidden="true">→</span></div>
-              <strong>Half-folded like a real handheld</strong>
-              <span>Fold a Galaxy Z Fold or Flip partway and the pad skin splits at the crease - game above the hinge, controls and touch screen below.</span>
-            </a>
-          </li>
-          <li>
-            <a class="nx-tile-link" href="{{ 'mobile/dual-screen/#nintendo-ds-and-3ds' | url }}">
-              <div class="nx-tile-head"><small class="nx-tile-tag">DS · 3DS · Wii U</small><span class="nx-tile-arrow" aria-hidden="true">→</span></div>
-              <strong>Native split across both screens</strong>
-              <span>DS and 3DS games take one screen each, and Wii U puts the TV above and the touch GamePad below. Tap SWAP or SELECT + L to trade them.</span>
-            </a>
-          </li>
-          <li>
-            <a class="nx-tile-link" href="{{ 'mobile/dual-screen/#other-games' | url }}">
-              <div class="nx-tile-head"><small class="nx-tile-tag">Save slots · Cheats · RA</small><span class="nx-tile-arrow" aria-hidden="true">→</span></div>
-              <strong>Game Panel for 1-screen consoles</strong>
-              <span>GBA, PS2, GameCube and every other one-screen console fills the top screen while save states, fast forward, achievements and pause menus stay below.</span>
-            </a>
-          </li>
-          <li>
-            <a class="nx-tile-link" href="{{ 'mobile/dual-screen/#the-main-menu' | url }}">
-              <div class="nx-tile-head"><small class="nx-tile-tag">Synopsis · Play time</small><span class="nx-tile-arrow" aria-hidden="true">→</span></div>
-              <strong>Browse below, details on top</strong>
-              <span>Move through your library on the bottom screen while the top screen shows the highlighted game's story, stats, next achievement and resume shot.</span>
-            </a>
-          </li>
-          <li>
-            <a class="nx-tile-link" href="{{ 'mobile/dual-screen/' | url }}">
-              <div class="nx-tile-head"><small class="nx-tile-tag">Plug &amp; play live</small><span class="nx-tile-arrow" aria-hidden="true">→</span></div>
-              <strong>Dual-screen handhelds &amp; USB-C</strong>
-              <span>Built-in second screens on dual-screen Android consoles, clip-on USB-C displays, monitors and TVs switch live without restarting your game.</span>
-            </a>
-          </li>
-          <li>
-            <a class="nx-tile-link" href="{{ 'mobile/foldables/#two-pane-screens' | url }}">
-              <div class="nx-tile-head"><small class="nx-tile-tag">Tablets &amp; unfolded Fold</small><span class="nx-tile-arrow" aria-hidden="true">→</span></div>
-              <strong>Two-pane menus on wide screens</strong>
-              <span>Settings, RetroAchievements, Game Tracker, Artwork and the in-game menu open side by side when there is room, driven by touch or controller.</span>
-            </a>
-          </li>
-        </ul>
-
-        <dl class="nx-systems nx-systems--mp">
-          <div class="nx-systems__group">
-            <dt>Hardware</dt>
-            <dd><ul class="nx-chips"><li>Foldables (Galaxy Z Fold, Z Flip &amp; more)</li><li>Dual-screen Android handhelds</li><li>Clip-on USB-C screens</li><li>Monitors &amp; TVs over USB-C</li><li>Tablets</li></ul></dd>
-          </div>
-          <div class="nx-systems__group">
-            <dt>Two-screen play</dt>
-            <dd><ul class="nx-chips"><li>Nintendo DS</li><li>Nintendo 3DS</li><li>Nintendo Wii U (TV + GamePad)</li><li>Every 1-screen console (Game + Bottom Panel)</li></ul></dd>
-          </div>
-        </dl>
-
-        <p class="nx-sec__more">
-          <a class="nx-features__link" href="{{ 'mobile/foldables/' | url }}">Foldables &amp; Large Screens</a>
-          <a class="nx-features__link" href="{{ 'mobile/dual-screen/' | url }}">Dual Screens &amp; External Displays</a>
-        </p>
       </div>
     </section>
 
@@ -561,20 +492,18 @@
 
     <section id="features" class="nx-screen nx-sec nx-features" aria-labelledby="nx-features-title">
       <div class="nx-screen__inner">
-        <div class="nx-features__head">
-          <div>
-            <h2 id="nx-features-title" class="nx-features__title">Features</h2>
-            <p class="nx-sec__lead">What comes built in</p>
-          </div>
-          <div class="nx-cat-pills" role="group" aria-label="Filter features">
-            <button type="button" data-cat="all" aria-pressed="true">All</button>
-            <button type="button" data-cat="playing" aria-pressed="false">Playing</button>
-            <button type="button" data-cat="look" aria-pressed="false">Look &amp; Controls</button>
-            <button type="button" data-cat="extras" aria-pressed="false">Extras</button>
-          </div>
-        </div>
-
         <div class="nx-features__body">
+          <h2 id="nx-features-title" class="nx-features__title nx-features__eyebrow">Features</h2>
+
+          <div class="nx-features__side">
+            <p class="nx-sec__lead">What comes built in</p>
+            <div class="nx-cat-pills nx-features__pills" role="group" aria-label="Filter features">
+              <button type="button" data-cat="all" aria-pressed="true">All</button>
+              <button type="button" data-cat="playing" aria-pressed="false">Playing</button>
+              <button type="button" data-cat="look" aria-pressed="false">Look &amp; Controls</button>
+              <button type="button" data-cat="extras" aria-pressed="false">Extras</button>
+            </div>
+
           <ul class="nx-list" role="tablist" aria-orientation="vertical" aria-labelledby="nx-features-title">
             {% for f in features %}
             {% set on = "both" if " and " in f.platform else ("mobile" if f.platform == "Mobile" else "handheld") %}
@@ -621,6 +550,7 @@
             </li>
             {% endfor %}
           </ul>
+          </div>
 
           <div class="nx-features__preview">
             {% for f in features %}
@@ -921,12 +851,46 @@
         });
       }
 
+      // Multiplayer backdrop: rotates on its own; pointing at or focusing a tile shows that tile's shot
+      home.querySelectorAll(".nx-mp").forEach(function (mp) {
+        var shots = Array.prototype.slice.call(mp.querySelectorAll(".nx-mp-bg__shot"));
+        var tiles = Array.prototype.slice.call(mp.querySelectorAll(".nx-tiles--mp > li"));
+        if (!shots.length) return;
+        var current = 0;
+        var held = false;
+
+        function show(idx) {
+          current = idx;
+          shots.forEach(function (s, k) { s.classList.toggle("is-active", k === idx); });
+          var tile = shots[idx].dataset.tile;
+          tiles.forEach(function (li, k) { li.classList.toggle("is-shown", tile !== undefined && String(k) === tile); });
+        }
+
+        tiles.forEach(function (li, k) {
+          var shotIdx = shots.findIndex(function (s) { return s.dataset.tile === String(k); });
+          if (shotIdx < 0) return;
+          function hold() { held = true; show(shotIdx); }
+          function release() { held = false; }
+          li.addEventListener("mouseenter", hold);
+          li.addEventListener("mouseleave", release);
+          li.addEventListener("focusin", hold);
+          li.addEventListener("focusout", release);
+        });
+
+        show(0);
+        if (shots.length > 1 && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+          setInterval(function () {
+            if (held || mp.offsetParent === null) return;
+            show((current + 1) % shots.length);
+          }, 4500);
+        }
+      });
+
       // Platform switch
       var buttons = document.querySelectorAll(".nx-switch button");
       var stored = null;
       try { stored = localStorage.getItem("nx-platform"); } catch (e) {}
-      var initial = stored === "handheld" || stored === "mobile" ? stored
-        : (/Android/.test(navigator.userAgent) ? "mobile" : "handheld");
+      var initial = stored === "handheld" || stored === "mobile" ? stored : "mobile";
 
       function setPlatform(platform, save) {
         home.dataset.platform = platform;
@@ -972,7 +936,7 @@
           });
         }
 
-        home.querySelectorAll(".nx-features__pane, .nx-feature__inline, .nx-mp-stage, .nx-ds-stage").forEach(function (container) {
+        home.querySelectorAll(".nx-features__pane, .nx-feature__inline, .nx-ds-stage").forEach(function (container) {
           container.querySelectorAll("[data-shot-idx]").forEach(function (ctrl) {
             ctrl.addEventListener("click", function () {
               setShot(container, Number(ctrl.dataset.shotIdx));
@@ -1153,4 +1117,5 @@
       }
     })();
   </script>
+  <script defer src="{{ 'javascripts/two-screens-3d.js' | url }}?v={{ build_date_utc.strftime('%Y%m%d%H%M%S') }}"></script>
 {% endblock %}
