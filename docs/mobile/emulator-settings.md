@@ -130,6 +130,7 @@ the game, and choose **Game Settings**. The same page opens over the list, for t
   the console's mapping until you change one, and follows it again once
   every button matches the console's. See
   [Button Mapping](controls.md#button-mapping).
+- **Library → Badge** picks the game's [badge](library.md#badges).
 - To go back to the console's settings, press `A` on **Use emulator
   settings**, the last row.
 - `B` goes back to the game list.

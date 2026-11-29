@@ -16,7 +16,9 @@ PCSX2 build for Android phones.
   more than one, pick which in [Settings](#settings).
 - Games open in place: a 4 GB ISO is never copied.
 - **Graphics API** can switch a game to Vulkan. On a phone with an Arm Mali
-  GPU, **Auto** already uses Vulkan: it is much faster there. See
+  GPU, **Auto** already uses Vulkan: it is much faster there. On an Adreno
+  GPU it does once you pick a custom [GPU driver](index.md#gpu-driver)
+  such as Turnip. See
   [Graphics API](index.md#graphics-api).
 - PS2 games need a fast phone. They run at full speed on a Snapdragon 8 Elite
   class phone such as the Galaxy Z Fold.

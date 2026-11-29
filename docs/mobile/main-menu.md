@@ -203,10 +203,9 @@ Cards and squares, the selected one in colour.
 - **Continue card.** Your most recent game, with when you last played it and
   for how long. Press `A` to jump back in. On a fresh install it reads
   **Pick a game** ("Nothing played yet") and opens the Consoles tab.
-- **Pinned tools** sit under it as tiles, each an icon over its name, the
-  same tiles as the [Tools](#tools) tab. If they don't all fit, the last
-  tile is **+N**, which opens the Tools tab.
 - **Pinned games** fill the rows below, each with its name and play time.
+- **Pinned tools** come after them, as cards the size of a game's: the
+  tool's icon over an abstract picture, its name at the bottom left.
 - **Shelves** of games to pick from come last: **Most played**, **New**,
   **Not started** and **Pick up again**, each game with its shelf's badge (a
   **Most played** game's is its play time). See
@@ -224,7 +223,6 @@ Cards and squares, the selected one in colour.
 | `Y` **Netplay** | Play the selected game with another device. Shown for games that have [netplay](netplay.md) |
 | `A` **Resume** / **Play** | Start the selected game. **Resume** continues from its auto-save; **Play** shows when it has none |
 | `A` on a pinned tool | Open the tool |
-| `A` on **+N** | Open the Tools tab |
 
 ??? info "Touch on Home"
     - Tap a card to select it, then tap it again to play or open it. This
@@ -264,24 +262,25 @@ Cards and squares, the selected one in colour.
 ### Carousel
 
 The same games in one row of cards, centred on the screen, with your pinned
-tools in a row of squares underneath. Swipe the carousel to scroll it.
+tools as cards of their own. Swipe the carousel to scroll it.
 
 ![Home in Carousel: Mario Kart DS on the Continue card in colour, its name in the accent with its time, achievements and next achievement, the next game beside it in grey, and the three pinned tools in a row underneath](../assets/screenshots/mobile/home-layout-carousel.webp)
 
-- **The carousel** starts on the **Continue** card (or **Pick a game** on a
-  fresh install), then your pinned games, then the shelf games.
+- **The carousel** opens on the **Continue** card (or **Pick a game** on a
+  fresh install), with your pinned games and then the shelf games to its
+  right. Your pinned tools sit to its left, each an icon over an abstract
+  picture.
 - **Game info** (name, last played, play time, then its genre, year and
-  publisher, or its achievements) shows inside the selected card, its name
-  in your accent. [Game info](layouts.md#game-info) in Layouts picks
+  publisher, or its achievements) shows under the carousel, its name in
+  your accent, so the picture stays clear. [Game info](layouts.md#game-info) in Layouts picks
   between the details and the achievements.
 - **The selection is in colour**, as on [Grid](#grid): the cards beside it
   are grey and dimmed.
 
 | Button | What it does |
 | --- | --- |
-| `Left` / `Right` | Move along the carousel or the tools row. Past either end, switch tab |
-| `Down` | From the carousel, go to the tools row (the square you last used) |
-| `Up` | From the tools row, back to the carousel |
+| `Left` / `Right` | Move along the carousel. Past either end, switch tab |
+| `A` on a pinned tool | Open the tool |
 
 ??? info "More detail"
     - The stats sit on two lines at the top.
@@ -290,14 +289,10 @@ tools in a row of squares underneath. Swipe the carousel to scroll it.
       started**, **Pick up again**, each badged with its shelf name (a **Most
       played** game with its play time). Each shelf holds at most 4 games.
       The shelves show in Carousel on any screen size.
-    - Game info sits at the bottom of the selected card over a dark fade,
-      like the Grid's Continue card. The cards beside it show their picture
-      only.
-    - The tools are icon squares, the same size in portrait and landscape.
-      The carousel and the tools row fill the room between
-      the stats and the tabs; in landscape they sit centred on the screen's
-      height as one group. When the tools don't all fit, the last square is
-      **+N**, which opens the Tools tab.
+    - The cards beside the selected one show their picture only.
+    - The carousel and its caption fill the room between the stats and the
+      tabs; in landscape they sit centred on the screen's height as one
+      group.
 
 ### Minimal
 
@@ -680,14 +675,15 @@ all.
 
 ### Carousel { #games-carousel }
 
-The selected game is large in the middle, with its play time,
-achievement count and next achievement at the bottom of the picture. Its
-name sits below the picture, and its genre and release under the name.
+The selected game is large in the middle. Its name sits below the
+picture, with its game info under it: its genre and release, or its play
+time and achievements, as [Game info](layouts.md#game-info) in Layouts
+picks.
 
 ![Game Boy Advance list in Carousel style: Astro Boy - Omega Factor in the middle in colour, its time, achievements and next achievement on the picture, its name in the accent below with its genre and release, the next game in grey](../assets/screenshots/mobile/game-list-carousel.webp)
 
 ??? info "More detail"
-    - A game's stats sit over a dark fade. The side games get smaller the
+    - The side games get smaller the
       further they are from the middle, and are grey and dimmed. The
       selected game's name is in your accent.
     - The selected game and its caption sit centred on the screen's height.
@@ -767,6 +763,10 @@ title:
       **Carousel, vertical left** / **right**, **Backdrop**, **Backdrop,
       vertical left** / **right** and **Minimal**, in a box as wide as its
       longest name. On two screens the vertical ones are left out.
+    - **Home**, **Consoles**, **Collections** and **Tools** have a
+      **Layout** icon too, for that tab's own layout: Home offers List,
+      Grid, Carousel and Minimal; the others List, Grid, Carousel,
+      Carousel (vertical) and Minimal.
     - **Layout options** and **Achievements panel** in Layouts → Game lists
       hide the Layout and trophy icons. See
       [Layouts](layouts.md#layout-options-and-achievements-panel).

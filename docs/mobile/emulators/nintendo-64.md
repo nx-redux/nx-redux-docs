@@ -71,9 +71,35 @@ Mario Kart 64 doesn't. See [Vibration](../controls.md#game-rumble).
 - Video uses the **GLideN64** plugin. With **Graphics API** set to
   **Vulkan**, it switches to the paraLLEl plugins: more accurate, and
   heavier.
-- Many video options, such as the resolution, only take effect when a game
-  starts. They are in [Emulator Settings](../emulator-settings.md), not on
+- The resolution is set by [3D Resolution](#3d-resolution). Many other
+  video options only take effect when a game starts. They are in [Emulator Settings](../emulator-settings.md), not on
   the in-game menu's **Emulator** page.
+
+## 3D Resolution
+
+**3D Resolution**, under **Display** in the in-game
+[Options](../in-game-menu.md#options), sets how sharply the game is drawn.
+The screen's size doesn't change. Mupen64Plus-Next draws at a whole
+multiple of the Nintendo 64's 320 × 240, up to 8x.
+
+| Mode | What it does |
+| --- | --- |
+| **Auto** (default) | Draws at the scale the picture is shown at, up to **Max Scale** (4x). |
+| **Quality** | As sharp as the display can show. |
+| **Performance** | Draws at **Scale**. |
+
+**Max Scale** shows only in Auto, **Scale** only in Performance. A change
+takes effect at once, on both video plugins, without restarting the game.
+
+??? info "More detail"
+    - On **Vulkan** (paraLLEl) the scale is 1x, 2x, 4x or 8x: the largest
+      not above the one picked. Auto stops at 2x there, and at 1x on
+      a modest GPU (Mali, PowerVR or a mid-range Adreno) or an Adreno on its system driver, where paraLLEl
+      runs slowly. Quality and Performance are limited only by the display.
+    - The app sets GLideN64's screen size and **Native Resolution Factor**,
+      and paraLLEl's upscaling. A size you raised before carries over as
+      Max Scale.
+    - While a [shader](../in-game-menu.md#shaders) is on, Auto draws at 1x.
 
 ## High-resolution texture packs
 

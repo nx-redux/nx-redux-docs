@@ -52,6 +52,29 @@ The software renderer and **VR Mode** are not offered, and PPSSPP's own
 network options are hidden: the app sets them for
 [ad hoc play](#ad-hoc-multiplayer).
 
+## 3D Resolution
+
+**3D Resolution**, under **Display** in the in-game
+[Options](../in-game-menu.md#options), sets how sharply the game is drawn.
+The screen's size doesn't change. PPSSPP draws at a whole multiple
+of the PSP's 480 × 272, up to 10x.
+
+| Mode | What it does |
+| --- | --- |
+| **Auto** (default) | Draws at the scale the picture is shown at, up to **Max Scale**: 3x, or 2x on a modest GPU (Mali, PowerVR or a mid-range Adreno). |
+| **Quality** | As sharp as the display can show. |
+| **Performance** | Draws at **Scale**. |
+
+**Max Scale** shows only in Auto, **Scale** only in Performance. A change
+takes effect at once, on OpenGL ES and Vulkan, without restarting the game.
+
+??? info "More detail"
+    - The app sets PPSSPP's **Rendering Resolution**, so it isn't on the
+      **Emulator** page. One you raised before carries over as Max Scale.
+    - The lists follow the display: a small screen doesn't offer the
+      higher scales.
+    - While a [shader](../in-game-menu.md#shaders) is on, Auto draws at 1x.
+
 ## Ad hoc multiplayer
 
 A game's ad hoc mode links two to four phones on the same Wi-Fi, or two

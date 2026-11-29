@@ -117,8 +117,8 @@ and **Button Mapping** sets each console's buttons by letter.
   crash on the stock Vulkan driver, the notice suggests a custom driver
   or OpenGL ES.
 - **Samsung Xclipse GPUs** (Galaxy Tab S10 FE, Z Flip 8): Graphics API
-  Auto is Vulkan for 3DS, PS2, GameCube, Wii, PSP, PlayStation and
-  Dreamcast, which draw wrong or slower on OpenGL ES there.
+  Auto is Vulkan for 3DS, PS2, GameCube, PSP, PlayStation on SwanStation
+  and Dreamcast, which draw wrong or slower on OpenGL ES there.
 - **PS2 on Adreno:** with a custom GPU driver picked, Auto uses Vulkan
   (Need for Speed Underground 2 from about 40 to 60 fps on the Nova). A
   driver that fails as a game starts is set aside for that game, like

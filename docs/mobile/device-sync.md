@@ -20,7 +20,11 @@ other.
 - **BIOS** files, **collections** and game hashes
 
 Everything else stays on each device: settings, recently played, play time,
-your RetroAchievements login and the `Logs/` folder.
+your RetroAchievements login and the `Logs/` folder. Between two phones,
+each phone's own emulator files under `Saves/` stay too: Dolphin's
+settings, caches and logs, and the 3DS's console identity (its MAC address
+and console settings). Real saves still sync: memory cards, battery saves,
+Wii save data, PSP and PS2 saves, and 3DS SD saves, extra data and Miis.
 
 Sync never deletes anything. When both devices have the same file, the newer
 one wins.
@@ -106,6 +110,10 @@ Sync** notification. A stopped sync keeps the files it already copied.
     - macOS leftovers (`._*` files, `.DS_Store`) are skipped, and so are
       the temporary files an interrupted write leaves behind (`*.tmp`,
       `*.part`).
+    - The phone that starts the sync leaves the per-device emulator files
+      out in both directions, so a phone on an older release still syncs
+      with it. Files an earlier sync already copied stay where they are.
+      **Export saves** still includes everything, as a whole-device backup.
     - Device Sync and [**Import saves**](library.md) don't run at the same
       time. Start during an import says **Wait for the import to finish,
       then sync.**

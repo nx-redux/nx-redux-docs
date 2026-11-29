@@ -151,6 +151,7 @@ group names. Keep a change for the game or the console with
 | **Wii Controller** (Wii) | Controls | Auto, Sideways Wiimote, Wiimote, Wiimote + Nunchuk, Classic Controller | Auto | [Wii](#wii) |
 | **Motion Controls** (Wii) | Controls | Auto, On, Off | Auto | [Motion controls](#motion-controls) |
 | **Button Mapping** | Controls | Opens a page: which controller key does each button | Each button on its own key | [Button Mapping](../controls.md#button-mapping) |
+| **3D Resolution**, **Max Scale**, **Scale** | Display | Auto, Quality, Performance; 1x to 8x | Auto | [3D Resolution](#3d-resolution) |
 | **Frame Skip** | Gameplay | Auto, Off | Off | [Frame Skip](#frame-skip) |
 | **Fill Audio Gaps** | Audio | Auto, On, Off | Auto | [Frame Skip](#frame-skip) |
 
@@ -175,6 +176,32 @@ Dolphin's own options are on the **Emulator** page.
       it.
     - Dolphin's own fixes for a game stay on when you change an option
       while you play.
+
+## 3D Resolution
+
+**3D Resolution**, under **Display** in the in-game
+[Options](../in-game-menu.md#options), sets how sharply the game is drawn.
+The screen's size doesn't change. Dolphin draws at a whole multiple
+of the console's 640 × 528, up to 8x.
+
+| Mode | What it does |
+| --- | --- |
+| **Auto** (default) | Draws at the scale the picture is shown at, up to **Max Scale**: 3x on GameCube and 2x on Wii, or 1x on a modest GPU (Mali, PowerVR or a mid-range Adreno). |
+| **Quality** | As sharp as the display can show. |
+| **Performance** | Draws at **Scale**. |
+
+**Max Scale** shows only in Auto, **Scale** only in Performance. A change
+takes effect at once, on OpenGL ES and Vulkan, without restarting the game.
+GameCube and Wii keep their own values.
+
+??? info "More detail"
+    - The app sets Dolphin's **Internal Resolution**, so it isn't on the
+      **Emulator** page. One you raised before carries over as Max Scale.
+    - In [netplay](#netplay) both phones play at the lower of their two
+      scales.
+    - The lists follow the display: a small screen doesn't offer the
+      higher scales.
+    - While a [shader](../in-game-menu.md#shaders) is on, Auto draws at 1x.
 
 ## Frame Skip
 

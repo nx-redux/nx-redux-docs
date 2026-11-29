@@ -289,6 +289,40 @@ Bracketed region and version text is dropped from names, as on the handheld:
 "Tetris (World) (Rev 1)" shows as "Tetris". If two games would end up with the
 same name, both show their file names.
 
+## Badges
+
+A game can wear one badge by its name, in lists and on its tile. It comes
+from its [MSU-1](emulators/other-systems.md#msu-1) or
+[MSU-MD](emulators/sega.md#msu-md) music, or from a tag in brackets in its
+file name:
+
+| Badge | Tags |
+| --- | --- |
+| **Hack** | `(Hack)`, `(Hack by …)`, `(SMW Hack)`, `[h1]` |
+| **Translated** | `(Translated)`, `[T+Eng]`, `[T-Spa1.0]` |
+| **Proto** | `(Proto)`, `(Prototype)` |
+| **Beta** | `(Beta)`, `(Beta 2)` |
+| **Demo** | `(Demo)`, `(Kiosk Demo)`, `(Sample)` |
+| **Homebrew** | `(Homebrew)`, `(PD)` |
+
+To pick a game's badge yourself, or none, open its
+[Game Settings](emulator-settings.md#game-settings): **Badge** is under
+**Library**, the last group. **Auto** goes back to the badge its file
+gives.
+
+??? info "More detail"
+    - Only words inside `( )` or `[ ]` count, never the title, and a list
+      such as `(USA, Proto)` counts too. `[!]`, `[b1]` and `(Rev 1)` give
+      no badge.
+    - A game in a disc or MSU pack folder is read from the folder's name.
+    - With more than one, your choice wins, then MSU-1 / MSU-MD, then the
+      tags in the table's order.
+    - **None** on an MSU game hides the badge; its music still plays.
+    - The choice stays when you switch the game's emulator, and **Use
+      emulator settings** leaves it alone. It is lost if the file is moved
+      or renamed.
+    - Arcade games aren't read: their files are short set names.
+
 ## Custom display names (map.txt)
 
 --8<-- "map-txt.md"

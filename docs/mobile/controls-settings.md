@@ -60,6 +60,12 @@ change, and `A` opens its page:
 **Adjust buttons** skips this page: it opens the editor on the layout the
 game is showing.
 
+With the phone's auto-rotate off, only the editor for the way the screen
+is turned is offered; both come back when auto-rotate is on. On a screen
+that won't turn at all, such as a landscape-only handheld, an editor it
+can't show closes with **The screen won't turn to portrait** (or
+landscape).
+
 In the editor:
 
 - Tap a group of buttons to select it, and drag it to move it.

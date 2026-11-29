@@ -58,6 +58,31 @@ button. To put it at the bottom, swap `×` and `○`, and `□` and `△`, in
 - `MENU`, or `SELECT` + `START`, opens the [in-game menu](../in-game-menu.md).
 - Games with [DualShock rumble](../controls.md#game-rumble) rumble.
 
+## 3D Resolution
+
+**3D Resolution**, under **Display** in the in-game
+[Options](../in-game-menu.md#options), sets how sharply the game is drawn.
+The screen's size doesn't change. Each emulator sets it its own way.
+
+| Mode | PCSX-ReARMed | SwanStation |
+| --- | --- | --- |
+| **Auto** (default) | 2x, the core's only higher resolution | The scale the picture is shown at, up to **Max Scale** (4x) |
+| **Quality** | 2x | As sharp as the display can show, up to 8x |
+| **Performance** | 1x, the game's own | Draws at **Scale** |
+
+**Max Scale** shows only in Auto; PCSX-ReARMed offers 1x or 2x. A change
+takes effect at once.
+
+??? info "More detail"
+    - PCSX-ReARMed's 2x is its **Enhanced Resolution**, so it isn't under
+      **GPU Plugin** any more. Modes 640 wide or 480 lines tall are
+      already sharp and stay as they are.
+    - On SwanStation with Vulkan, a change made while you play draws at
+      the new scale but keeps the old picture size until the next start.
+    - An option you raised before (**Enhanced Resolution**, or
+      SwanStation's **Resolution Scale**) carries over as Max Scale.
+    - While a [shader](../in-game-menu.md#shaders) is on, Auto draws at 1x.
+
 ## Memory cards
 
 Each game has its own memory card in slot 1, saved in `Saves/PS/` and

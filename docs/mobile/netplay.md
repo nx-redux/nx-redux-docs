@@ -236,6 +236,11 @@ If the two don't match, the joiner is told what to change.
       **Set Emulator to PicoDrive.** when that is one of its own choices.
     - The host flashes **A player using Genesis Plus GX was turned away.**
       and keeps waiting.
+    - On Sega Genesis, Sega CD and 32X both players use the host's
+      [Controller Type](emulators/sega.md#controller-type), so player 2 gets
+      6 buttons when the host has them. Against a handheld or an older
+      phone, both keep the fixed pad as before. A change made during a
+      session applies from the next one.
 
 ### Game Boy Advance link
 
@@ -388,6 +393,18 @@ session and a Cable Link session do earn
 [achievements](retroachievements.md), as each player plays their own game.
 Each device is one player: every controller on the phone, and the
 on-screen pad, play as that player.
+
+### The session card
+
+On two screens, or the Fold's panel screen, the game panel's
+**Shortcuts** page shows a card for the session: your player and whether
+you host, who you're playing with (phones trade their
+[player names](about.md#player-name)), the connection (**Wi-Fi** or **USB
+Cable**), what is off, and **Press MENU to leave** (or to disconnect, in a
+link session). When the session ends it says so, and that the game plays
+on without save states.
+
+### The menu
 
 In a lockstep or rollback match the in-game menu shows only two rows, under **Leave
 netplay?**, with no game panel beside them:

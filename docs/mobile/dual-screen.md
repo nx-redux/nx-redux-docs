@@ -319,8 +319,10 @@ use.
     - The mic itself is turned on and off with the mic button the tile
       shows. Hiding the button turns the mic off.
     - In a [netplay](netplay.md) match, the tiles and the save-state strip
-      are hidden. While a game's [local wireless](local-wireless.md) is
-      on, only **Swap disc** and **Mic** stay.
+      are hidden, and the page shows the
+      [session card](netplay.md#the-session-card) instead. While a game's
+      [local wireless](local-wireless.md) is linked, only **Swap disc** and
+      **Mic** stay.
 
 ### Settings { #panel-settings }
 
