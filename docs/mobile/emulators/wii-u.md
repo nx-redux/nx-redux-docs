@@ -132,6 +132,13 @@ Games that use the GamePad's gyroscope read your phone's: tilt and turn the
 phone as you would the GamePad. In Mario Kart 8, for example, you can steer
 by turning the phone.
 
+Hold the phone at whatever angle is comfortable: the angle you hold it at
+when the game starts counts as the GamePad held upright, so aiming straight
+ahead in a game like Splatoon doesn't need the phone held up straight. To
+set it again, hold the phone the new way and close the in-game menu. Only the
+tilt toward or away from you is set this way; leaning the phone to the side
+still turns the GamePad.
+
 **Motion Controls** (On by default) is in the in-game menu under **Options →
 Controls**, and in [Emulator Settings](../emulator-settings.md). It isn't
 listed on a phone without both an accelerometer and a gyroscope.
@@ -192,8 +199,13 @@ On a Qualcomm Adreno GPU a custom [GPU driver](index.md#gpu-driver) such as
 Turnip may run Wii U games better than the phone's own driver. On the
 Retroid Pocket Nova (Adreno 740), the Stable Turnip driver worked best.
 Some newer Turnip builds crash while the shader cache is being built: if a
-game crashes there, try another driver or the system driver. The **GPU
-driver** row is always shown for Wii U games, under **Display** in
+game crashes there, try another driver or the system driver.
+
+Splatoon needs Turnip on an Adreno GPU: with the phone's own driver its ink
+doesn't work as ground, so you can't swim up inked walls and the tutorial
+can't be finished. Stable Turnip works.
+
+The **GPU driver** row is always shown for Wii U games, under **Display** in
 [Emulator Settings](../emulator-settings.md) and
 [Game Settings](../emulator-settings.md#game-settings).
 
@@ -281,8 +293,32 @@ Cemu has no save states, so for Wii U games:
 
 ## Multiplayer
 
-Wii U games are one player, on the GamePad, on one phone. Netplay isn't
-available: Cemu can't keep two copies of a game in step.
+Up to four people can play on one phone, each on their own controller:
+Player 1 is the GamePad, and Players 2 to 4 are Wii U Pro Controllers. Join
+by pressing a button on a controller, as on any system; see
+[Local Multiplayer](../multiplayer.md). Netplay isn't available: Cemu can't
+keep two copies of a game in step.
+
+A controller can join while the game runs: Mario Kart 8 picks it up at its
+menus. Some games only look for controllers as they start, so if one
+doesn't answer, connect the controller and press a button before the game
+has loaded.
+
+??? info "More detail"
+
+    - Players 2 to 4 map as the GamePad does in [Controls](#controls): by
+      letter, so a controller's `A` is the Pro Controller's `A`. A pad in a
+      Switch mode reports its buttons Nintendo-style, so `A` and `B` come
+      out the other way round from its labels; use its Xbox or X-input mode,
+      or swap them in [Button Mapping](../controls.md#button-mapping).
+    - Games that take only Wii Remotes for extra players, such as Nintendo
+      Land, Mario Party 10 and Wii Party U, don't see Players 2 to 4.
+    - A player set to **Empty** on the [Players page](../multiplayer.md#the-players-page)
+      is unplugged from the game; a controller that drops out keeps its
+      Pro Controller plugged in until it reconnects.
+    - The Pro Controllers count up from Player 2 over the players that
+      have a controller: a controller alone as Player 4 is the game's second
+      player until Player 2 or 3 joins.
 
 ### Local Online
 

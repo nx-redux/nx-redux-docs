@@ -99,7 +99,7 @@ apply.
 | **Menu** | Always | The rows of [the first page](#the-first-page). |
 | **Achievements** | The game has a RetroAchievements set | The game's [achievements](#achievements). |
 | **Cheats** | The emulator takes cheats | The game's [cheats](#cheats), each with a switch. |
-| **Patches** | A PlayStation 2 game | The game's [PCSX2 patches](#patches), each with a switch. |
+| **Patches** | A PlayStation 2, GameCube or Wii game | The game's [patches](#patches), each with a switch. |
 | **Players** | The game has more than one player | Which controller is which player. See [Players](multiplayer.md#the-players-page). |
 
 ![The in-game menu's tab row under the game's header: Menu, Achievements and Cheats, with the Menu tab's rows below and Continue selected](../assets/screenshots/mobile/in-game-menu-panel.webp){ .nx-wide }
@@ -656,33 +656,56 @@ To keep the cheats you turned on, use **Save Changes → Save for game**. See
 
 ## Patches
 
-A PlayStation 2 game's patches are on the **Patches** [tab](#the-game-panel):
-PCSX2's widescreen, no-interlacing, 60 FPS and fix patches for that game, from
-**Tools → Cheats & Patches**. Each patch has a switch: tap the row, or press
-`A` on it with a controller, to turn it **On** or **Off**.
+A PlayStation 2, GameCube or Wii game's patches are on the **Patches**
+[tab](#the-game-panel). For a PS2 game they are PCSX2's widescreen,
+no-interlacing, 60 FPS and fix patches, from **Tools → Cheats & Patches**. For
+a GameCube or Wii game they are Dolphin's own patches for the game (fixes,
+speed hacks, 60 FPS) and its built-in codes for 60 FPS and widescreen, which
+come with the app. Each patch has a switch: tap the row, or press `A` on it
+with a controller, to turn it **On** or **Off**.
 
 ![The in-game menu's Patches tab on Ace Combat 5, with Widescreen 16:9 and No-Interlacing turned On](../assets/screenshots/mobile/in-game-patches.webp){ .nx-wide }
 
-Most patches apply as soon as you go back to the game. Some only apply as the
-game starts. Those show a note under the name, and a **Reset game** row
-appears at the bottom of the list to restart the game for them, after asking:
+On a PS2 game, most patches apply as soon as you go back to the game. Some
+only apply as the game starts. Those show a note under the name, and a
+**Reset game** row appears at the bottom of the list to restart the game for
+them, after asking:
 
 | Note | What it means |
 | --- | --- |
 | **Takes effect after Reset** | You turned on a patch that only applies as the game starts. |
 | **Fully off after Reset** | You turned off a patch that already ran: parts of it stay in the game until it restarts. |
 
+On a GameCube or Wii game there is no **Reset game** row. Patches Dolphin
+turns on by default show as **On**, such as a fix for a black screen effect.
+Most rows apply live. A widescreen row can show a note when you switch it
+during play:
+
+| Note | What it means |
+| --- | --- |
+| **Takes effect at the next area or a fresh start** | GameCube: a widescreen code only widens the game's view when the game sets up its camera, at boot or when it loads a new area. |
+| **Takes effect when the game starts fresh** | Wii: the screen shape applies when the game starts fresh. |
+
+On GameCube, Dolphin switches the picture to 16:9 by itself when the game
+starts drawing widescreen, so nothing looks squashed. Your saved **Aspect
+Ratio** setting is never changed.
+
 To keep the patches you turned on, use
 **Save Changes → Save for game**. See
-[PlayStation 2](emulators/playstation-2.md#cheats-patches).
+[PlayStation 2](emulators/playstation-2.md#cheats-patches) and
+[Nintendo Wii & GameCube](emulators/wii-gamecube.md#patches).
 
 ??? info "More detail"
 
     - With no patches for the game, the tab says **No patches for this game.**
-      and to download them with **Tools → Cheats & Patches**.
+      On a PS2 game it adds how to download them with **Tools → Cheats &
+      Patches**; Dolphin's come with the app, so a GameCube or Wii game has no
+      download line.
     - Until the game's own code has started, the tab says **Loading the
-      game's patches…**. On a fresh start, that's a few seconds after the PS2
-      logo.
+      game's patches…**. On a fresh start, that's a few seconds after the
+      game's own start-up screen.
+    - A code you saved **On** in the **Cheats** tab of a GameCube or Wii game
+      keeps its state and now shows in **Patches**.
     - Widescreen and no-interlacing used to be the **Widescreen Patches** and
       **No-Interlacing Patches** emulator options. If you had them on, they
       start on here for games without saved patches.
@@ -719,7 +742,7 @@ Shaders and Emulator.
 | Choice | What it does |
 | --- | --- |
 | **Save for console** | Save for every game on this console. |
-| **Save for game** | Save for this game only, including the cheats and PS2 patches you turned on. |
+| **Save for game** | Save for this game only, including the cheats and patches you turned on. |
 | **Restore defaults** | Delete the saved settings the game uses now and go back one level: from game to console, or from console to the defaults. |
 
 A game with its own settings uses only those; the console's settings apply
