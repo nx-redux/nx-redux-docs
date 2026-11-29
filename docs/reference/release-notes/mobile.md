@@ -10,7 +10,7 @@ Android handhelds. Download the APK from the
 
 ## v0.8.0
 
-*29 November 2026*
+*29 November 2026 · v0.8.1 on 29 November*
 
 Two new consoles: the **Wii U** on Cemu, with the GamePad as its own
 screen and up to four players, and the **Sega Saturn** on YabaSanshiro.
@@ -190,7 +190,8 @@ and **Button Mapping** sets each console's buttons by letter.
   turn for closes with a message instead of staying black.
 - **Game Switcher** and **Continue** bring a running game back when its
   resume point is on a manual slot, instead of restarting it.
-- **GPU driver:** adding a driver works on Android 9 to 12.
+- **GPU driver:** adding a driver no longer closes the app on Android 12
+  and older. (v0.8.1)
 - **Folder paths** with an emoji or some CJK characters next to an
   escaped character no longer show `?`.
 - **Cable Link over Wi-Fi:** a game file that was moved or deleted says
