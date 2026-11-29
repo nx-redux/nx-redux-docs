@@ -31,9 +31,9 @@ Each system has as many players as the console had controller ports.
 
 | Players | Systems |
 | --- | --- |
-| Up to 4 | Nintendo 64, Nintendo Wii, Nintendo GameCube, Sega Dreamcast, Arcade (FBNeo), TurboGrafx-16 |
+| Up to 4 | Nintendo 64, Nintendo Wii, Nintendo GameCube, Nintendo Wii U, Sega Dreamcast, Arcade (FBNeo), TurboGrafx-16 |
 | 2 | NES and Famicom Disk System, Super Nintendo, Sega Genesis, Master System, SG-1000, Sega CD, 32X, Sega Saturn, PlayStation, PlayStation 2, Atari 2600, Atari 7800, Atari 5200, ColecoVision |
-| 1 | Every other system, such as Game Gear, the Game Boys, Nintendo DS, Nintendo 3DS, Nintendo Wii U, PSP and PICO-8 |
+| 1 | Every other system, such as Game Gear, the Game Boys, Nintendo DS, Nintendo 3DS, PSP and PICO-8 |
 
 ??? info "More detail"
 
@@ -141,6 +141,7 @@ everyone.
 | [PlayStation 2](emulators/playstation-2.md#multiplayer) | Player 2 gets a DualShock 2 like Player 1: both sticks, `L3` and `R3`. Games save to the one memory card in slot 1. |
 | [Sega Genesis, Sega CD, 32X](emulators/sega.md#controller-type) | **Controller Type** applies to Player 2 too. |
 | [Nintendo 64](emulators/nintendo-64.md#rumble) | Each player's Rumble Pak is set in Core Options, from **Player 1 Pak** to **Player 4 Pak**. |
+| [Nintendo Wii U](emulators/wii-u.md#multiplayer) | Player 1 is the GamePad; Players 2 to 4 are Wii U Pro Controllers. A player set to **Empty** is unplugged from the game. |
 | [Nintendo Wii, GameCube](emulators/wii-gamecube.md#multiplayer) | Every player gets Player 1's controller. On Wii, each player shakes with `R2`, and only Player 1 can point or use the phone's motion. |
 
 ## Limits
