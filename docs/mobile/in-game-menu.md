@@ -245,14 +245,16 @@ To set these before a game starts, for a whole emulator or one game, use
 ??? info "More detail"
 
     - The game's cheats are on the [Cheats](#cheats) tab.
-    - Settings the game reads only when it starts aren't here: **Graphics
-      API** ([Graphics API](emulators/index.md#graphics-api)), **GPU
-      driver** ([GPU driver](emulators/index.md#gpu-driver)), **Audio
-      Buffer**, **Local Wireless** in the **Multiplayer** group, **PS2
-      BIOS**, and the Wii's **Wii Screen** and **Pointer** rows. Changing
-      them here would do nothing until the next launch. Set them for one
-      game in [Game Settings](emulator-settings.md#game-settings), or for
-      the console in [Emulator Settings](emulator-settings.md).
+    - Settings the game reads only when it starts show greyed out, with
+      their value and **Change in Game Settings: applies the next time the
+      game starts**: **Graphics API**
+      ([Graphics API](emulators/index.md#graphics-api)), **GPU driver**
+      ([GPU driver](emulators/index.md#gpu-driver)), **Audio Buffer**, the
+      PSP's **Local Wireless**, the Wii U's **Local Online**, **PS2 BIOS**,
+      and the Wii's **Wii Screen** and **Pointer** rows. A change here would
+      do nothing until the next launch. Set them for one game in
+      [Game Settings](emulator-settings.md#game-settings), or for the
+      console in [Emulator Settings](emulator-settings.md).
     - Two things are saved straight away instead: the Nintendo DS layout
       hotkeys (see [Nintendo DS](emulators/nintendo-ds.md#controls)) and
       achievement mutes (`X` on the [Achievements](#achievements) page).
@@ -383,8 +385,8 @@ How the game runs.
   crackle. **Auto** does it while **Frame Skip** is **Off**, where the game
   slows down instead of skipping frames.
 
-**Audio Buffer** is read when the game starts, so it is set in
-[Game Settings](emulator-settings.md#game-settings) or
+**Audio Buffer** is read when the game starts, so here it shows greyed out;
+set it in [Game Settings](emulator-settings.md#game-settings) or
 [Emulator Settings](emulator-settings.md#an-emulators-settings).
 
 ??? info "More detail"

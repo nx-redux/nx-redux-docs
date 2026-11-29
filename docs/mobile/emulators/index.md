@@ -127,7 +127,8 @@ YabaSanshiro draws with OpenGL ES only.
 Which is faster depends on the game and the phone. Try Vulkan on a game that
 runs slowly, and go back if it doesn't help.
 
-The setting is read when the game starts, so it isn't in the in-game menu.
+The setting is read when the game starts, so the in-game menu only shows it,
+greyed out.
 To switch a game to Vulkan:
 
 1. In the game list, press `MENU` on the game, or long-press it, and choose
