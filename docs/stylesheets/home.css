@@ -738,7 +738,6 @@
 .nx-3d-loading[hidden] { display: none; }
 
 .nx-tiles--mp { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-.nx-systems--mp .nx-systems__group { grid-template-columns: 7.5rem minmax(0, 1fr); }
 
 .nx-tile-link {
   display: flex;
@@ -1065,7 +1064,6 @@
   .nx-bar__inner { gap: 0.8rem; padding-inline: 0.8rem; }
   .nx-sec__lead { font-size: 1.35rem; }
   .nx-systems__group,
-  .nx-systems--mp .nx-systems__group { grid-template-columns: 1fr; gap: 0.45rem; }
   .nx-tiles,
   .nx-news { grid-template-columns: repeat(auto-fill, minmax(11.5rem, 1fr)); }
   .nx-tiles--mp { grid-template-columns: 1fr; }
