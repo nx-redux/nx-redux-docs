@@ -248,11 +248,12 @@ To set these before a game starts, for a whole emulator or one game, use
     - Settings the game reads only when it starts show greyed out, with
       their value and **Change in Game Settings: applies the next time the
       game starts**: **Graphics API**
-      ([Graphics API](emulators/index.md#graphics-api)), **GPU driver**
-      ([GPU driver](emulators/index.md#gpu-driver)), **Audio Buffer**, the
-      PSP's **Local Wireless**, the Wii U's **Local Online**, **PS2 BIOS**,
-      and the Wii's **Wii Screen** and **Pointer** rows. A change here would
-      do nothing until the next launch. Set them for one game in
+      ([Graphics API](emulators/index.md#graphics-api)), **Audio Buffer**,
+      the PSP's **Local Wireless**, the Wii U's **Local Online**, and the
+      Wii's **Wii Screen** and **Pointer** rows. **GPU driver**
+      ([GPU driver](emulators/index.md#gpu-driver)) and **PS2 BIOS** aren't
+      shown here at all. A change here would do nothing until the next
+      launch. Set them for one game in
       [Game Settings](emulator-settings.md#game-settings), or for the
       console in [Emulator Settings](emulator-settings.md).
     - Two things are saved straight away instead: the Nintendo DS layout
