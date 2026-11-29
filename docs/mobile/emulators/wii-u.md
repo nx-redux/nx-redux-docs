@@ -118,7 +118,7 @@ There is no stylus mode, so `SELECT` + `R1` isn't a shortcut.
 !!! tip "The layout tip"
     When a game starts, a notice reads **SELECT + Left / Right changes the
     screen layout**, **SELECT + L swaps the screens** and **Play online
-    with nearby devices: Options → Multiplayer → Local Online**. Tap
+    with nearby devices: Game Settings → Multiplayer → Local Online**. Tap
     **Don't show again** to hide it for good. It shows where the layout
     shortcut works.
 
@@ -327,10 +327,10 @@ Worldwide races, with other phones on the same Wi-Fi. There's no Nintendo
 Network or internet involved: one of the phones runs the server for the
 others, picked by itself.
 
-1. Turn on **Local Online** on each phone: in the in-game menu under
-   **Options → Multiplayer**, or in
-   [Emulator Settings](../emulator-settings.md) and Game Settings. It's
-   **Off** by default and applies the next time you start the game.
+1. Turn on **Local Online** on each phone, in Game Settings or
+   [Emulator Settings](../emulator-settings.md) under **Multiplayer**. It's
+   **Off** by default and applies the next time you start the game, so the
+   in-game menu only shows it, greyed out.
 2. Start the game on each phone, all on the same Wi-Fi (or one phone's
    hotspot).
 3. Go online in the game, as on a Wii U.

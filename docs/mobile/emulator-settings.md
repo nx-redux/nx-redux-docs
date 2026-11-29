@@ -74,10 +74,11 @@ What you set here is the console's setting, the same as the in-game menu's
     - The rows read only when a game starts are **Graphics API**
       ([Graphics API](emulators/index.md#graphics-api)), **GPU driver**
       ([GPU driver](emulators/index.md#gpu-driver)), **Audio Buffer**,
-      **Local Wireless**, **PS2 BIOS**, and the Wii's **Wii Screen** and
-      **Pointer** rows
+      the PSP's **Local Wireless**, the Wii U's **Local Online**, **PS2
+      BIOS**, and the Wii's **Wii Screen** and **Pointer** rows
       ([Nintendo Wii & GameCube](emulators/wii-gamecube.md#console-settings)).
-      The in-game menu leaves them out.
+      The in-game menu shows them greyed out, except **GPU driver** and
+      **PS2 BIOS**, which it leaves out.
     - **Button Mapping**, the fast forward rows and the three **Audio**
       rows are there for every console. Button Mapping opens the console's
       mapping; see [Button Mapping](controls.md#button-mapping).

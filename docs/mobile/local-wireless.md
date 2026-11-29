@@ -70,8 +70,9 @@ then nothing is sent on the network.
 Each of the three consoles has a **Local Wireless** option, **Off** by
 default, in the **Multiplayer** group of
 [Emulator Settings](emulator-settings.md), Game Settings and the in-game
-menu's **Options**. It is read when a game starts. Turn it on, on every
-phone, before playing.
+menu's **Options**. Turn it on, on every phone, before playing. On DS and
+3DS it switches in the game too; the PSP reads it when a game starts, so its
+in-game row is greyed out.
 
 | Value | What it does |
 | --- | --- |
