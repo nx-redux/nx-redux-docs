@@ -277,7 +277,7 @@ Below it are up to six tabs. A tab shows only when it applies.
 | **Settings** | Always | Volume and a few picture settings. See [below](#panel-settings). |
 | **Achievements** | The game has a RetroAchievements set | The game's achievements, in your **Achievement sort order**. |
 | **Cheats** | The game's emulator takes cheats | The game's cheats, each with a switch. See [below](#cheats). |
-| **Patches** | A PlayStation 2 game | The game's PCSX2 patches, each with a switch. See [below](#patches). |
+| **Patches** | A PlayStation 2, GameCube or Wii game | The game's patches, each with a switch. See [below](#patches). |
 | **Players** | The game has more than one player | Which controller is which player. See [Local Multiplayer](multiplayer.md#the-players-page). |
 
 ??? info "More detail"
@@ -364,11 +364,11 @@ how to add some. See [Cheats](cheats.md).
 
 ### Patches
 
-Each row shows a PS2 patch's name and its switch. Tap a row to turn it **On**
-or **Off**. A patch that only applies as the game starts shows a note under
-its name, and a **Reset game** row appears at the bottom to restart the game
-for it. See
-[Patches](in-game-menu.md#patches) for the notes. To keep them for next time,
+Each row shows a patch's name and its switch. Tap a row to turn it **On**
+or **Off**. On a PS2 game, a patch that only applies as the game starts shows
+a note under its name, and a **Reset game** row appears at the bottom to
+restart the game for it. GameCube and Wii patches switch live, with no notes.
+See [Patches](in-game-menu.md#patches) for the notes. To keep them for next time,
 use [Save Changes → Save for game](in-game-menu.md#save-changes).
 
 ### Players

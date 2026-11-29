@@ -313,10 +313,30 @@ Player 2's controller.
       handheld can't join: it has no Wii or GameCube.
     - 3 or 4 players over netplay isn't supported.
 
+## Patches
+
+The in-game menu's **Patches** tab lists Dolphin's own patches for the game
+(fixes, speed hacks, 60 FPS) and the built-in codes whose names say 60 FPS or
+widescreen. Those codes are no longer on the **Cheats** tab. Dolphin's patches
+come with the app, so there is nothing to download.
+
+- Each row switches live: no **Reset game** row and no notes.
+- Patches Dolphin turns on by default show as **On**. Nothing else starts on.
+- Turning on a widescreen row switches the picture to 16:9. On GameCube it
+  happens right away, and goes back when the last one is off, without
+  changing your saved **Aspect Ratio** setting. On Wii it applies when the
+  game starts fresh, and the row says **Takes effect when the game starts
+  fresh**.
+- **Save Changes → Save for game** keeps them. See
+  [Patches](../in-game-menu.md#patches).
+- The tab is not there [in a multiplayer session](../in-game-menu.md#in-a-multiplayer-session).
+
 ## Cheats and achievements
 
 - [Cheats](../cheats.md): Dolphin's own codes for the game are listed after
-  the game's first start. The cheat download has no Wii or GameCube codes.
+  the game's first start, except the 60 FPS and widescreen ones, which are on
+  the **Patches** tab ([below](#patches)). The cheat download has no Wii or
+  GameCube codes.
 - [RetroAchievements](../retroachievements.md) works for Wii games in
   `.rvz`, `.iso` and `.wia`, and for GameCube games in every file type above.
   Most `.wbfs` files aren't recognised: convert them to RVZ or ISO. See

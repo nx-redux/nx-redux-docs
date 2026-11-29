@@ -21,7 +21,8 @@ Open **Tools → Cheats & Patches** and choose **Download (about 39 MB)**.
 
 One download covers every supported system: libretro's cheats and PCSX2's
 PS2 patches come down together. Wii and GameCube games use
-Dolphin's own codes instead. See
+Dolphin's own codes instead. Its 60 FPS and widescreen codes are on the
+**Patches** tab; the rest are on the **Cheats** tab. See
 [Nintendo Wii & GameCube](emulators/wii-gamecube.md#cheats-and-achievements).
 
 ??? info "More detail"
