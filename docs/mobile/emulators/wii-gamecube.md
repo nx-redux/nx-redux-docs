@@ -320,16 +320,21 @@ The in-game menu's **Patches** tab lists Dolphin's own patches for the game
 widescreen. Those codes are no longer on the **Cheats** tab. Dolphin's patches
 come with the app, so there is nothing to download.
 
-- Each row switches live: no **Reset game** row and no notes.
+- Rows switch live and there is no **Reset game** row.
 - Patches Dolphin turns on by default show as **On**. Nothing else starts on.
-- Turning on a widescreen row switches the picture to 16:9. On GameCube it
-  happens right away, and goes back when the last one is off, without
-  changing your saved **Aspect Ratio** setting. On Wii it applies when the
-  game starts fresh, and the row says **Takes effect when the game starts
-  fresh**.
+- A widescreen code only widens the game's view when the game sets up its
+  camera. On GameCube that is at boot or when it loads a new area, so a row
+  switched during play says **Takes effect at the next area or a fresh
+  start**. Dolphin switches the picture to 16:9 by itself when the game starts
+  drawing widescreen, so nothing looks squashed. Your saved **Aspect Ratio**
+  setting is never changed.
+- On Wii the screen shape applies when the game starts fresh, and the row says
+  **Takes effect when the game starts fresh**.
 - **Save Changes → Save for game** keeps them. See
   [Patches](../in-game-menu.md#patches).
 - The tab is not there [in a multiplayer session](../in-game-menu.md#in-a-multiplayer-session).
+
+![The second-screen game panel's Patches tab on Super Mario Sunshine: Widescreen switched off with the note Takes effect at the next area or a fresh start, and 60FPS On](../../assets/screenshots/mobile/in-game-patches-gamecube.webp){ .nx-wide }
 
 ## Cheats and achievements
 

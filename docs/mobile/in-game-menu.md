@@ -664,23 +664,28 @@ with a controller, to turn it **On** or **Off**.
 ![The in-game menu's Patches tab on Ace Combat 5, with Widescreen 16:9 and No-Interlacing turned On](../assets/screenshots/mobile/in-game-patches.webp){ .nx-wide }
 
 On a PS2 game, most patches apply as soon as you go back to the game. Some
-only apply as the game starts. Those show a note under the name, and a **Reset game** row
-appears at the bottom of the list to restart the game for them, after asking:
+only apply as the game starts. Those show a note under the name, and a
+**Reset game** row appears at the bottom of the list to restart the game for
+them, after asking:
 
 | Note | What it means |
 | --- | --- |
 | **Takes effect after Reset** | You turned on a patch that only applies as the game starts. |
 | **Fully off after Reset** | You turned off a patch that already ran: parts of it stay in the game until it restarts. |
 
-On a GameCube or Wii game every patch switches live: there are no notes and no
-**Reset game** row. Patches Dolphin turns on by default show as **On**, such
-as a fix for a black screen effect.
+On a GameCube or Wii game there is no **Reset game** row. Patches Dolphin
+turns on by default show as **On**, such as a fix for a black screen effect.
+Most rows apply live. A widescreen row can show a note when you switch it
+during play:
 
-Turning on a widescreen patch also switches the picture to 16:9. On GameCube
-it happens right away, and goes back when the last widescreen patch is off,
-without changing your saved **Aspect Ratio** setting. On Wii the screen shape
-applies when the game starts fresh, and the row says **Takes effect when the
-game starts fresh**.
+| Note | What it means |
+| --- | --- |
+| **Takes effect at the next area or a fresh start** | GameCube: a widescreen code only widens the game's view when the game sets up its camera, at boot or when it loads a new area. |
+| **Takes effect when the game starts fresh** | Wii: the screen shape applies when the game starts fresh. |
+
+On GameCube, Dolphin switches the picture to 16:9 by itself when the game
+starts drawing widescreen, so nothing looks squashed. Your saved **Aspect
+Ratio** setting is never changed.
 
 To keep the patches you turned on, use
 **Save Changes → Save for game**. See
@@ -694,8 +699,8 @@ To keep the patches you turned on, use
       Patches**; Dolphin's come with the app, so a GameCube or Wii game has no
       download line.
     - Until the game's own code has started, the tab says **Loading the
-      game's patches…**. On a fresh start, that's a few seconds after the PS2
-      logo.
+      game's patches…**. On a fresh start, that's a few seconds after the
+      game's own start-up screen.
     - A code you saved **On** in the **Cheats** tab of a GameCube or Wii game
       keeps its state and now shows in **Patches**.
     - Widescreen and no-interlacing used to be the **Widescreen Patches** and

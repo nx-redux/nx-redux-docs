@@ -367,9 +367,11 @@ how to add some. See [Cheats](cheats.md).
 Each row shows a patch's name and its switch. Tap a row to turn it **On**
 or **Off**. On a PS2 game, a patch that only applies as the game starts shows
 a note under its name, and a **Reset game** row appears at the bottom to
-restart the game for it. GameCube and Wii patches switch live, with no notes.
-See [Patches](in-game-menu.md#patches) for the notes. To keep them for next time,
-use [Save Changes → Save for game](in-game-menu.md#save-changes).
+restart the game for it. GameCube and Wii have no **Reset game** row: a
+widescreen row switched during play shows **Takes effect at the next area or a
+fresh start** (GameCube) or **Takes effect when the game starts fresh** (Wii).
+See [Patches](in-game-menu.md#patches) for what the notes mean. To keep them
+for next time, use [Save Changes → Save for game](in-game-menu.md#save-changes).
 
 ### Players
 
