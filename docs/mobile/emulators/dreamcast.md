@@ -148,13 +148,36 @@ save is kept even if the app is closed straight after.
     - The arcade games keep their high scores and cabinet settings in
       `Saves/DC/reicast/`, with the other saves.
 
+## 3D Resolution
+
+**3D Resolution**, under **Display** in the in-game
+[Options](../in-game-menu.md#options), sets how sharply the game is drawn.
+The screen's size doesn't change. Flycast draws at a whole multiple
+of the Dreamcast's 640 × 480, up to 8x.
+
+| Mode | What it does |
+| --- | --- |
+| **Auto** (default) | Draws at the scale the picture is shown at, up to **Max Scale** (3x). |
+| **Quality** | As sharp as the display can show. |
+| **Performance** | Draws at **Scale**. |
+
+**Max Scale** shows only in Auto, **Scale** only in Performance. A change
+takes effect at once, on OpenGL ES and Vulkan, without restarting the game.
+
+??? info "More detail"
+    - The app sets Flycast's **Internal Resolution**, so it isn't on the
+      **Emulator** page. One you raised before carries over as Max Scale,
+      rounded up (960 × 720 becomes 2x).
+    - The lists follow the display: a small screen doesn't offer the
+      higher scales.
+    - While a [shader](../in-game-menu.md#shaders) is on, Auto draws at 1x.
+
 ## Emulator options { #core-options }
 
 Change Flycast's settings on the **Emulator** page of the in-game menu's
 [Options](../in-game-menu.md#options), or outside a game under **Emulator**
-in [Emulator Settings](../emulator-settings.md). **Internal Resolution**,
-under **Emulator → Video**, starts at 640×480, the Dreamcast's own. Higher
-values look sharper but cost speed.
+in [Emulator Settings](../emulator-settings.md). The resolution is set by
+[3D Resolution](#3d-resolution) instead.
 
 ??? info "More detail"
     - **Vblank Pacing** (**Emulator → Performance**) works only with

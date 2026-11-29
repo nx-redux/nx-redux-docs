@@ -70,8 +70,9 @@ never joins. Players are kept until you quit the game.
 
 ## The Players page
 
-In a game with more than one player, the in-game menu's
-[tab row](in-game-menu.md#the-game-panel) has a **Players** tab. On a handheld's
+With more than one controller connected (the built-in controls count as
+one), the in-game menu's [tab row](in-game-menu.md#the-game-panel) has a
+**Players** tab. It appears and goes as pads connect and disconnect. On a handheld's
 [second screen](dual-screen.md#players) it is in the game panel while you
 play. With a controller, `A` on the tab's name opens it as a full page.
 

@@ -116,9 +116,17 @@ PlayStation 2, PSP and Nintendo 3DS. **Graphics API** picks:
 
 | Value | What it does |
 | --- | --- |
-| **Auto** (default) | OpenGL ES. On a phone with an Arm Mali GPU, PlayStation 2 and PSP use Vulkan instead: it is faster there. Nintendo 3DS, Wii and GameCube do too, once a custom [GPU driver](#gpu-driver) is in use for them. |
+| **Auto** (default) | OpenGL ES, except where Vulkan runs better: see the table below. |
 | **OpenGL ES** | OpenGL ES. |
 | **Vulkan** | Vulkan. On Nintendo 64 it also switches to the ParaLLEl-RDP renderer: more accurate, and heavier. |
+
+Where **Auto** uses Vulkan:
+
+| GPU | Vulkan on Auto |
+| --- | --- |
+| Arm Mali | PlayStation 2 and PSP. Nintendo 3DS, Wii and GameCube too, once a custom [GPU driver](#gpu-driver) is in use for them. |
+| Samsung Xclipse (Galaxy Tab S10 FE, Z Flip 8) | Nintendo 3DS, PlayStation 2, GameCube, PSP, PlayStation on SwanStation and Dreamcast. |
+| Qualcomm Adreno | PlayStation 2, once a custom GPU driver such as Turnip is in use for it. |
 
 Nintendo Wii U has no **Graphics API** row: Cemu draws with Vulkan only.
 See [Nintendo Wii U](wii-u.md#graphics). Sega Saturn has none either:
@@ -153,11 +161,18 @@ If your phone can't run Vulkan, the game plays on OpenGL ES instead.
     - A phone without a Vulkan GPU that the app can use stays on OpenGL ES,
       whatever the setting.
     - Where **Auto** uses Vulkan, the row's note says **Auto is Vulkan**.
-      On a Mali phone that is PlayStation 2 and PSP, plus Nintendo 3DS, Wii
-      and GameCube with a custom GPU driver: on the phone's own driver some
-      of their games crash or draw wrongly. The other consoles stay on
-      OpenGL ES in **Auto**: Vulkan was no faster for them there, and less
-      smooth. Pick **OpenGL ES** to go back.
+      On Mali, the 3DS, Wii and GameCube wait for a custom GPU driver
+      because on the phone's own driver some of their games crash or draw
+      wrongly. The other consoles stay on OpenGL ES in **Auto**: Vulkan was
+      no faster for them there, and less smooth. Pick **OpenGL ES** to go
+      back.
+    - On Xclipse, OpenGL ES runs on top of Vulkan, and some games draw
+      wrongly or slower on it. Nintendo 64 and Wii stay on OpenGL ES there:
+      they ran faster on it.
+    - On Adreno, heavy PS2 games reach full speed only on Vulkan with a
+      custom driver (Need for Speed Underground 2: about 40 fps on OpenGL
+      ES, 60 on Turnip). If that driver fails, the game goes back to OpenGL
+      ES, not to the phone's own Vulkan driver.
     - A Nintendo 64 [netplay](nintendo-64.md#netplay) session always runs on
       OpenGL ES.
     - If Vulkan can't start on your phone, the game starts again on OpenGL ES,
@@ -248,12 +263,23 @@ folder, a zip or RetroArch.
   [System files](wii-u.md#system-files).
 - If a BIOS is missing, the game doesn't start and the app names the file it
   needs.
+- A BIOS that is there but wrong is caught too. When it is certainly wrong
+  (another console's file, a Sega CD BIOS of another region, or a size no
+  good dump has), the game doesn't start and the message says why, such as
+  **disksys.rom in Bios/FDS/ is not the Famicom Disk System BIOS: a good
+  dump is 8 KB, this one is 16 KB. Replace it with a good dump.** When its
+  checksum is just unknown (a revision the app doesn't know, or a bad
+  dump), a short notice warns and the game starts.
 
 ??? info "More detail"
     - The message looks like **Sega CD needs a BIOS: put bios_CD_U.bin (or
       bios_CD_E.bin, bios_CD_J.bin) in Bios/SEGACD/**. Sega CD discs are
       region-locked, so a disc asks for its own region's BIOS; see
       [Sega CD BIOS](sega.md#sega-cd-bios).
+    - Files are checked against the same list of good dumps that
+      [Import BIOS](../library.md#import-bios) uses. Names it doesn't know,
+      archives and PS2 revisions it doesn't list are let through; a PS2
+      file is only refused when it is another console's.
     - PCSX-ReARMed uses a real BIOS when present. Dolphin's system files are
       bundled, which is why Wii and GameCube need none.
     - A launch also reads the folders of tags that share its core. So a

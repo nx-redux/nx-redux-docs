@@ -123,8 +123,10 @@ has **Save** and **Load**, for the save state slot you used last.
   it is on.
 - The row hides while the in-game menu is open, and during a
   [netplay](netplay.md) match.
-- While a game's [local wireless](local-wireless.md) is on, save, load,
-  fast forward, rewind and reset are hidden.
+- While a game's [local wireless](local-wireless.md) is linked with
+  another device, save, load, fast forward, rewind and reset are hidden.
+- On the DS and 3DS, **SWAP** sits in the middle of the row, between your
+  buttons, and swaps the two screens.
 
 ### With a controller
 

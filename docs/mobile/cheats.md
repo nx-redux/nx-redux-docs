@@ -49,7 +49,9 @@ With the cheats installed, the page offers **Check for updates** and
   PCSX2's patches have changed, or when the app now has cheats for systems
   your copy doesn't.
 - **Remove** deletes the downloaded files, after asking. Your own cheat files
-  stay.
+  stay. While it runs, and after you cancel an install, the page shows
+  **Removing** or **Cancelling** with its progress until the files are
+  gone.
 
 ??? info "More detail"
 

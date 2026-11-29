@@ -10,7 +10,7 @@ each one's games go and what is special about it. `MENU`, or `SELECT` +
 | Famicom Disk System | `Roms/Famicom Disk System (FDS)/` | FCEUmm | Needed: `disksys.rom` in `Bios/FDS/` (or `Bios/FC/`) |
 | Super Nintendo | `Roms/Super Nintendo ES (SFC)/` | Snes9x, or Supafaust (`SUPA`) | Not needed |
 | Neo Geo Pocket / Color | `Roms/Neo Geo Pocket (NGP)/`, `Roms/Neo Geo Pocket Color (NGPC)/` | RACE | Not needed |
-| TurboGrafx-16 | `Roms/TurboGrafx-16 (PCE)/` | Beetle PCE Fast | CD games only: `syscard3.pce` in `Bios/PCE/` |
+| TurboGrafx-16 | `Roms/TurboGrafx-16 (PCE)/` | Beetle PCE Fast | CD games only: the System Card the **CD BIOS** option picks, in `Bios/PCE/` (`syscard3.pce` by default) |
 | Virtual Boy | `Roms/Virtual Boy (VB)/` | Beetle VB | Not needed |
 | WonderSwan Color | `Roms/Wonderswan Color (WSC)/` | Beetle WonderSwan | Not needed |
 | Atari 2600 | `Roms/Atari 2600 (A2600)/` | Stella 2014 | Not needed |

@@ -374,10 +374,10 @@ underneath, where you left it.
       afterwards.
     - It drops back to the tab underneath by itself when you show its tab
       again, or when it is emptied.
-    - Home's **+N** tile and **Pick a game** open a hidden Tools or
-      Consoles tab the same way. While that tab is hidden, a long press on
-      **+N** or **Pick a game** also opens the hidden-tab menu, which is how
-      touch reaches it when the tab row is hidden.
+    - Home's **Pick a game** opens a hidden Consoles tab the same way.
+      While that tab is hidden, a long press on **Pick a game** also opens
+      the hidden-tab menu, which is how touch reaches it when the tab row is
+      hidden.
 
 ## Reset to defaults
 

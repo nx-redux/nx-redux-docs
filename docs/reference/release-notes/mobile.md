@@ -8,6 +8,198 @@ What changed in each release of NX Redux for Android phones, tablets and
 Android handhelds. Download the APK from the
 [releases page](https://github.com/nx-redux/nx-mobile/releases).
 
+## v0.8.0
+
+*29 November 2026*
+
+Two new consoles: the **Wii U** on Cemu, with the GamePad as its own
+screen and up to four players, and the **Sega Saturn** on YabaSanshiro.
+Wii U **Local Online** races Mario Kart 8 online between phones on the
+same Wi-Fi, with no account or internet. **DS and 3DS Download Play**
+let a friend join a hosted game without owning it, and **Wii, GameCube
+and Dreamcast** join netplay. PS2, GameCube and Wii get a **Patches**
+tab for 60 FPS and widescreen, six more consoles get **3D Resolution**,
+and **Button Mapping** sets each console's buttons by letter.
+
+### New features
+
+- **Wii U.** A built-in console on Cemu. The GamePad is its own screen:
+  on one display the TV shows alone by default, and a second display
+  shows the TV and the GamePad, one each. Up to four players: the
+  GamePad and three Pro Controllers, each joining when its pad takes a
+  slot. Motion takes the way you hold the device when the game starts as
+  the GamePad upright. Your **Player name** reaches the console account
+  and its Mii, **Import BIOS** takes the Mii and font system files, and
+  your own graphic packs go in `Bios/WIIU/customGraphicPacks/`. See
+  [Nintendo Wii U](../../mobile/emulators/wii-u.md).
+- **Wii U Local Online.** A game's own online mode (Mario Kart 8's
+  Worldwide, Regional and Friends races) between NX Redux devices on the
+  same Wi-Fi or one device's hotspot. One device serves, the others
+  connect; no Nintendo Network, account or internet. Off by default:
+  turn it on in **Game Settings → Multiplayer → Local Online**. See
+  [Local Online](../../mobile/emulators/wii-u.md#local-online).
+- **Sega Saturn.** On YabaSanshiro, with its own console list. With
+  `Bios/SATURN/saturn_bios.bin` the real BIOS boots; without it the game
+  starts on the built-in BIOS and says so once. Saves, save states, 3D
+  Resolution (live in game), disc swap through `.m3u`, cheats and
+  achievements all work. See [Sega Saturn](../../mobile/emulators/saturn.md).
+- **DS Download Play.** A **DS Download Play** row at the top of the DS
+  list joins a game hosted nearby, such as Mario Party DS, with nothing
+  of your own: no game, BIOS or firmware. It lists the hosts, downloads
+  the game and starts it. See
+  [DS Download Play](../../mobile/local-wireless.md#ds-download-play).
+- **3DS Download Play.** The same for the 3DS: a friend without the game
+  joins one hosted with Download Play, such as Mario Kart 7. See
+  [3DS Download Play](../../mobile/local-wireless.md#3ds-download-play).
+- **Wii and GameCube netplay.** Two phones on the same Wi-Fi or a hotspot
+  race Mario Kart Wii or Double Dash as players 1 and 2, started from the
+  Netplay menu. Both play at the lower of their two 3D resolutions, and
+  the host's save is the one played and kept. See
+  [Wii and GameCube netplay](../../mobile/emulators/wii-gamecube.md#netplay).
+- **Dreamcast netplay** on Flycast's rollback, also against an NX Redux
+  handheld. Both sides use the real BIOS when theirs match and the
+  built-in one otherwise. See
+  [Dreamcast netplay](../../mobile/emulators/dreamcast.md#netplay).
+- **Patches tab** for PS2, GameCube and Wii. The in-game panel lists the
+  running game's patches (60 FPS, widescreen, fixes), each with a switch.
+  PS2 reads PCSX2's patches from `Cheats/PS2/Patches`; GameCube and Wii
+  list Dolphin's own patches and the built-in 60 FPS and widescreen
+  codes. See [Patches](../../mobile/in-game-menu.md#patches).
+- **3D Resolution** for PSP, GameCube, Wii, PlayStation, Dreamcast and
+  Nintendo 64: Auto, Quality or Performance, and a Max Scale, set by the
+  app and live in game where the emulator allows. Auto follows the
+  picture's size on screen. On a modest GPU (Mali, PowerVR, mid-range
+  Adreno) PSP starts at 2x and PS2, GameCube and Wii at 1x. A resolution
+  you picked before carries over as Max Scale.
+- **Button Mapping** in **Settings → Emulation → Default Settings** and
+  in game under **Options → Controls**: select a row and press a key to
+  bind it, for a console or a game. Face buttons now go by the letter on
+  the key, so a pad's layout is never guessed from its maker; on
+  PlayStation, Sega and arcade, `A` is ✕. **Controller Layout** is
+  removed; a Nintendo layout you saved carries over as the swap. See
+  [Button Mapping](../../mobile/controls.md#button-mapping).
+- **Badges** from file-name tags: Hack, Translated, Proto, Beta, Demo and
+  Homebrew, beside MSU-1 and MSU-MD. **Game Settings → Badge** picks one
+  by hand, or none.
+- **Shortcuts** can be bound to `MENU` + a D-pad direction. See
+  [Shortcuts](../../mobile/in-game-menu.md#shortcuts).
+- **Layout on every tab.** The top-right Layout icon opens a quick layout
+  list on Home, Consoles, Collections and Tools too.
+- **Dreamcast without a BIOS.** A disc with no `dc_boot.bin` boots on
+  Flycast's built-in BIOS instead of being refused, and says so once.
+  NAOMI and Atomiswave still need their BIOS. See
+  [Dreamcast BIOS](../../mobile/emulators/dreamcast.md#bios).
+- **PS2 achievements** on RetroAchievements.
+
+### Improvements
+
+- **Local Wireless is off by default** for DS, 3DS and PSP. Turn it on
+  in **Options → Multiplayer** (PSP: **Game Settings → Multiplayer**);
+  start-of-game tips say where. DS and 3DS
+  switch it live in game, and a game alone in a room (Pokémon Ultra
+  Sun's Festival Plaza) no longer counts as a session, so save states
+  and fast forward stay open. The row shows how many devices you're
+  linked with. See [Local Wireless](../../mobile/local-wireless.md).
+- **3DS rooms on a phone's own hotspot**, as the DS link already did.
+- **PSP ad hoc over the phone-to-phone USB cable**, on its own or from
+  the Netplay menu. A pulled cable moves both phones back to the Wi-Fi.
+  See [PSP over the cable](../../mobile/local-wireless.md#psp-over-the-cable).
+- **Netplay session card.** With two screens the Shortcuts page shows
+  your player, the connection, and who you're playing with: phones now
+  trade player names.
+- **Sega netplay:** both players use the host's Controller Type, so
+  player 2 gets 6 buttons too. Genesis Plus GX and PCSX ReARMed sessions
+  no longer drift apart.
+- **3DS on Mali:** OpenGL ES went from about 22 to 60 fps on a Mali-G76.
+  On 2 GB devices 3DS games no longer close from low memory, on Vulkan or
+  when saving a state. Graphics API Auto uses Vulkan only with a custom
+  GPU driver, since the stock Mali driver crashes Mario Kart 7. After a
+  crash on the stock Vulkan driver, the notice suggests a custom driver
+  or OpenGL ES.
+- **Samsung Xclipse GPUs** (Galaxy Tab S10 FE, Z Flip 8): Graphics API
+  Auto is Vulkan for 3DS, PS2, GameCube, PSP, PlayStation on SwanStation
+  and Dreamcast, which draw wrong or slower on OpenGL ES there.
+- **PS2 on Adreno:** with a custom GPU driver picked, Auto uses Vulkan
+  (Need for Speed Underground 2 from about 40 to 60 fps on the Nova). A
+  driver that fails as a game starts is set aside for that game, like
+  one that crashes it.
+- **Smoother frame pacing** where the screen's refresh rate doesn't fit
+  the game's: a game asks the display for its frame rate, so a 90 Hz
+  tablet switches to 60 Hz instead of dropping frames.
+- **Mario Kart DS** is back to 60 fps on the AYANEO Pocket Air Mini.
+- **BIOS check.** A BIOS file that is there but wrong (another console's
+  file, the wrong region, a bad size) is refused with its own message;
+  one with an unknown checksum warns and the game still starts.
+- **Faster first launch after an update:** only system files that
+  changed are copied (about 12 seconds down to 5 on the AYANEO).
+- **Device Sync** between phones leaves each phone's emulator settings
+  and identity alone (Dolphin's config, the 3DS console identity,
+  caches); real saves still sync. A peer that disappears is given up on
+  after 5 minutes, and a cancel says so.
+- **Save state thumbnails** come from the game's own frame, so they're
+  never black with the picture on a second screen; DS and 3DS show one
+  screen. The resume cover shows where its screen will be, on the top
+  display for a split DS or 3DS game.
+- **Second screen:** a whole picture there takes touch for every console
+  (the Wii pointer, a DS game drawn as one picture), and a shader picked
+  in game reaches it.
+- **In-game menu:** rows read only when the game starts (Graphics API,
+  Audio Buffer, PSP Local Wireless, Wii U Local Online and others) show
+  greyed out with their value and where to change them.
+- **Players tab** shows only with more than one controller, and its rows
+  update when a pad joins.
+- **Appearance** hides Pad skin, Pad theme and Button layout while a
+  controller is connected, and **Reset to defaults** then resets only
+  what the page shows.
+- **Pad skins:** on DS and 3DS, SWAP moves into the touch shortcut strip.
+  Every device shape's layouts are reviewed, flat and half-folded, and a
+  near-square inner screen held sideways gets the fold board. The GBA
+  phone layout puts SELECT and START beside MENU. The skin packs are
+  redrawn with 3D hinges and boards.
+- **Main menu:** quieter button hints aligned to the right, the current
+  tab in the accent colour, smoother tab swipes with fixed headers, and
+  pinned tools as full cards in the Home Carousel and after pinned games
+  in the Home Grid.
+- **Shaders:** crt-geom and other presets with 2D tables run on OpenGL
+  ES 3.0, and **LCD3x Classic** brings back the handheld's older LCD3x
+  look.
+- **Cheat database:** a cancelled install or Remove shows its progress
+  until the files are gone; your own cheat files stay.
+- **RetroAchievements:** a WBFS game RetroAchievements doesn't know
+  suggests RVZ or ISO, which it matches.
+- **Wii:** Auto 3D Resolution starts at 2x.
+
+### Fixes
+
+- **PS2:** quitting soon after a game starts no longer crashes.
+- **GameCube:** Super Mario Sunshine no longer flickers on Vulkan, and a
+  state saved at 1x no longer crashes OpenGL ES at a cold launch on a
+  dual-screen device.
+- **DS:** a game saved before its firmware was added no longer stays on
+  the built-in firmware (its states hung on load).
+- **PC Engine CD:** the BIOS check asks for the System Card the CD BIOS
+  option picks, and the cards are no longer listed as HuCard games.
+- **Quitting:** a quit the system cuts short while it is still saving (a
+  Wii or PS2 state) still saves and ends the game. A game killed mid-play
+  shows the right play time on Home at once.
+- **Controls:** the d-pad keeps moving the in-game menu after a tap on
+  the screen, and the first d-pad press after a touch in the main menu
+  is no longer lost.
+- **Button layout editor:** on a screen that won't rotate, only the
+  orientation it can show is offered, and an editor the screen won't
+  turn for closes with a message instead of staying black.
+- **Game Switcher** and **Continue** bring a running game back when its
+  resume point is on a manual slot, instead of restarting it.
+- **GPU driver:** adding a driver works on Android 9 to 12.
+- **Folder paths** with an emoji or some CJK characters next to an
+  escaped character no longer show `?`.
+- **Cable Link over Wi-Fi:** a game file that was moved or deleted says
+  so.
+- **RetroAchievements:** an unreadable achievements folder shows its
+  error instead of an empty list, and the Progress page sits inside the
+  screen's margins.
+- The Graphics API info's ParaLLEl-RDP line shows on N64 only.
+
 ## v0.7.0
 
 *21 November 2026*

@@ -24,6 +24,10 @@ styles have their own category, [Layouts](layouts.md).
 | [**Button layout**](#button-layout) | Move and resize the on-screen buttons, per console | Default, Custom | Default |
 | [**Reset to defaults**](#reset-to-defaults) | Puts this page back to its defaults | | |
 
+While a controller is connected, **Pad skin**, **Pad theme** and **Button
+layout** are hidden, since the on-screen pad isn't shown. They come back
+when it disconnects.
+
 ## Pad skin
 
 - **On** (default): the [pad skin](controls.md#pad-skins), a whole handheld
@@ -175,4 +179,6 @@ Puts **Pad skin**, **Pad theme**, **Accent**, **Secondary accent** and
 **Text size** back to their defaults, and every console's
 [button layout](#button-layout) back where the skin puts it. It asks first:
 `A` resets, `B` keeps everything. It leaves the [Layouts](layouts.md) page
-alone: that page has its own **Reset to defaults**.
+alone: that page has its own **Reset to defaults**. With a controller
+connected it resets only **Accent**, **Secondary accent** and **Text
+size**, the rows the page shows.

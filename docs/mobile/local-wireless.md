@@ -71,8 +71,13 @@ Each of the three consoles has a **Local Wireless** option, **Off** by
 default, in the **Multiplayer** group of
 [Emulator Settings](emulator-settings.md), Game Settings and the in-game
 menu's **Options**. Turn it on, on every phone, before playing. On DS and
-3DS it switches in the game too; the PSP reads it when a game starts, so its
-in-game row is greyed out.
+3DS it switches in the game too: **Off** leaves at once, **On** joins
+again. The PSP reads it when a game starts, so its in-game row is greyed
+out.
+
+In game, the DS and 3DS row says where you are: **On · linked with 2
+devices**, **looking for others**, or **game's wireless off**. A notice
+shows when a player joins or leaves.
 
 | Value | What it does |
 | --- | --- |
@@ -220,7 +225,8 @@ with no 3DS games gets a **Nintendo 3DS** console with just that row.
 
 ## In a session
 
-While the game's wireless is on, the in-game menu shows only three rows:
+While your phone is linked with another device, the in-game menu shows
+only three rows:
 
 | Row | What it does |
 | --- | --- |
@@ -229,6 +235,9 @@ While the game's wireless is on, the in-game menu shows only three rows:
 | **Quit** | Closes the game. No resume point is written. |
 
 The full menu comes back by itself when the game turns its wireless off.
+A game alone in a room, still looking for others (such as Pokémon Ultra
+Sun's Festival Plaza), isn't a session: the full menu, save states and
+fast forward stay.
 
 The game keeps running under the menu in a room, so the other players
 aren't held up.
@@ -237,7 +246,7 @@ aren't held up.
     A menu left open in a room for 60 seconds disconnects by itself. The
     row counts down, such as **Disconnect (45s)**.
 
-Switched off while the wireless is on:
+Switched off while linked:
 
 - Save states and loading one. A load is refused with a message.
 - Rewind, fast forward and reset.
@@ -254,8 +263,11 @@ looks for the room again. **Reset** does the same.
 **Disconnect** takes your phone out of the room with the game still
 running. The other players' games see you drop out, as if your console
 was switched off: on DS everyone gets the game's own communication error.
-Your phone stays out until the game turns its wireless off and on
-again (on PSP, until you leave ad hoc mode and enter it again); then it
+
+On DS and 3DS, **Disconnect** also switches the **Local Wireless** row to
+**Off** until the game closes; your saved setting is kept. Switch it back
+**On** in **Options → Multiplayer** to join the others again. On PSP your
+phone stays out until you leave ad hoc mode and enter it again; then it
 finds the others as before.
 
 After a session started from the Netplay menu, **Disconnect** does the
