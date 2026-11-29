@@ -311,6 +311,11 @@ can go online again straight away.
 Only the games in the table have Local Online for now. Another game's
 online mode finds no server.
 
+With Local Online off, a game's online mode tries to connect for about 15
+seconds, then shows its connection error, as a Wii U with no network does.
+A game's error messages show as a notice, such as **Error-Code: 103-1101**,
+and the game carries on as if you had pressed OK.
+
 !!! note "Mario Kart 8 drops an idle player"
     A player who doesn't move on for about 20 seconds in a race is
     disconnected by the game itself. Keep driving. Holding `A` against a
