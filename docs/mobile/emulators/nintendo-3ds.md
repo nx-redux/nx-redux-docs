@@ -73,7 +73,8 @@ swap `A` and `B`, and `X` and `Y`, in **Options →
 
 !!! tip "The layout tip"
     When a game starts, a notice reads **SELECT + Left / Right changes the
-    screen layout** and **L3 or SELECT + L swaps the screens**. Tap **Don't
+    screen layout**, **L3 or SELECT + L swaps the screens** and **Play with
+    nearby devices: Options → Multiplayer → Local Wireless**. Tap **Don't
     show again** to hide it for good. It shows where the layout shortcut
     works: not while a pad skin places the screens.
 
@@ -408,8 +409,9 @@ on the same Wi-Fi, or over a USB cable between two phones. Start the game
 on each phone and use the game's own local play menu. See
 [Local Wireless](../local-wireless.md).
 
-- **Local Wireless** is **On** by default, in the **Multiplayer** group of
-  [Emulator Settings](../emulator-settings.md) and Game Settings.
+- Turn on **Local Wireless** first: it's **Off** by default, in the
+  **Multiplayer** group of [Emulator Settings](../emulator-settings.md),
+  Game Settings and the in-game menu's **Options**.
 - Your [Player name](../about.md#player-name) is the console's profile
   name and its Mii's name, which games such as Mario Kart 7 show to the
   others.

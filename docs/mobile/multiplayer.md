@@ -15,7 +15,8 @@ controller.
 Playing on two devices instead, such as two phones or a phone and an NX
 Redux handheld? See [Netplay](netplay.md), or
 [Local Wireless](local-wireless.md) for Nintendo DS, Nintendo 3DS and PSP
-games.
+games, or [Local Online](emulators/wii-u.md#local-online) for Wii U games'
+online modes.
 
 ??? info "More detail"
 
