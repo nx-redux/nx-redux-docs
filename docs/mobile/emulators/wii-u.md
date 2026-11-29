@@ -63,12 +63,11 @@ name beside the image**.
 
 ## System files
 
-Games start without any Wii U system files. Two sets from your own Wii U can
-be added, both optional:
+Games start without any Wii U system files. The console's fonts from your
+own Wii U can be added, optionally:
 
 | Files | What they are |
 | --- | --- |
-| `FFLResHigh.dat`, `FFLResHighLG.dat`, `FFLResMiddle.dat`, `FFLResMiddleLG.dat` | The Mii resources (system title `0005001b-10056000`), which games draw Miis with |
 | `CafeStd.ttf`, `CafeCn.ttf`, `CafeKr.ttf`, `CafeTw.ttf` | The console's fonts (system title `0005001b-10042400`). Without them, Cemu uses stand-in fonts |
 
 Put them in `Bios/WIIU/`, or let [Import BIOS](../library.md#import-bios)
@@ -76,9 +75,10 @@ find them: they're recognised by name and imported as **not verified**. When
 a game starts, they're copied into the Wii U's storage, where games look for
 them.
 
-!!! note "Miis are still faceless"
-    For now, games draw your Mii without a face or a name, even with the Mii
-    resources in place.
+!!! note "Miis are faceless"
+    Games draw your Mii without a face or a name for now. The Mii resources
+    (`FFLRes*.dat`) aren't used: with them, Mario Kart 8 draws a red square
+    around your kart.
 
 ## Controls
 
@@ -150,15 +150,17 @@ keeps its 16:9 shape and fills the room it has.
 | **Picture in picture** | The big screen, with the other small in its top-right corner. |
 | **Side by side** | Next to each other, the same size. |
 
-**Big Screen** picks which screen is the big one (the TV by default), and
-**SWAP** changes it. The GamePad takes touches wherever it is drawn, except
+**Big Screen** picks which screen is the big one, and **SWAP** changes it.
+Until you pick one, it's the GamePad, as it takes touches; with a second
+screen, the TV goes on the picture display. The GamePad takes touches wherever it is drawn, except
 as the small picture-in-picture screen.
 
 Each orientation keeps its own layout, as on the DS: **Layout (portrait)**,
 **Layout (portrait, controller)** (while a controller hides the pad) and
 **Layout (landscape)**. Until you pick one, both are **Single screen**: the
-TV alone, since most games show little or nothing on the GamePad. `SELECT` + `LEFT` / `RIGHT` changes the one
-you're in and saves it for the game straight away.
+big screen alone. Some games show their own screen on the GamePad, such as
+Mario Kart 8's map: **SWAP** shows the TV. `SELECT` + `LEFT` / `RIGHT`
+changes the one you're in and saves it for the game straight away.
 
 ??? info "More detail"
     - With [Pad skin](../appearance.md#pad-skin) on, the skin places the
@@ -322,3 +324,5 @@ online mode finds no server.
       everyone's friend, so Friends lists the other phones.
     - Miis show without a face or a name for now; see
       [System files](#system-files).
+    - A different course from the last race is normal: the players vote,
+      and the game picks at random between the votes.
