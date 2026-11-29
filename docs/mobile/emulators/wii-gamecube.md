@@ -260,7 +260,8 @@ list. Resuming later starts from the point saved when you pressed `HOME`.
 ## Multiplayer
 
 Up to four players can play, each on their own controller; see
-[Local Multiplayer](../multiplayer.md).
+[Local Multiplayer](../multiplayer.md). For two phones, see
+[Netplay](#netplay).
 
 - Every player gets the same controller as Player 1.
 - Each player shakes their own Wiimote with `R2`.
@@ -271,6 +272,46 @@ Up to four players can play, each on their own controller; see
       then, the game sees one player, so a Wii game shows no extra cursors.
     - "The same controller" is the GameCube pad, or the Wii controller the
       game uses.
+
+## Netplay
+
+[Netplay](../netplay.md) is for **2 players on two phones**, on the same
+Wi-Fi or on one phone's hotspot. Both phones run the same game and only
+button presses cross the network (**lockstep**). Pick the game's own
+two-player mode, such as **Multiplayer** in Mario Kart Wii or **Versus** in
+Mario Kart: Double Dash!!: the host is Player 1, and the other phone is
+Player 2's controller.
+
+- **The same game file on both phones.** Same game, same region and
+  revision: copy the file across. Otherwise the host reads **Player 2 has a
+  different copy of this game.** and the joiner **The host has a different
+  copy of this game.**
+- **Both screens show the whole picture**, both halves of a split screen.
+- **Connecting happens after the game opens.** Both screens read **Waiting
+  for player 2...** until the phones meet. The joiner keeps trying for 45
+  seconds and the host waits up to a minute, then **Netplay ended** shows
+  and you go back to the game list.
+- **The same picture on both.** The match runs at the lower of the two
+  phones' **3D Resolution**, with the host's graphics settings, so both
+  draw the game alike.
+- **Controllers.** Each phone plays with its own **Wii Controller** setting
+  (Auto gives Mario Kart Wii the Classic Controller), or the GameCube pad.
+- **Saves.** The host's save goes with the match, and the host keeps its
+  progress. The joiner plays on it: its own save and resume point are left
+  as they were, and the game starts with **Using Dolphin for this match -
+  progress won't be saved.**
+
+??? info "More detail"
+    - Pausing (your menu open, or the app in the background) for more than
+      30 seconds ends the match. After **Netplay ended** the game closes and
+      you go back to the game list.
+    - If the two games drift apart, **Out of sync. Leave and start the match
+      again.** shows. The game keeps running: leave and start again.
+    - Dolphin runs in a stricter mode during a match to keep both phones in
+      step, so a game can run a little slower than on its own.
+    - There is no online play (Nintendo Wi-Fi Connection), and an NX Redux
+      handheld can't join: it has no Wii or GameCube.
+    - 3 or 4 players over netplay isn't supported.
 
 ## Cheats and achievements
 

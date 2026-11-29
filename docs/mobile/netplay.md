@@ -188,6 +188,8 @@ the Virtual Boy, has no `Y` **Netplay**.
 | Arcade | `FBN` | FinalBurn Neo | Lockstep |
 | Nintendo 64 | `N64` | Mupen64Plus-Next | Lockstep, 2 players ([details](emulators/nintendo-64.md#netplay)) |
 | Sega Dreamcast, NAOMI, Atomiswave | `DC` | Flycast | **Rollback**, 2 players ([details](emulators/dreamcast.md#netplay)) |
+| Nintendo GameCube | `GC` | Dolphin | Lockstep, 2 players, between phones ([details](emulators/wii-gamecube.md#netplay)) |
+| Nintendo Wii | `WII` | Dolphin | Lockstep, 2 players, between phones ([details](emulators/wii-gamecube.md#netplay)) |
 | Game Boy / Game Boy Color | `GB`, `GBC` | Gambatte | **GB Link** |
 | Game Boy Advance | `GBA` | gpSP, or mGBA (for games with a Wi-Fi mode, or over the USB Cable) | **GBA Link**, or [Cable Link](#cable-link-over-wi-fi) between two phones |
 | Game Boy Advance | `MGBA` | mGBA, or gpSP | **GBA Link**, Wi-Fi for [games with a Wi-Fi mode](#game-boy-advance-link), or [Cable Link](#cable-link-over-wi-fi) between two phones |
@@ -369,6 +371,9 @@ Your own save is never overwritten by the other player's.
       GX for this match - progress won't be saved.**
     - Only battery saves travel (`.srm` and `.sav`). Save states are never
       copied.
+    - In a Wii or GameCube match the host's save goes with the match rather
+      than before it, and the joiner keeps its own resume point. See
+      [Wii & GameCube](emulators/wii-gamecube.md#netplay).
     - If the copy fails, the join stops with **Could not copy the host's
       saves.** A host that can't share its saves starts the match on empty
       saves and says **Saves not copied - playing on empty saves.**
@@ -408,8 +413,8 @@ A Cable Link session shows **Continue** and **Leave**.
     player sees **Other player paused (30 s)** counting down. Come back
     before it runs out, or the match ends.
 
-In a Dreamcast match the other player sees no countdown: their game
-waits, and the match ends after 30 seconds.
+In a Dreamcast, Wii or GameCube match the other player sees no countdown:
+their game waits, and the match ends after 30 seconds.
 
 A DS, 3DS or PSP game keeps running under your menu instead, and leaves
 the room after 60 seconds: see
@@ -429,8 +434,8 @@ the room after 60 seconds: see
       session it reads **Disconnect ends the link. You keep playing on your
       own save.** While the menu is open, your input stops.
     - Notices show at the top of the screen.
-    - After **Netplay ended** in a Dreamcast match the game closes and
-      you go back to the game list.
+    - After **Netplay ended** in a Dreamcast, Wii or GameCube match the game
+      closes and you go back to the game list.
     - After **Netplay ended** in a lockstep match the menu is
       **Continue** / **Quit**. On a copy the notice reads **Netplay ended -
       progress here won't be saved.**
@@ -470,8 +475,8 @@ plays on. What happens next is on the
 
 - More than two players, except in DS, 3DS and PSP
   [local wireless](local-wireless.md).
-- DS, 3DS and PSP sessions, and Cable Link, with an NX Redux handheld:
-  they are between phones.
+- DS, 3DS, PSP, Wii and GameCube sessions, and Cable Link, with an NX Redux
+  handheld: they are between phones.
 - The handheld's **Hotspot** mode.
 - Systems outside the [table above](#supported-systems).
 - The Super Game Boy (`SGB`): put Game Boy games in `GB` or `GBC` for link
