@@ -124,32 +124,60 @@ the shelf to start it.
     - Signed out of RetroAchievements, the details show the game's info only.
     - With [**Enable**](#settings) off, the main menu uses one screen.
 
-### Apps on the top screen { #apps-on-the-picture-screen }
+### Apps on the two screens { #apps-on-the-picture-screen }
 
-With a second screen in use, apps you open from NX Redux open on the top
-screen, and the menu stays on the bottom one. This covers apps in **Tools**,
-tools pinned to Home, and [Android games](launcher.md).
+With a second screen in use, each screen can hold one app, so you can watch
+a video on the top screen and play an Android game on the bottom one. This
+covers apps in **Tools**, tools pinned to Home, and
+[Android games](launcher.md).
+
+- **The first app opens on the top screen.** The menu stays on the bottom
+  one, and tools and game lists open there as usual.
+- **The next app opens on the bottom screen**, over the menu. The app on the
+  top screen keeps running.
+- **Home from the bottom app** brings the menu back and leaves the top app
+  alone. **Home on the menu** closes the top app.
 
 While an app has the top screen:
 
-- **The menu keeps working below it.** Tools and game lists open on the
-  bottom screen as usual.
 - **A one-screen game plays on the bottom screen only**, so you can watch
   the app while you play. **Use top screen**, in the
   [in-game menu](in-game-menu.md), moves the game up anyway.
-- **A DS or 3DS game takes the top screen**, since it needs both.
+- **A DS, 3DS or Wii U game takes the top screen**, since it needs both.
 
-To have the top screen back, close the app or press Home. You can also tap
-the floating **Top screen** button on the main menu, or choose **Use top
-screen** at the end of the main menu's context menu.
+#### Moving and closing { #moving-apps }
+
+On the main menu, tap the floating **Top screen** button, or press `MENU`:
+the actions are at the end of the menu.
+
+| Action | When it shows | What it does |
+| --- | --- | --- |
+| **Swap screens** | An app on each screen | The two apps trade screens. |
+| **Move … to bottom screen** | An app on the top screen | Moves it down. The top screen is free again. |
+| **Move … to top screen** | An app you opened or moved to the bottom screen | Moves it up. It takes the place of an app that was there. |
+| **Close …** | An app on the top screen | Closes it, and its sound stops. |
+
+Each action names its app, such as **Close Netflix**.
 
 ??? info "More detail"
-    - Home brings the menu's top screen back over the app. The app stays
-      open behind it.
+    - The controller and Home follow the screen you last touched or the app
+      you just opened. While the top screen has them, Home does nothing:
+      touch the bottom screen to have them back.
+    - A closed app is put in the background, as Home does on a phone. It
+      doesn't show on the top screen again by itself.
+    - While only the bottom screen is in use, the top screen shows the
+      backdrop.
+    - An app picked from Android's Recents opens on the bottom screen. It
+      has no move action until you open it from NX Redux.
+    - Some apps restart when they change screen, and a few quit. That is
+      the app's own doing.
+    - Closing the top app pauses whichever app is playing sound, also one
+      in the background.
     - After a game that took the top screen, the menu has it again.
     - The **Top screen** button shows on a touchscreen only.
     - Highlighting **Apps** in Tools shows nothing on the top screen. `A`
       opens it on the bottom screen, like any other tool.
+    - Opening the app that is already on the top screen keeps it there.
 
 ## Settings
 
@@ -391,8 +419,10 @@ are closed, an app that isn't allowed is sent back from either screen. See
 
 ## Limits
 
-- While an app covers the bottom screen, the top screen's page hides until
-  you come back.
+- While an app covers the bottom screen, the top screen shows the backdrop
+  until you come back, unless an app is there.
+- After an update of NX Redux, an app left on the top screen has no
+  **Close** action until you open it from NX Redux again.
 - The panel can't be driven with buttons. Its tabs in the
   [in-game menu](in-game-menu.md) on one screen can.
 - The panel's Settings tab has no brightness row.

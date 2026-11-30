@@ -56,7 +56,8 @@ An app in Tools opens like any other tool, and its own `MENU` offers **Pin**
 or **Unpin** and **Remove from Tools**.
 
 On [two screens](dual-screen.md#apps-on-the-picture-screen), an app opens
-on the top screen.
+on the top screen, and the next one on the bottom screen while the first
+still runs.
 
 ??? info "More detail"
     - Apps you put in the Android console aren't listed here.

@@ -136,7 +136,7 @@ with these differences:
 - **A lock icon** sits after Search at the top of the main menu's pages. It
   asks for your PIN.
 - **Game menus are shorter.** `MENU` on a game offers only what plays it
-  (Netplay and **Use top screen** included), pins it or takes it off
+  (Netplay and the [top screen's actions](dual-screen.md#moving-apps) included), pins it or takes it off
   Recent, and its achievements. Game Settings, hiding, renaming, art,
   collections and the Emulator and Console choices are left out.
 - **No pinned tools.** Tools and apps pinned to Home are hidden while Kids
