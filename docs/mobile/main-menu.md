@@ -872,9 +872,9 @@ the current one; `B` returns.
       have no menu of their own, such as a console, get a menu with just
       these, captioned **NX Redux**.
     - On two screens, while an Android app holds the top screen, the menu
-      ends with **Use top screen**, which takes the screen back. With
-      touch, a floating **Top screen** button does the same. See
-      [Dual Screens](dual-screen.md).
+      ends with the actions that swap, move or close it. With touch, a
+      floating **Top screen** button lists the same. See
+      [Dual Screens](dual-screen.md#moving-apps).
 
 ## Search
 
