@@ -59,7 +59,7 @@ Arcade games run on the bundled **FinalBurn Neo** core.
 
 !!! warning "Don't rename the zips"
     FBNeo finds a game by its short zip name (`sf2.zip`). The game list shows
-    the readable title anyway. To pick your own name, use **Rename Rom** or a
+    the readable title anyway. To pick your own name, use **Rename** or a
     `map.txt` alias.
 
 ## Options

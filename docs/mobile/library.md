@@ -230,8 +230,8 @@ An Unassigned game can't start until it has a console. To give it one:
     - **Console** lists every console whose emulator can run the file's type.
       A zip or 7z file is unpacked at launch, so every console is offered for
       it.
-    - The context menu for an Unassigned game offers only **Hide Game**,
-      **Rename Rom** and **Console**.
+    - The context menu for an Unassigned game offers only **Hide game**,
+      **Rename** and **Console**.
 
 ## Disc games in their own folder
 
@@ -327,7 +327,7 @@ gives.
 
 --8<-- "map-txt.md"
 
-**Rename Rom** in the game-list context menu writes these aliases for you.
+**Rename** in the game-list context menu writes these aliases for you.
 
 ??? info "More detail"
     For games in an extra folder, the alias goes into a `map.txt` under
@@ -336,7 +336,7 @@ gives.
 
 ## Collections
 
-Use **Add to Collection** in the game-list context menu.
+Use **Add to collection** in the game-list context menu.
 
 --8<-- "collections.md"
 

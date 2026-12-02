@@ -23,11 +23,10 @@ buttons work without one, and the icons stand in for `SELECT` and `START`.
       grid, a carousel or Minimal (just the names), and game lists have one
       more style, Backdrop.
     - While [Button hints](layouts.md#page-title-and-button-hints) is on, a
-      hint or two sit at the right of the tab row, where there is room:
+      few hints sit at the right of the tab row, where there is room:
       `SELECT` **Recent**, `START` **Search**, and `Y` **Netplay** first on a
-      Home game that has it. One shows upright, two sideways: sideways on
-      such a game that is **Netplay** and **Recent**, and **Search** is left
-      to its icon.
+      Home game that has it. An upright screen has room for one, a sideways
+      one for more; what does not fit is left to its icon.
     - Game lists, Recent, search results and the tools have a full hint bar
       while Button hints is on.
     - The on-screen pad is a [pad skin](controls.md#pad-skins) drawn round
@@ -91,10 +90,10 @@ tabs.
 | `START` | [Search](#search) your games (the **Search** icon) |
 
 ??? info "More detail"
-    - With **Page title** hidden in
-      [Layouts](layouts.md#page-title-and-button-hints) there is no tab row,
-      and `L1` / `R1` switch tabs. Home's stats move into a header at the
-      top, beside the icons.
+    - The tab row always shows. **Page title** hidden in
+      [Layouts](layouts.md#page-title-and-button-hints) empties the row at
+      the top instead (Home's stats, a game list's title), and keeps its
+      room.
     - With only one tab left, an **NX Redux** title stands in its place. The
       same goes for a tab opened over another.
     - `SELECT` and `START` act when you let go of them. Pressed together,
@@ -145,7 +144,8 @@ long-press for the menu.
 ??? info "More detail"
     - A month without play shows **No play yet** on the first line, and no
       second line.
-    - [Stats](layouts.md#home-stats) in Layouts → Home hides the strip.
+    - [Stats](layouts.md#home-stats) in Layouts → Home hides the strip, and
+      so does **Page title** hidden. Its room stays either way.
       [Extra info](layouts.md#extra-info) hides the play time and
       achievements on the cards.
     - The `Y` **Netplay** and `MENU` buttons work without hints; **Netplay**
@@ -249,8 +249,8 @@ Cards and squares, the selected one in colour.
       away come the tool tiles in one row, then the other pinned games. A
       narrow landscape phone keeps the row on the first screen, under a
       shorter Continue card.
-    - With the stats strip or the tab row hidden, their room goes to the
-      Continue card.
+    - With the stats strip hidden its room stays empty, so the cards keep
+      their size.
     - The shelves show on every screen size, portrait and landscape alike,
       one after another with no labels. Their cards are the pinned games' size, in
       the same grid: two to a row in portrait, four on a tablet. A shelf
@@ -322,8 +322,8 @@ The default layout. Just the names, big, on plain black: no art, no cards.
 
 ## Pinning games and tools
 
-- **Pin a game:** press `MENU` on it in a game list and choose **Pin Item**.
-  **Unpin Item** removes it again. On Home, `MENU` on the Continue card or a
+- **Pin a game:** press `MENU` on it in a game list and choose **Pin to Home**.
+  **Unpin from Home** removes it again. On Home, `MENU` on the Continue card or a
   shelf game offers **Pin**, and on a pinned game **Unpin**.
 - **Pin a tool:** press `MENU` on it in the Tools tab and choose **Pin**.
   **Unpin** removes it.
@@ -352,7 +352,7 @@ and [title icons](#title-icons).
 | `L2` / `R2` | Jump to the first game of the previous or next letter |
 | `Left` / `Right` | Switch tabs, as on the other tabs |
 | `A` **Resume** / **Open** | Launch the game |
-| `X` **Achievements** | Open the [achievements panel](#achievements-panel) |
+| `X` **Details** | Open the [Details panel](#details-panel) |
 | `Y` **Netplay** | Play the game with another device, for games that have [netplay](netplay.md) |
 | `MENU` **Options** | The game's [context menu](#context-menus) |
 | `SELECT` | Open the [Game Switcher](game-switcher.md) |
@@ -368,10 +368,11 @@ like the other [hidden tabs](#hidden-tabs).
     - The **Search** icon and `START` search every game here, not only this
       list, since the list already holds them all.
     - A ROM's `MENU` has the items of a [search result](#context-menus); an
-      Android game's has **Pin Item** / **Unpin Item** and its art item.
-    - With Button hints on, the hints that fit sit at the right of the tab
-      row: `R2` **Jump** first, then **Options**, **Achievements**,
-      **Netplay** and `A`.
+      Android game's has **Pin to Home** / **Unpin from Home** and its art
+      item.
+    - With Button hints on, up to three hints sit at the right of the tab
+      row, fewer when they do not fit: **Options**, **Netplay**,
+      **Details**, then `R2` **Jump**.
     - `Left` / `Right` switch tabs as on any tab: always in List, Minimal
       and a vertical Carousel or Backdrop, past the ends of a row in a
       horizontal one, and from the first or last column in a Grid.
@@ -512,7 +513,7 @@ once you have a collection, and `A` **Open** opens its
 To build one from a game list:
 
 1. Press `MENU` on a game.
-2. Choose **Add to Collection**.
+2. Choose **Add to collection**.
 3. Pick an existing collection, or **New Collection…** to make one and name
    it.
 
@@ -589,19 +590,22 @@ lists' style from [Layouts](layouts.md#game-lists): **List**, **Grid**,
 list.
 
 The selected game shows when you last played it and your total play time
-("Today - 11m 0s"), then its genre and its year and publisher. Game names
-leave out the region and version text in brackets.
+("Today, 3h 16m total"). Besides that it shows either your achievement
+progress or its genre, year and publisher, as
+[Game info](layouts.md#game-info) in Layouts picks. Game names leave out
+the region and version text in brackets.
 
-By default a game that has achievements shows your achievement progress in
-place of the genre and release; set [Game info](layouts.md#game-info) in
-Layouts to **Details** to keep the genre and release.
+A List, Grid or Minimal list has one info line for this under its title,
+after the game's place in the list ("Game Boy Advance 3 / 15"): the play
+time of a game you have played, else what Game info picks. A Carousel's or
+Backdrop's caption has room for both.
 
 | Button | What it does |
 | --- | --- |
 | `MENU` **Options** | Open the game's context menu |
 | `SELECT` | Open the [Game Switcher](game-switcher.md) |
 | `START` | [Search](#searching-a-game-list) this list |
-| `X` **Achievements** | Open the [achievements panel](#achievements-panel) |
+| `X` **Details** | Open the [Details panel](#details-panel) |
 | `Y` **Netplay** | Play the game with another device. Shown for games that have [netplay](netplay.md) |
 | `B` | Return to the tab |
 | `A` **Resume** / **Open** | Launch the game. **Resume** continues from its auto-save; **Open** shows when it has none |
@@ -618,14 +622,16 @@ come first, then `A` to `Z`, then names starting with an accented letter.
 first and last game. Hold either button to keep going.
 
 ??? info "More detail"
-    - The genre shows as outlined pills, as many as fit the line, and
+    - The genre shows as solid white pills, as many as fit the line, and
       **Game** for a game with none. The details come from ScreenScraper
       with the art; see [Game info](artwork.md#game-info).
     - With **Game info** on **Achievements** (the default), a game with
       achievements shows your progress and the next achievement to go for.
       This needs you signed in to [RetroAchievements](retroachievements.md).
-    - A horizontal Carousel and a Grid have room for both, so they show the
-      details and the achievements whatever **Game info** says.
+    - In a caption that holds both, the achievements come before the play
+      time.
+    - The one info line falls back: a game you have not played shows what
+      **Game info** picks, else the other kind, else a **Game** tag.
     - On two screens the top screen shows the game's details, so the list
       leaves its info line out, and a vertical Carousel or Backdrop is drawn
       as its horizontal one. See [Dual Screens](dual-screen.md).
@@ -651,12 +657,11 @@ or in a box (see [List art](layouts.md#list-art)).
 `Up` and `Down` wrap at the ends, as on a [tab](#consoles-list).
 
 ??? info "More detail"
-    The selected game's info sits under the list's title, with half a row's
-    gap before the games. While the trophy icon shows, a second line under
-    it is kept for the release or the next achievement, so the list never
-    moves. With [Page title](layouts.md#page-title-and-button-hints)
-    hidden, the info moves to the bottom row, where the hints would be,
-    while Button hints is hidden or with touch alone.
+    The selected game's info is one line under the list's title, with half
+    a row's gap before the games. The line's room is always kept, so the
+    list never moves. With
+    [Page title](layouts.md#page-title-and-button-hints) hidden the title
+    and the info line are left out and the rows stay where they are.
 
     The list fades out at the edge where more games scroll in, with no scroll
     arrows.
@@ -665,10 +670,9 @@ or in a box (see [List art](layouts.md#list-art)).
 
 Rows of tiles with each game's screenshot, scrolling up and down as on
 [Consoles](#consoles-grid). The selected tile is in colour with its name in
-your accent; the others are grey and dimmed, their names too. The selected
-game's play time and achievements sit under the list's title, and its genre
-and release inside its tile. While the title is hidden, the tile holds them
-all.
+your accent; the others are grey and dimmed, their names too. A tile shows
+the game's name only; the selected game's info line sits under the list's
+title.
 
 ![Game Boy Advance list in Grid style: Astro Boy - Omega Factor selected in colour, its name in the accent with its genre and release in the tile, its time and achievements under the title, the other games in grey](../assets/screenshots/mobile/game-list-grid.webp)
 
@@ -706,8 +710,8 @@ places when it has achievements.
 ### Minimal { #games-minimal }
 
 The games' names alone, big, as on [Minimal Home](#minimal), under the page
-title: no art. The selected game's info sits under the title while the title
-shows. `Up` and `Down` wrap as a
+title: no art. The selected game's info line sits under the title. `Up` and
+`Down` wrap as a
 [List](#games-list) does.
 
 ![Game Boy Advance list in Minimal, Bomberman Tournament selected in the accent, the other game names outlined and fading away from it](../assets/screenshots/mobile/game-list-minimal.webp)
@@ -720,8 +724,8 @@ shows. `Up` and `Down` wrap as a
 
 A Carousel or Backdrop game list can run down the screen (see
 [Orientation](#orientation)). The caption's name wraps onto up to three
-lines, and the play time, the genre or trophy count, and the release or
-next achievement each take a line of their own. The stack sits on
+lines, and the trophy count and next achievement or the genre and release,
+and the play time, each take a line of their own. The stack sits on
 the left and the details on the right; set **Alignment** in
 [Layouts → Game lists](layouts.md#game-lists) to **Right** to swap the sides.
 
@@ -753,24 +757,25 @@ title:
 | **Recent** | Open the [Game Switcher](game-switcher.md) |
 | **Search** | [Search](#searching-a-game-list) this list |
 | **Layout** | Pick the game list layout. It applies to every game list. See [Menu Layouts](layouts.md) |
-| Trophy | Open or close the [achievements panel](#achievements-panel) |
+| Info | Open or close the [Details panel](#details-panel) |
 
-![The Layout dropdown open from the title icons over the Game Boy Advance list, with Backdrop ticked](../assets/screenshots/mobile/game-list-layout-menu.webp)
+![The Layout menu open from the title icons over the Game Boy Advance list, with Backdrop the layout in use](../assets/screenshots/mobile/game-list-layout-menu.webp)
 
 ??? info "More detail"
-    - The **Layout** dropdown offers **List**, **Grid**, **Carousel**,
-      **Carousel, vertical left** / **right**, **Backdrop**, **Backdrop,
-      vertical left** / **right** and **Minimal**, in a box as wide as its
-      longest name. On two screens the vertical ones are left out.
+    - The **Layout** menu is a grid of glyphs: **List**, **Grid**,
+      **Carousel**, **Carousel, vertical left** / **right**, **Backdrop**,
+      **Backdrop, vertical left** / **right** and **Minimal**. The layout
+      in use is bright, the others dim. On two screens the vertical ones
+      are left out.
     - **Home**, **Consoles**, **Collections** and **Tools** have a
       **Layout** icon too, for that tab's own layout: Home offers List,
       Grid, Carousel and Minimal; the others List, Grid, Carousel,
       Carousel (vertical) and Minimal.
-    - **Layout options** and **Achievements panel** in Layouts → Game lists
-      hide the Layout and trophy icons. See
-      [Layouts](layouts.md#layout-options-and-achievements-panel).
-    - Without a touchscreen only **Recent** shows; `START`, `X` and
-      Layouts stand in for the rest.
+    - **Layout options** and **Details panel** in Layouts → Game lists
+      hide the Layout and info icons. See
+      [Layouts](layouts.md#layout-options-and-details-panel).
+    - Without a touchscreen no icons show; `SELECT`, `START`, `X` and
+      Layouts stand in for them.
     - With Page title hidden, the icons stay at the top right of the page.
 
 ### Searching a game list
@@ -785,43 +790,59 @@ Matching works as in [Search](#how-matching-works).
     The results are titled with the list and your words, such as **Sega
     Genesis: sonic**.
 
-### Achievements panel
+### Details panel
 
-While you are signed in to [RetroAchievements](retroachievements.md), `X` or
-the trophy icon opens a panel from the right with the selected game's
-achievements. See [RetroAchievements on game lists](retroachievements.md#on-game-lists)
-for its buttons.
+`X`, or the info icon, opens a panel from the right for the selected game.
+It has two tabs, **Details** and **Achievements**; `L1` / `R1` or a tap
+switch between them.
+
+- **Details**: the game's screenshot with its box on the corner, then its
+  genre, year and publisher, and what the game is about.
+- **Achievements**: the game's achievements, while you are signed in to
+  [RetroAchievements](retroachievements.md). See
+  [RetroAchievements on game lists](retroachievements.md#on-game-lists)
+  for its buttons.
 
 ![The achievements panel over the Game Boy Advance list: Astro Boy - Omega Factor (0 of 66) and its achievements with their points and descriptions, Riding the Metro selected](../assets/screenshots/mobile/achievements-panel.webp)
 
 ??? info "More detail"
+    - The panel opens on **Details** when the game has details.
+    - Signed out, there is no Achievements tab, and a game with details
+      shows them alone. A game with neither has no panel.
+    - Android games have no panel. On two screens the top screen already
+      shows the details, so the panel is achievements only.
+    - The box on the screenshot is the kind
+      [Backdrop art](layouts.md#backdrop-art) names: 3D box, 2D box or
+      wheel.
     - Tapping the selected game's name or info line opens the panel too.
-    - The panel is at least 320 dp wide and never more than 80% of the
-      screen it slides over.
-    - With **Achievements panel** hidden, `X` still opens it, and the game's
-      menu ends with **Achievements**.
+    - The panel is at least 360 dp wide and never more than 80% of the
+      screen it slides over. A long text fades at the edge where more
+      scrolls in.
+    - With **Details panel** hidden in Layouts, `X` still opens it, and the
+      game's menu gains a **Details** item.
 
 ## Context menus
 
 Press `MENU` on a game to see what you can do with it. The menu depends on
-where the game is listed.
+where the game is listed. Its items come in named groups: **Play**,
+**Organise**, **Set up** and **This list**.
 
 ![Bomberman Tournament's context menu in the Game Boy Advance list, in two columns: Play from start, Pin Item, Hide Game, Rename Rom, Add to Collection, Game Settings, Netplay, Change art and Emulator](../assets/screenshots/mobile/context-menu.webp)
 
-| Item | What it does |
-| --- | --- |
-| **Play from start** | Start the game from the beginning instead of its auto-save. Shown first when the game has one |
-| **Pin Item** / **Unpin Item** | Pin the game to Home, or take it off |
-| **Hide Game** | Hide the game from its list |
-| **Rename Rom** | Change the name the list shows |
-| **Add to Collection** | Add the game to a collection, or start a new one |
-| **Game Settings** | This game's own emulator settings. See [Emulator Settings](emulator-settings.md) |
-| **Netplay** | Play the game with another device. See [Netplay](netplay.md) |
-| **Fetch art** | Download art for this game. See [Artwork](artwork.md) |
-| **Change art** | Pick this game's pictures from every source, in place of **Fetch art** once the game has art. See [Change art](artwork.md#change-art) |
-| **Emulator** | Pick which emulator runs this game. See [Emulators](emulators/index.md) |
-| **Remove from Collection** | Take the game out of the collection you are in |
-| **Achievements** | Open the [achievements panel](#achievements-panel). Shown last, only while its icon is hidden |
+| Group | Item | What it does |
+| --- | --- | --- |
+| Play | **Play from start** | Start the game from the beginning instead of its auto-save. Shown first when the game has one |
+| Play | **Netplay** | Play the game with another device. See [Netplay](netplay.md) |
+| Organise | **Pin to Home** / **Unpin from Home** | Pin the game to Home, or take it off |
+| Organise | **Add to collection** | Add the game to a collection, or start a new one |
+| Organise | **Hide game** | Hide the game from its list |
+| Organise | **Rename** | Change the name the list shows |
+| Set up | **Game Settings** | This game's own emulator settings. See [Emulator Settings](emulator-settings.md) |
+| Set up | **Fetch art** | Download art for this game. See [Artwork](artwork.md) |
+| Set up | **Change art** | Pick this game's pictures from every source, in place of **Fetch art** once the game has art. See [Change art](artwork.md#change-art) |
+| Set up | **Emulator** | Pick which emulator runs this game. See [Emulators](emulators/index.md) |
+| Set up | **Details** | Open the [Details panel](#details-panel). Shown only while its icon is hidden |
+| This list | **Remove from collection** | Take the game out of the collection you are in |
 
 - **Hidden games** are listed in **Tools → Settings → Library → Hidden
   games**. Press `A` **Unhide** there to bring one back.
@@ -833,30 +854,35 @@ where the game is listed.
 ??? info "More detail: which items show where"
     | List | Items |
     | --- | --- |
-    | A console | **Play from start** when the game has an auto-save, then **Pin Item**, **Hide Game**, **Rename Rom**, **Add to Collection**, **Game Settings**, **Netplay**, **Fetch art** (or **Change art**), and **Emulator** on systems with more than one emulator |
-    | A collection | The same, with **Remove from Collection** at the end |
-    | [Search](#search) results and the [Games](#games-tab) tab | The same as a console, without **Emulator** |
-    | Unassigned games | **Hide Game**, **Rename Rom**, **Console** |
-    | The Android console | **Pin Item** / **Unpin Item**, then **Fetch art** or **Change art** |
+    | A console | **Play from start** when the game has an auto-save, **Netplay**, then **Pin to Home**, **Add to collection**, **Hide game**, **Rename**, then **Game Settings**, **Fetch art** (or **Change art**), and **Emulator** on systems with more than one emulator |
+    | A collection | The same, with **Remove from collection** at the end |
+    | [Search](#search) results and the [Games](#games-tab) tab | The same as a console |
+    | Unassigned games | **Hide game**, **Rename**, **Console** |
+    | The Android console | **Pin to Home** / **Unpin from Home**, then **Fetch art** or **Change art** |
 
+    - **Pin to Home** and **Unpin from Home** are offered only while the
+      Home tab is shown.
+    - **Emulator** picked from the Games tab, search results or a
+      collection keeps you in that list, on the same game.
     - **Fetch art** shows only for systems the art sources know, and only
       for a game with no art yet. A game that has art shows **Change art**
       instead. The Android console's menu has them too.
     - **Netplay** shows only for systems that have [netplay](netplay.md).
       When the `Y` **Netplay** hint is not on screen (touch only, Button
       hints hidden, or **Netplay hint** hidden in
-      [Layouts](layouts.md#page-title-and-button-hints)), **Netplay** moves
-      up, right after **Play from start**. On Home and the
-      [Games](#games-tab) tab it always sits there.
-    - A menu with 9 to 16 items shows as two columns when the screen is wide
-      enough, split evenly (5 and 4 for nine items). `Left` / `Right` move
-      between the columns. `Up` / `Down` loop
-      round the items.
+      [Layouts](layouts.md#page-title-and-button-hints)), **Netplay** leads
+      the menu, right after **Play from start**.
+    - A group's name sits above its first item. A menu whose items are all
+      one group shows no names.
+    - A long menu shows as two columns when the screen is wide enough. The
+      columns break between two groups, so no group is split. `Left` /
+      `Right` move between the columns. `Up` / `Down` loop round the items.
+    - The menu scrolls only when the screen is too short for it.
     - The Android console holds the Android games you added. See
       [Launcher Mode & Android Games](launcher.md).
     - During [Kids Mode](kids-mode.md)'s play time a game's menu keeps only
-      **Play from start**, **Netplay**, **Pin Item** / **Unpin Item** and
-      **Achievements**.
+      **Play from start**, **Netplay**, **Pin to Home** / **Unpin from
+      Home** and **Details**.
 
 ### Hidden tabs
 
@@ -901,7 +927,7 @@ results** when nothing matches.
 | Button | What it does |
 | --- | --- |
 | `MENU` **Options** | The game's context menu |
-| `X` **Achievements** | Open the [achievements panel](#achievements-panel) |
+| `X` **Details** | Open the [Details panel](#details-panel) |
 | `Y` **Netplay** | Play the game with another device, for games that have [netplay](netplay.md) |
 | `B` | Return to the tab and the item you searched from |
 | `A` **Resume** / **Open** | Launch the game, from its auto-save when it has one |

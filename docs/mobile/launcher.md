@@ -90,7 +90,7 @@ consoles:
 - **Not tracked:** an Android game never shows on the Continue card or in the
   [Game Switcher](game-switcher.md), and it has no play time in the
   [Game Tracker](game-tracker.md).
-- **Context menu:** only **Pin Item** or **Unpin Item**, and **Fetch art**
+- **Context menu:** only **Pin to Home** or **Unpin from Home**, and **Fetch art**
   or **Change art**.
 
 Android games also show on the [Games tab](main-menu.md#games-tab), with the

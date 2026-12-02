@@ -135,7 +135,7 @@ save is kept even if the app is closed straight after.
 
 !!! warning "Renaming a ROM file"
     Renaming the game's file leaves its card behind under the old name, as
-    with any save. **Rename Rom** in the app only changes the name the list
+    with any save. **Rename** in the app only changes the name the list
     shows, so the card stays with the game.
 
 ??? info "More detail"
@@ -205,7 +205,7 @@ A few sets need another BIOS zip, such as `naomi2.zip` for NAOMI 2 games.
 
 ??? info "More detail"
     - **Names.** Each zip gets its full title from Flycast's own game list.
-      A **Rename Rom** or `map.txt` alias always wins over that title.
+      A **Rename** or `map.txt` alias always wins over that title.
     - **BIOS zips are hidden.** A BIOS zip put in the game folder by mistake
       is not listed as a game. It still has to be in `Bios/DC/`.
     - **Clones.** A clone set loads its parent set from the same folder.

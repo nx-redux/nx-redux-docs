@@ -447,7 +447,7 @@ saves). To feel a game's rumble:
 | --- | --- |
 | `A` | Open or start the highlighted item. On a game with a save state it resumes the game (**Resume**) |
 | `B` | Back. Android's Back gesture does the same. |
-| `X` | In a game list, open the [achievements panel](main-menu.md#achievements-panel) for the highlighted game, while you are signed in to [RetroAchievements](retroachievements.md) |
+| `X` | In a game list, open the [Details panel](main-menu.md#details-panel) for the highlighted game: its details, and its achievements while you are signed in to [RetroAchievements](retroachievements.md) |
 | `Y` | On a game that has [netplay](netplay.md), open the Netplay menu |
 | `SELECT` | Open the [Game Switcher](game-switcher.md). The main menu's hint reads **Recent**. |
 | `START` | On the main menu, [search](main-menu.md#search) your games. In a game list, [search that list's games](main-menu.md#searching-a-game-list) |
@@ -495,8 +495,8 @@ window), there is no hint bar:
 
 ## Game-list context menu
 
-Press `MENU`, or long-press a game, for its context menu: Pin Item, Hide
-Game, Rename Rom, Add to Collection, Game Settings, Netplay, Fetch art or
+Press `MENU`, or long-press a game, for its context menu: Pin to Home, Add
+to collection, Hide game, Rename, Game Settings, Netplay, Fetch art or
 Change art, and Emulator. See [Context menus](main-menu.md#context-menus) for what each does
 and where it shows.
 
@@ -505,8 +505,8 @@ and where it shows.
     - While the Netplay hint is hidden, or with touch alone, **Netplay**
       comes next.
     - With the
-      [Achievements panel](layouts.md#layout-options-and-achievements-panel)
-      row set to Hide, **Achievements** comes last.
+      [Details panel](layouts.md#layout-options-and-details-panel)
+      row set to Hide, **Details** joins the **Set up** items.
     - With [Kids Mode](kids-mode.md) on, the menu offers play items only.
 
 ## In-game menu

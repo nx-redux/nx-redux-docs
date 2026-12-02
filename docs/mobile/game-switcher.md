@@ -56,9 +56,9 @@ rows.
     - `UP` on the first game wraps to the last and `DOWN` on the last to the
       first, on a fresh press only: holding the button stops at the end.
       `LEFT` and `RIGHT` do nothing.
-    - The selected game's info sits under the **Recent** title, as in a List
-      game list. With **Page title** hidden it moves to the bottom row,
-      while Button hints is hidden or with touch alone.
+    - The selected game's info is one line under the **Recent** title, as
+      in a List game list. With **Page title** hidden the title and the line
+      are left out, and the rows stay where they are.
     - Two games with the same name from different consoles show the
       console's tag, such as **Tetris (GB)**, or their whole file names when
       those differ only by extension, such as **Tetris.nes (FC)**. A copy of a
@@ -100,9 +100,9 @@ The info line follows [**Extra info**](layouts.md#extra-info),
 ??? info "More detail"
 
     - With **Extra info** hidden, the info line is left out.
-    - **Game info** picks what follows the play time: the game's genre, year
-      and publisher (**Details**) or its achievements (**Achievements**,
-      the default).
+    - **Game info** picks what shows with the play time: the game's genre,
+      year and publisher (**Details**) or its achievements
+      (**Achievements**, the default).
     - With **Button hints** hidden, the hint bar's row stays, without hints.
       In Full screen the info line moves into it, and the row keeps its dark
       shade so the line reads over a light picture.

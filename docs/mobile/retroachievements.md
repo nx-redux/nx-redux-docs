@@ -203,16 +203,18 @@ See [Home](main-menu.md#home).
 
 ## On game lists
 
-Signed in, any game list can show the highlighted game's achievements in a
-panel that slides in from the right. Open it with `X` (**Achievements** in
-the hint bar), or on a touchscreen, the trophy icon at the right of the
-list's title.
+Signed in, any game list can show the highlighted game's achievements in
+the [Details panel](main-menu.md#details-panel), which slides in from the
+right. Open it with `X` (**Details** in the hint bar), or on a touchscreen,
+the info icon at the right of the list's title, then switch to its
+**Achievements** tab with `R1` or a tap.
 
-Under a game's play time, the menus show its achievements, such as **3 of
-40** and **Next:** with your next goal, when the game has some. A game
-without achievements shows its genre, year and publisher. To show those for
-every game, set [Layouts → Game info](layouts.md#game-info) to **Details**.
-A horizontal Carousel and a Grid show both.
+A Carousel's or Backdrop's caption shows a game's achievements, such as
+**3 of 40** and **Next:** with your next goal, ahead of its play time. A
+game without achievements shows its genre, year and publisher. To show
+those for every game, set [Layouts → Game info](layouts.md#game-info) to
+**Details**. A List, Grid or Minimal list has one info line: a game you
+have played shows its play time there, any other its achievements.
 
 ![The achievements panel over the Game Boy Advance list, showing an achievement's details: Astro Boy - Omega Factor's Riding the Metro, Complete Stage 1., its points, its unlock rate and the Progression pill](../assets/screenshots/mobile/ra-panel.webp)
 
@@ -238,7 +240,7 @@ shows **Downloading this game's achievements…** until they arrive.
       Dozer (3 of 56)**, and lists the achievements as [Browsing your
       achievements](#browsing-your-achievements) does, in the
       [sort order](#sort-orders) from Settings. It takes 60% of the screen's
-      width in portrait and 45% in landscape, never under 320 dp and never
+      width in portrait and 45% in landscape, never under 360 dp and never
       over 80%, so the list shows beside it.
     - On [two screens](dual-screen.md), the top screen shows the highlighted
       game's achievements: a count, a bar and the next goal. A tap on them
@@ -255,11 +257,12 @@ shows **Downloading this game's achievements…** until they arrive.
       achievements: no connection.** It tries again the next time you open it.
     - A game with no achievements, or on a console RetroAchievements doesn't
       cover, reads **This game has no achievements.**
-    - Signed out, there is no panel: no trophy icon, no `X` hint and no menu
-      entry.
-    - **Settings → Layouts → Game lists → Achievements panel** set to
-      **Hide** removes the trophy icon and the `X` hint; `X` still opens the
-      panel, and the game's context menu (`MENU`) gains an **Achievements**
+    - Signed out, the panel has no Achievements tab and the menus show no
+      achievement progress; a game with details still opens the panel on
+      them.
+    - **Settings → Layouts → Game lists → Details panel** set to
+      **Hide** removes the info icon and the `X` hint; `X` still opens the
+      panel, and the game's context menu (`MENU`) gains a **Details**
       entry instead. See [Menu Layouts](layouts.md).
 
 ## Offline play
