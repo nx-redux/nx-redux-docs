@@ -64,8 +64,8 @@ sideways). The picture changes as you change a row.
 achievements; [Extra info](#extra-info) hides those.
 
 ??? info "More detail"
-    The strip's space goes to the top section: the Continue card grows. The
-    group's picture shows Home without the strip.
+    The strip's room stays, empty: nothing on Home moves or changes size.
+    The group's picture shows Home without the strip.
 
 ## Games { #games-tab }
 
@@ -135,8 +135,8 @@ while **Layout** is **Grid**.
 | --- | --- | --- | --- |
 | [**List art**](#list-art) | Screenshot, Mix, 3D box art, 2D box art, Wheel, None | Screenshot | When Layout is List |
 | [**Backdrop art**](#backdrop-art) | 3D box art, 2D box art, Wheel | 3D box art | Always |
-| [**Layout options**](#layout-options-and-achievements-panel) | Show, Hide | Show | Always |
-| [**Achievements panel**](#layout-options-and-achievements-panel) | Show, Hide | Show | Always |
+| [**Layout options**](#layout-options-and-details-panel) | Show, Hide | Show | Always |
+| [**Details panel**](#layout-options-and-details-panel) | Show, Hide | Show | Always |
 | [**Alignment**](main-menu.md#game-lists-alignment) | Left, Right | Left | When Orientation is Vertical |
 | **Layout** | List, Grid, Carousel, Backdrop, Minimal | Backdrop | Always |
 | [**Orientation**](main-menu.md#orientation) | Horizontal, Vertical | Horizontal | When Layout is Carousel or Backdrop |
@@ -199,29 +199,30 @@ picture?** and can switch this row, and **List art**, to match.
 
 See [Artwork](artwork.md#where-each-image-shows) for every place.
 
-### Layout options and achievements panel
+### Layout options and Details panel { #layout-options-and-details-panel }
 
 On a device with a touchscreen, a game list's title has
 [icons](main-menu.md#title-icons) at its right: **Recent**, **Search**,
-**Layout** and a trophy for the
-[achievements panel](main-menu.md#achievements-panel). These two rows hide
-the last two.
+**Layout** and an info icon for the
+[Details panel](main-menu.md#details-panel). These two rows hide the last
+two.
 
 - **Layout options** set to **Hide** removes the **Layout** icon. That icon
-  opens a dropdown of every game list layout, and picking one sets the
+  opens a grid of every game list layout, and picking one sets the
   [Game lists](#game-lists) rows for every game list. Hidden, change the
   layout here instead.
-- **Achievements panel** set to **Hide** removes the trophy icon and the `X`
-  **Achievements** hint. `X` still opens the panel, and the game's `MENU`
-  menu gains an **Achievements** item.
+- **Details panel** set to **Hide** removes the info icon and the `X`
+  **Details** hint. `X` still opens the panel, and the game's `MENU`
+  menu gains a **Details** item.
 
 ??? info "More detail"
-    - The Layout dropdown lists List, Grid, Carousel, Carousel vertical left
-      and right, Backdrop, Backdrop vertical left and right, and Minimal. On
-      two screens it leaves out the vertical ones. It is as wide as its
-      labels.
-    - The trophy icon, the hint and the **Achievements** item show only while
-      you are signed in to [RetroAchievements](retroachievements.md).
+    - The Layout grid shows a glyph for List, Grid, Carousel, Carousel
+      vertical left and right, Backdrop, Backdrop vertical left and right,
+      and Minimal. The layout in use is bright, the others dim. On two
+      screens it leaves out the vertical ones.
+    - The info icon, the hint and the **Details** item show for a game that
+      has details, or achievements while you are signed in to
+      [RetroAchievements](retroachievements.md). Android games have neither.
 
 ## Title and hints
 
@@ -235,14 +236,17 @@ the last two.
 
 ### Page title and button hints
 
-- **Page title** set to **Hide** removes the main menu's tab row and a game
-  list's title. `L1` / `R1` still switch tabs.
-- **Button hints** set to **Hide** removes the hint bar along the bottom of
+- **Page title** set to **Hide** empties the title row: a game list's
+  title and info line, Home's stats strip, and the console's name and count
+  above a Grid. The main menu's tabs always show.
+- **Button hints** set to **Hide** removes the hints along the bottom of
   the game lists, Recent, search results and the tools. The main menu's
-  tabs have no hint bar: with the hints shown, one or two sit at the right
+  tabs have no hint bar: with the hints shown, up to three sit at the right
   of the tab row instead, where there is room.
 
-Other screens, such as Settings and the in-game menu, keep both. The
+Neither moves anything: a row whose content is hidden keeps its room, so
+every layout shows the same rows, tiles and cards whatever these are set
+to. Other screens, such as Settings and the in-game menu, keep both. The
 **Title and hints** row on the Layouts page sums up the two: **Show**,
 **Title only**, **Hints only** or **Hide**.
 
@@ -250,23 +254,25 @@ When a bar has more hints than fit, `A` **Select** and `B` **Back** are
 dropped first, since those buttons do what you'd expect.
 
 !!! note
-    These only take effect while a controller is connected or the menu's
-    [pad skin](controls.md#pad-skins) shows. With touch alone there is no hint bar at all, and the main
-    menu keeps its tab row (a tap on a tab is the only touch way to switch
-    tabs), while a game list's title still hides.
+    Hints only show while a controller is connected or the menu's
+    [pad skin](controls.md#pad-skins) shows. With touch alone there are
+    none, and a game list still keeps the hint bar's row, so connecting a
+    controller moves nothing.
 
-??? info "More detail: where the space goes"
-    - With the title hidden, its space goes to the page. A List shows more
-      rows. Home moves its stats strip into a header at the top beside the
-      icons, and a Grid Home's Continue card grows. Grid, Carousel and
-      Backdrop keep their size and centre in the full height. A game list's
-      icons stay at the top right.
-    - With the hints hidden, a game list keeps the bar's row. In the
-      full-screen
-      [Game Switcher](game-switcher.md#play-time-and-achievements), the
-      selected game's info moves down into that row. A List game list's
-      info sits under its title, and moves into that row only while the
-      title is hidden too.
+??? info "More detail"
+    - The same goes for [Stats](#home-stats), [Extra info](#extra-info),
+      signing in to or out of RetroAchievements, and one or two screens:
+      none of them moves or resizes a layout.
+    - Every List tab starts its rows at the same height and shows the same
+      number of rows as Home and Games.
+    - With the title hidden a game list shows no info line at all, not in
+      the hint bar's row either. A Carousel's or Backdrop's caption keeps
+      its info.
+    - In the full-screen
+      [Game Switcher](game-switcher.md#play-time-and-achievements) with the
+      hints hidden, the selected game's info moves down into the hint
+      bar's row.
+    - A game list's icons stay at the top right.
 
 #### Netplay hint { #netplay-hint }
 
@@ -310,9 +316,8 @@ portrait or landscape.
     - **Home** leaves the play time and achievements off the Continue card,
       pinned games and the [shelves](foldables.md#shelves). Its stats strip
       follows [Stats](#home-stats) instead.
-    - A **List** or **Minimal** game list leaves the selected game's info
-      line out from under its title.
-    - The selected **Grid** tile shows only the game's name.
+    - A **List**, **Grid** or **Minimal** game list leaves the selected
+      game's info line out from under its title. The line's room stays.
     - **Carousel** and **Backdrop** captions show only the name, horizontal
       and vertical alike.
     - The [Game Switcher](game-switcher.md#play-time-and-achievements)
@@ -323,8 +328,8 @@ portrait or landscape.
 
 ## Game info { #game-info }
 
-**Game info** picks what shows under a game's play time in the game lists,
-on Carousel Home and in the Game Switcher:
+**Game info** picks what a game shows besides its play time, in the game
+lists, on Carousel Home and in the Game Switcher:
 
 - **Details**: the game's genre, then its year and publisher.
 - **Achievements** (default): your
@@ -335,10 +340,14 @@ on Carousel Home and in the Game Switcher:
 ![Astro Boy - Omega Factor in Backdrop with Game info on Details: its play time and a Platform pill, then 2003 · THQ](../assets/screenshots/mobile/game-info-achievements.webp){ .nx-wide }
 
 ??? info "More detail"
-    - A horizontal Carousel and a Grid game list show both whatever this
-      row says: the play time and achievements in the picture or under the
-      title, the details under the name or in the selected tile.
-    - The genre shows as outlined pills, and **Game** when the game has
+    - A **List**, **Grid** or **Minimal** game list has one info line under
+      its title. A game you have played shows its play time there. A game
+      you have not shows what this row picks; when it has none of that,
+      the other kind; and when it has neither, a **Game** tag.
+    - A Carousel's or Backdrop's caption has room for the play time and
+      what this row picks. Achievements come before the play time.
+    - The selected Grid tile shows the game's name only.
+    - The genre shows as solid white pills, and **Game** when the game has
       none stored, as Android games do.
     - The details come from ScreenScraper, with the art or in the
       background for the game you rest on. See
@@ -389,7 +398,7 @@ default. It asks first: `A` resets, `B` keeps everything.
     shelves and Home's **Stats**, the game lists' layout, orientation and
     alignment,
     the Consoles **Background**, **List art**, **Backdrop art**, **Layout
-    options**, **Achievements panel**, **Page title**, **Button hints** and
+    options**, **Details panel**, **Page title**, **Button hints** and
     **Netplay hint**, the Game Switcher's **Layout**, **Extra info** and
     **Game info**.
 

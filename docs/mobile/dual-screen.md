@@ -112,8 +112,8 @@ the shelf to start it.
       the **N games** counts, since the top screen shows them. A vertical
       **Carousel** or **Backdrop** runs across the screen instead, and the
       vertical layouts are not offered.
-    - The [achievements panel](main-menu.md#achievements-panel) opens on the
-      bottom screen: from the trophy icon, from the game's context menu, or
+    - The [Details panel](main-menu.md#details-panel) opens on the
+      bottom screen: from the info icon, from the game's context menu, or
       with a tap on the achievements on the top screen.
     - On a short top screen the details drop parts to fit: the synopsis
       first, then the picture, then the next achievement.
