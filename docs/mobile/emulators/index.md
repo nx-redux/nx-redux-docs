@@ -126,7 +126,7 @@ Where **Auto** uses Vulkan:
 | --- | --- |
 | Arm Mali | PlayStation 2 and PSP. Nintendo 3DS, Wii and GameCube too, once a custom [GPU driver](#gpu-driver) is in use for them. |
 | Samsung Xclipse (Galaxy Tab S10 FE, Z Flip 8) | Nintendo 3DS, PlayStation 2, GameCube, PSP, PlayStation on SwanStation and Dreamcast. |
-| Qualcomm Adreno | PlayStation 2, once a custom GPU driver such as Turnip is in use for it. |
+| Qualcomm Adreno | Nintendo 3DS. PlayStation 2 too, once a custom GPU driver such as Turnip is in use for it. |
 
 Nintendo Wii U has no **Graphics API** row: Cemu draws with Vulkan only.
 See [Nintendo Wii U](wii-u.md#graphics). Sega Saturn has none either:
@@ -169,6 +169,9 @@ If your phone can't run Vulkan, the game plays on OpenGL ES instead.
     - On Xclipse, OpenGL ES runs on top of Vulkan, and some games draw
       wrongly or slower on it. Nintendo 64 and Wii stay on OpenGL ES there:
       they ran faster on it.
+    - On Adreno, the 3DS stutters less on Vulkan in heavy games such as
+      Super Mario 3D Land and Mario Kart 7, with the phone's own driver or a
+      custom one.
     - On Adreno, heavy PS2 games reach full speed only on Vulkan with a
       custom driver (Need for Speed Underground 2: about 40 fps on OpenGL
       ES, 60 on Turnip). If that driver fails, the game goes back to OpenGL

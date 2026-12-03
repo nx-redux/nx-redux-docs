@@ -265,6 +265,36 @@ preview strip.
       shaders are built in the background: the game keeps running, and
       what they draw can be missing for a few frames.
 
+## Speed
+
+Two of Azahar's options, under **Emulator → Graphics**, are set for speed on
+phones:
+
+| Option | Default | What it does |
+| --- | --- | --- |
+| **Disable Right Eye** | On | Skips drawing the right eye's picture, which a phone never shows. Many games draw it anyway; skipping it took Mario Kart 7 from about 50 fps to 60 on a Helio G90T. |
+| **Accurate Multiplication** | Off | A more exact shader maths that costs a lot on phone GPUs. |
+
+!!! tip "If a game flickers"
+    A few games flicker with **Disable Right Eye** on. Open the in-game menu,
+    go to **Options → Emulator → Graphics**, turn **Disable Right Eye** off,
+    and keep it for that game with
+    [Save Changes](../in-game-menu.md#save-changes). If a game's lighting or
+    shadows look wrong, turn **Accurate Multiplication** on the same way.
+
+On a Qualcomm Adreno GPU, [Graphics API](index.md#graphics-api) **Auto**
+draws the 3DS with Vulkan, which keeps up better in heavy games than OpenGL
+ES. If a game runs worse on Vulkan, set it to **OpenGL ES** in its Game
+Settings.
+
+??? info "More detail"
+    - Both eyes are always drawn while a stereo 3D mode is in use.
+    - Settings you saved before, for a game or the console, keep the values
+      they had then. For a game, choose **Use emulator settings** at the top
+      of its Game Settings to take the console's.
+    - The first time Accurate Multiplication changes, each game builds its
+      OpenGL ES shaders again once.
+
 ## Motion
 
 Games that use the 3DS's gyroscope and tilt read your phone's: turn or tip
