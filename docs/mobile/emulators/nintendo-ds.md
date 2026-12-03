@@ -418,6 +418,10 @@ turning the phone, folding it and changing the layout, straight away.
     - 3D renders on the GPU on devices with OpenGL ES 3.2, else in software.
       On the GPU, screen captures and scaled or rotated 2D are drawn at the
       3D Resolution too.
+    - Phones with a Qualcomm Adreno 6xx GPU (Snapdragon 855 to 888, such as
+      the Retroid Pocket 5) start in Software **Render Mode**: their OpenGL
+      ES driver garbles sprites on the GPU renderer. You can still pick
+      **OpenGL**.
     - In Software **Render Mode** the rows can't be changed and show **Needs
       Render Mode → OpenGL** (greyed in Emulator Settings and Game Settings):
       melonDS's software renderer doesn't use the setting.
@@ -429,7 +433,10 @@ turning the phone, folding it and changing the layout, straight away.
       itself, and Improved Polygon Splitting stays off because it warps
       textures on phones.
     - A **Render Mode** change under **Emulator** applies the next time the
-      game starts, once you keep it with Save Changes.
+      game starts, once you keep it with Save Changes. Quit the game and
+      start it again: **Reset** keeps the renderer it started with.
+    - If sprites look garbled or broken while the backgrounds are fine, set
+      **Render Mode** to **Software** for that game.
     - If the GPU renderer can't start, the game runs in software and the app
       shows **GPU renderer unavailable — using software** once. The next
       launch tries the GPU again.
