@@ -307,6 +307,39 @@ chosen core can't run are refused with a message.
 
 A multi-file disc (`.cue`, `.gdi`) or a disc list (`.m3u`) loads as one game.
 
+You don't have to write the `.m3u` yourself. When a game's discs sit loose in
+a folder and their names differ only by a disc tag, the next library scan
+writes `<Game>.m3u` beside them, and the game shows once:
+
+```
+Roms/Sony PlayStation (PS)/
+├── Final Fantasy VII (USA) (Disc 1).chd
+├── Final Fantasy VII (USA) (Disc 2).chd
+├── Final Fantasy VII (USA) (Disc 3).chd
+└── Final Fantasy VII (USA).m3u        ← written by the scan
+```
+
+Your saves, save states, play time, pin, badge, collections, Recents entry,
+emulator choice, custom name and art move from disc 1 to the new game.
+
+??? info "More detail"
+    - The tag can be `(Disc 1)`, `(Disk 1)` or `(CD 1)`, in any letter case,
+      with or without `of 3`, as in `(Disc 1 of 3)`.
+    - Every disc must be the same type, such as all `.chd` or all `.cue`, and
+      one the console's emulator opens. Zipped discs aren't grouped.
+    - The playlist is written only when no file of that name exists. The scan
+      never changes, renames or deletes a disc or an `.m3u` that's already
+      there.
+    - It works in [extra folders](../library.md#home-folder-and-extra-folders)
+      too. The `.m3u` is the only file the app ever adds to an extra folder.
+      If the folder can't be written to, the game still shows once and loads
+      all its discs.
+    - Nothing is written or moved while a game is running. A move that was cut
+      short is finished before the next scan.
+    - Only disc 1's saves and states move. If you saved while playing from
+      another disc's file, that memory card and those states keep that disc's
+      name, so the game doesn't use them.
+
 To change disc, open the [in-game menu](../in-game-menu.md#the-first-page)
 and use the **Disc** row under **Continue** (it shows the disc in the drive,
 such as `1/2`). `LEFT` / `RIGHT` swap the disc. The choice is not saved.

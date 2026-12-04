@@ -73,8 +73,9 @@ Roms/Sega Saturn (SATURN)/
     └── Daytona USA (USA) (Track 02).bin
 ```
 
-A multi-disc game plays as one game from an `.m3u` that lists its discs;
-see [Multi-disc games](index.md#multi-disc-games).
+A multi-disc game plays as one game from an `.m3u` that lists its discs.
+Loose discs named `(Disc 1)`, `(Disc 2)` and so on get one from the library
+scan; see [Multi-disc games](index.md#multi-disc-games).
 
 !!! warning "Don't zip a `.cue` with its tracks"
     The app unpacks only one file from a zip, so a zipped `.cue` and its
