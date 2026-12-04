@@ -96,9 +96,10 @@ shared by both cores.
 
 ## Multi-disc games
 
-Put a multi-disc game in an `.m3u` that lists its discs, or use a multi-disc
-`.pbp`. The in-game menu then has a **Disc** row to change disc; see
-[Multi-disc games](index.md#multi-disc-games).
+Keep a multi-disc game's discs loose, named `(Disc 1)`, `(Disc 2)` and so
+on, and the library scan writes an `.m3u` for them. Your own `.m3u` or a
+multi-disc `.pbp` works too. The in-game menu then has a **Disc** row to
+change disc; see [Multi-disc games](index.md#multi-disc-games).
 
 ## Multiplayer
 

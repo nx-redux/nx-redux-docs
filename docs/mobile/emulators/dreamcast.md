@@ -119,8 +119,9 @@ Roms/Dreamcast (DC)/
     every `disc.gdi` game would share them. A zipped disc is unpacked on
     first launch.
 
-A multi-disc game plays as one game from an `.m3u` that lists its discs; see
-[Multi-disc games](index.md#multi-disc-games).
+A multi-disc game plays as one game from an `.m3u` that lists its discs.
+Loose discs named `(Disc 1)`, `(Disc 2)` and so on get one from the library
+scan; see [Multi-disc games](index.md#multi-disc-games).
 
 ## Memory cards (VMU)
 

@@ -7,8 +7,10 @@ The library comes from two kinds of folder:
 - **The home folder**, laid out as `Roms/<Name (TAG)>/`, one folder per
   console, such as `Roms/Game Boy Advance (GBA)/`. The app created it and
   writes only inside it.
-- **Extra folders**, any number of them, scanned in place and never written
-  to.
+- **Extra folders**, any number of them, scanned in place. The only file
+  the app adds to one is an `.m3u` for a game's loose discs (see
+  [Multi-disc games](emulators/index.md#multi-disc-games)). It never
+  changes or deletes anything there.
 
 The app matches the files in an extra folder to a console by the folder's
 name or the file's extension. Anything left over lands in
@@ -33,7 +35,7 @@ out of an extra folder.
 
     The console you pick for an Unassigned game is saved in a `systems.txt`
     (`<file><TAB><TAG>`). For extra folders this file lives in the home folder
-    under `Roms/.sources/`, so the extra folder itself is never changed.
+    under `Roms/.sources/`, so nothing in the extra folder is changed.
 
     When a console's games were split over two folders and are merged into
     one, their play time moves with them.
