@@ -418,10 +418,6 @@ turning the phone, folding it and changing the layout, straight away.
     - 3D renders on the GPU on devices with OpenGL ES 3.2, else in software.
       On the GPU, screen captures and scaled or rotated 2D are drawn at the
       3D Resolution too.
-    - Phones with a Qualcomm Adreno 6xx GPU (Snapdragon 855 to 888, such as
-      the Retroid Pocket 5) start in Software **Render Mode**: their OpenGL
-      ES driver garbles sprites on the GPU renderer. You can still pick
-      **OpenGL**.
     - In Software **Render Mode** the rows can't be changed and show **Needs
       Render Mode → OpenGL** (greyed in Emulator Settings and Game Settings):
       melonDS's software renderer doesn't use the setting.
