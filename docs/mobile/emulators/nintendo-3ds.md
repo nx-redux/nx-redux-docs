@@ -227,7 +227,7 @@ With a controller connected, **Layout (portrait, controller)** starts on
     - Azahar's own large screen, with the bottom screen beside the top one,
       isn't offered. A layout saved as it reads as **Large screen**.
     - [Shader](../in-game-menu.md#shaders) presets apply to the top screen
-      only, as a whole picture. The bottom screen is drawn without them.
+      only, unless **Shader Screens** is **Both screens**.
     - Screen Scaling, **Overlay** and the screen offsets don't apply to the
       3DS screens. Overlay and the offsets aren't listed for 3DS games.
 
