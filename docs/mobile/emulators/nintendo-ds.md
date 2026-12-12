@@ -82,7 +82,8 @@ holding the phone (**Layout (portrait, controller)** while a controller hides
 the pad), and **Inset Corner**, **Inset Size** and **Inset Opacity** only
 while that layout is **Picture in picture**. Turn the phone or pick another
 layout and the rows follow. Emulator Settings and Game Settings list every
-row, so you can set up each orientation there.
+row, so you can set up each orientation there. In a game, **Shader Screens**
+is on the [Shaders](../in-game-menu.md#shaders) page instead.
 
 ![The Display page in Mario Kart DS: Layout (landscape) reading Unavailable, 3D Resolution at Auto · 3x now, Max Scale, Big Screen and Bottom screen](../../assets/screenshots/mobile/ds-console-settings.webp){ .nx-wide }
 
@@ -409,7 +410,7 @@ without a copy of your own. It needs no BIOS or firmware. See
 scale is sharper but slower: if a game stutters, try Performance at a lower
 **Scale**.
 
-In a game the row reads like **Auto · 6x now** in Auto and Quality, the scale in use (Performance shows its **Scale**). Auto drops to 1x while a [shader](#shaders) is on. It follows
+In a game the row reads like **Auto · 6x now** in Auto and Quality, the scale in use (Performance shows its **Scale**). Auto drops to 1x while a [shader](#shaders) takes the console's own picture. It follows
 turning the phone, folding it and changing the layout, straight away.
 
 ??? info "More detail"
@@ -440,17 +441,21 @@ turning the phone, folding it and changing the layout, straight away.
 ## Shaders
 
 A [shader](../in-game-menu.md#shaders) is drawn on the top screen only, so
-the touch screen stays plain. **Shader Screens** in
-[Console Settings](#console-settings) set to **Both screens** shades the
-bottom screen too.
+the touch screen stays plain. **Shader Screens** set to **Both screens**
+shades the bottom screen too. In a game it is on the Shaders page
+(**Options → Display → Shaders**); in Emulator Settings and Game Settings
+it is in [Console Settings](#console-settings).
 
-Each shaded screen is drawn at the DS's own size (256x192) before the shader
-runs, as shaders are written for a console's own pixels. So a scanline
-shader draws one line per real row, at any 3D Resolution.
+A shader that takes the console's own picture (see
+[Shader Input](../in-game-menu.md#shader-input)) gets each shaded screen at
+the DS's own size (256x192). So a scanline shader draws one line per real
+row, at any 3D Resolution. Other shaders get the screen at the 3D
+Resolution.
 
-While a shader is on, **3D Resolution** on **Auto** draws at 1x (the row
-reads **Auto · 1x now**), since the shader sees the native picture anyway.
-**Quality** and **Performance** keep their scale.
+While a shader takes the console's own picture, **3D Resolution** on
+**Auto** draws at 1x (the row reads **Auto · 1x now**). With a shader that
+takes the full picture, Auto keeps its usual scale. **Quality** and
+**Performance** keep their scale either way.
 
 ## Cheats and achievements
 

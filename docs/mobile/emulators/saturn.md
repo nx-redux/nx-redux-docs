@@ -132,7 +132,8 @@ takes effect at once, without restarting the game.
       whole games. There, each step draws twice as many pixels across, so
       4x costs much more.
     - The lists follow the display: a small screen doesn't offer 4x.
-    - While a [shader](../in-game-menu.md#options) is on, Auto draws at 1x.
+    - While a shader takes the console's own picture
+      ([Shader Input](../in-game-menu.md#shader-input)), Auto draws at 1x.
 
 ## Emulator options { #core-options }
 

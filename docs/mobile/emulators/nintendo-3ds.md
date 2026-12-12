@@ -142,6 +142,8 @@ hides the pad); the other rows all stay. The **Layout** rows change in place
 without a preview: the new layout shows when you go back to the game. Turn
 the phone or pick another layout and the row follows. Emulator Settings
 and Game Settings list every row, so you can set up each orientation there.
+In a game, **Shader Screens** is on the
+[Shaders](../in-game-menu.md#shaders) page instead.
 
 ![The Display page in Mario Kart 7: Layout (landscape) reading Unavailable, 3D Resolution at Auto · 2x now, Max Scale, Bottom screen and Screen Scaling](../../assets/screenshots/mobile/3ds-console-settings.webp){ .nx-wide }
 
@@ -247,7 +249,7 @@ scale is sharper but slower: if a game stutters, try Performance at a lower
 
 In a game the row reads like **Auto · 3x now** in Auto and Quality, the scale
 in use (Performance shows its **Scale**). Auto drops to 1x while a
-[shader](#shaders) is on. It follows turning the phone,
+[shader](#shaders) takes the console's own picture. It follows turning the phone,
 folding it and changing the layout, straight away. These rows show no
 preview strip.
 
@@ -466,10 +468,13 @@ of your own. It needs no system files. See
 
 As on the [Nintendo DS](nintendo-ds.md#shaders), a
 [shader](../in-game-menu.md#shaders) is drawn on the top screen only unless
-**Shader Screens** is **Both screens**. Each screen is drawn at the 3DS's
-own size (400x240 on top) before the shader runs, so scanlines fall one per
-real row. While a shader is on, **Auto** 3D Resolution draws at 1x;
-**Quality** and **Performance** keep their scale.
+**Shader Screens** is **Both screens**; in a game that row is on the
+Shaders page (**Options → Display → Shaders**). A shader that takes the
+console's own picture (see [Shader Input](../in-game-menu.md#shader-input))
+gets each screen at the 3DS's own size (400x240 on top), so scanlines fall
+one per real row. While it does, **Auto** 3D Resolution draws at 1x. With a
+shader that takes the full picture, Auto keeps its usual scale. **Quality**
+and **Performance** keep their scale either way.
 
 ## Save states
 

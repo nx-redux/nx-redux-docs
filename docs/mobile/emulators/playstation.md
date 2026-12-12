@@ -81,7 +81,11 @@ takes effect at once.
       the new scale but keeps the old picture size until the next start.
     - An option you raised before (**Enhanced Resolution**, or
       SwanStation's **Resolution Scale**) carries over as Max Scale.
-    - While a [shader](../in-game-menu.md#shaders) is on, Auto draws at 1x.
+    - While a shader takes the console's own picture
+      ([Shader Input](../in-game-menu.md#shader-input)), Auto draws at 1x.
+    - With **Shader Input** on **Native**, SwanStation's frame is shrunk back
+      to the game's own size before the shader runs. PCSX-ReARMed's 2x goes
+      to the shader as it is drawn.
 
 ## Memory cards
 
