@@ -219,7 +219,7 @@ You can use the whole menu by touch:
 
 ## Options
 
-![The Options page beside the first page, on a Game Boy game, Alleyway: Display, Controls, Gameplay, Audio, Shortcuts, Shaders, Emulator and Save Changes](../assets/screenshots/mobile/in-game-options.webp){ .nx-wide }
+![The Options page beside the first page, on a Game Boy game, Alleyway: Display, Controls, Gameplay, Audio, Shortcuts, Emulator and Save Changes](../assets/screenshots/mobile/in-game-options.webp){ .nx-wide }
 
 | Row | What it's for |
 | --- | --- |
@@ -264,7 +264,7 @@ To set these before a game starts, for a whole emulator or one game, use
 
 The picture. The rows work as described in [Options rows](#options-rows).
 
-![The Display page beside Options, on Alleyway: Bottom screen, Screen Scaling, Screen Sharpness, Overlay and Offset screen X](../assets/screenshots/mobile/in-game-frontend.webp){ .nx-wide }
+![The Display page beside Options, on Alleyway, scrolled down: Screen Sharpness, Overlay, Offset screen X and Y, Shaders highlighted, and Debug HUD](../assets/screenshots/mobile/in-game-frontend.webp){ .nx-wide }
 
 | Option | Values | Default | What it does |
 | --- | --- | --- | --- |
