@@ -126,6 +126,7 @@ while **Layout** is **Grid**.
 | [**Visible**](#showing-and-hiding-tabs) | Show, Hide | Show | Always |
 | **Layout** | List, Grid, Carousel, Minimal | Grid | While Tools is visible |
 | [**Orientation**](main-menu.md#orientation) | Horizontal, Vertical | Horizontal | While Tools is visible and Layout is Carousel |
+| [**App icons**](launcher.md#app-icons) | Original, Minimal | Original | Always |
 
 ## Game lists
 

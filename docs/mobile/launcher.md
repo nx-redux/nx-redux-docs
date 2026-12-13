@@ -6,7 +6,7 @@ Tools, and list your Android games as a console:
 | Where | What it does |
 | --- | --- |
 | **Tools → Settings → System → Use as home screen** | Make the app your Android home screen. See [Use as home screen](#use-as-home-screen). |
-| **Tools → Apps** | Every app on the phone. Open one, or add it to Tools. See [Android apps](#android-apps). |
+| **Tools → Apps** | Every app on the phone. Open one, add it to Tools, or hide it. See [Android apps](#android-apps). |
 | **Tools → Settings → Library → Android games** | Pick the apps in the Android console. See [Android games](#android-games). |
 
 ![Settings, with System open beside the sections: Use as home screen, off, between Screen care and Keyboard](../assets/screenshots/mobile/settings-launcher.webp){ .nx-wide }
@@ -43,7 +43,7 @@ has taken over.
 **Tools → Apps** opens a grid of your installed apps. Press `A`, or tap the
 selected app, to open it.
 
-![The Android apps picker, YouTube and YT Music ticked](../assets/screenshots/mobile/android-apps-picker.webp)
+![Tools → Apps: a grid of app icons in their own colours, Calendar selected, the palette and eye icons at the top right, and the Options, Icons, Show hidden and Open hints](../assets/screenshots/mobile/android-apps-drawer.webp)
 
 Press `MENU`, or long-press an app, for its menu:
 
@@ -51,6 +51,31 @@ Press `MENU`, or long-press an app, for its menu:
   **Remove from Tools** takes it out again; it stays in **Apps**.
 - **Pin to Home** pins it to Home, as with the other tools. **Unpin from
   Home** takes it off.
+- **Hide app** takes the app out of the grid, and out of Tools and Home too.
+
+### Hiding apps
+
+Hide the apps you never open, so the grid shows only the ones you use.
+
+If the app is in Tools or pinned to Home, a message asks first and says
+where else it leaves. Tick **Don't show this again** (press `X`, or tap it)
+to skip the question next time. An app in neither place hides straight
+away.
+
+![Hide Chrome? It also leaves the Tools tab. Press X in the drawer to see hidden apps. A Don't show this again checkbox, then Hide and Cancel](../assets/screenshots/mobile/android-apps-hide.webp)
+
+To see hidden apps, press `X`, or tap the eye icon at the top right. They
+show faded; open one's menu and pick **Unhide app** to bring it back to
+the grid. It doesn't go back into Tools or Home: add it again from its
+menu. The hidden apps go out of view again when you leave the grid.
+
+### App icons
+
+Press `Y`, or tap the palette icon, to switch the icons between
+**Original** (each app's own colours, the default) and **Minimal** (a white
+outline, like the built-in tools). It's the same setting as
+[**Layouts → Tools → App icons**](layouts.md#tools), so the Tools tab
+changes too.
 
 An app in Tools opens like any other tool, and its own `MENU` offers **Pin**
 or **Unpin** and **Remove from Tools**.
@@ -61,8 +86,10 @@ still runs.
 
 ??? info "More detail"
     - Apps you put in the Android console aren't listed here.
-    - Apps that are in Tools carry a mark in the grid.
     - While [Kids Mode](kids-mode.md) is on, nothing can be pinned to Home.
+    - A hidden app also leaves Kids Mode's apps, even one you allowed.
+    - If every app is hidden, the grid says **Every app is hidden** and offers
+      **Show hidden**.
 
 ## Android games
 
