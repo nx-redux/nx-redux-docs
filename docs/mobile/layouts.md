@@ -189,13 +189,14 @@ picture?** and can switch this row, and **List art**, to match.
 
 ### Which picture shows where
 
-- **Backgrounds, Carousel, Grid and Home tiles:** the screenshot only. A
-  game without one shows generated abstract art.
+- **Backgrounds, Carousel, Grid and Home tiles:** the screenshot, or the
+  SteamGridDB art the layout's Art type picks. A game without any shows
+  generated abstract art. See
+  [SteamGridDB art](artwork.md#steamgriddb-art).
 - **Boxes, the game panel and the Game Switcher:** the kind **Backdrop art**
   names, then 3D box art, then 2D box art, then the wheel. **List art**'s
   boxed kinds fall back the same way.
-- **SteamGridDB heroes** are saved as screenshots, but a hero is wide, so it
-  is never shown as a portrait background.
+- **SteamGridDB hero art** shows behind a game list, before the screenshot.
 
 See [Artwork](artwork.md#where-each-image-shows) for every place.
 

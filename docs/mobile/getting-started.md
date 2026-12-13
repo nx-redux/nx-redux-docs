@@ -108,9 +108,10 @@ to go back a page.
     - With a handheld, [Device Sync](device-sync.md) opens next, in place:
       sync with the handheld now, or **Skip**.
 
-8. **Fetch artwork.** Sign in to ScreenScraper or add a SteamGridDB or
-   TheGamesDB key if you like, then **Fetch now** to fetch box art and
-   screenshots in the background. See [Artwork](artwork.md).
+8. **Fetch artwork.** Sign in to ScreenScraper or add a SteamGridDB key if
+   you like, then **Fetch now** to fetch box art and screenshots in the
+   background. A SteamGridDB key adds square art for the Grid and Carousel.
+   See [Artwork](artwork.md).
 
     ![Setup: Fetch artwork for your 265 games, with ScreenScraper Sign in, SteamGridDB key and TheGamesDB key Not set, Fetch now and Skip](../assets/screenshots/mobile/first-run-artwork.webp){ .nx-wide }
 
