@@ -1,23 +1,22 @@
 # Artwork
 
-**Tools → Artwork** fetches box art and screenshots for your games, and
+**Tools → Artwork & Metadata** fetches box art and screenshots for your games, and
 each game's [info](#game-info): its synopsis, genre, year and publisher. It
 works through your whole library in the background, and you can keep playing
 while it runs.
 
-![Tools → Artwork: a small Artwork label with Fetch missing art, Fetch by console and Settings as large words at the bottom left](../assets/screenshots/mobile/artwork.webp){ .nx-wide }
+![Tools → Artwork & Metadata: a small Artwork & Metadata label with Fetch missing details (lit), Fetch by console and Settings as large words at the bottom left](../assets/screenshots/mobile/artwork.webp){ .nx-wide }
 
 The page opens with the actions as large words at the bottom left, under a
-small **Artwork** label. While a fetch runs or is paused, a line at the top
+small **Artwork & Metadata** label. While a fetch runs or is paused, a line at the top
 of the page shows how far it is. `A` opens
 a word and `B` goes back to Tools. The words are:
 
 | Row | What it does |
 | --- | --- |
-| **Resume art fetch (d/t)** | Carries on a paused fetch. Only shown while one is paused. |
-| **Fetch missing art** | Fetches art for every game that has none. Reads **Fetch all art** when **Replace existing art** is on. |
+| **Fetch missing details** | Fetches art and info for every game that lacks some. Reads **Fetch all details** when **Replace existing art** is on. |
 | **Fetch by console** | Fetches art for one console. |
-| **Progress** | Shows the current or last fetch. Only shown while there is a fetch, until you choose **Done** there. |
+| **Progress** | Shows the current or last fetch, and resumes a paused one. Only shown while there is a fetch, until you choose **Done** there. |
 | **Settings** | What to fetch, your ScreenScraper login and SteamGridDB key, **Clear unused images**, **Optimize images** and **Reset artwork**. See [Settings](#settings). |
 
 ??? info "More detail"
@@ -70,7 +69,7 @@ open, and **Not now** hides the card for good. On touch, its
 
 ### The whole library or one console
 
-Choose **Fetch missing art** for everything, or **Fetch by console** to pick
+Choose **Fetch missing details** for everything, or **Fetch by console** to pick
 one. Fetch by console lists each console with how many of its games lack
 art, such as **Dreamcast 6 missing**. Press `A` **Fetch** on one.
 
@@ -81,10 +80,10 @@ First-run setup can start the same fetch for you. See
 
 ??? info "More detail"
 
-    - If there is nothing to fetch, the app says **Every game has art**, or
-      **Every *console* game has art** for one console.
+    - If there is nothing to fetch, the app says **Every game has its
+      details**, or **Every *console* game has its details** for one console.
     - In first-run setup, the **Fetch artwork** step's **Fetch now** starts
-      **Fetch missing art** in the background, or **Fetch all art** with
+      **Fetch missing details** in the background, or **Fetch all details** with
       **Replace existing art** on.
 
 ### Progress
@@ -127,11 +126,11 @@ On touch, **Pause**, **Cancel** and **Done** are buttons above the list.
 ### In the background
 
 A fetch keeps running when you leave the page, start a game or switch to
-another app, with a **Fetching artwork** notification. Art shows up in the
+another app, with a **Fetching game details** notification. Art shows up in the
 menus as each game finishes. There is no need to rescan.
 
-A paused fetch is kept, even after the app closes. **Resume art fetch (d/t)**
-on the Artwork page carries on from where it stopped.
+A paused fetch is kept, even after the app closes. Open **Progress** and
+press `Y` **Resume** to carry on from where it stopped.
 
 ??? info "More detail"
 
@@ -147,8 +146,7 @@ In landscape on a wide screen, such as an unfolded Fold, Artwork works like
 [Settings](settings.md): the page of the highlighted word shows on the right.
 With a [pad skin](controls.md#pad-skins) on the menu, the skin's screen
 decides, not the whole window.
-**Fetch missing art** and **Resume art fetch** have no page, so they show
-nothing. See
+**Fetch missing details** has no page, so it shows nothing. See
 [Foldables & Large Screens](foldables.md#two-pane-screens).
 
 ??? info "More detail"
@@ -198,6 +196,8 @@ app already knows about.
 The panel has one tab for each kind of art, the current one in the accent
 colour. Each tab shows the picture in use large, then the pictures you can
 choose from under it.
+
+![Mario Kart 7's Change art panel on the 3D box tab: the box in use large with ScreenScraper · us beside it, five 3D box choices under it with the one in use marked, and the hints Delete, Scroll, Wrong game?, Search again and Use](../assets/screenshots/mobile/artwork-change-art.webp){ .nx-wide }
 
 | Tab | Saved to | Pictures come from | Shown when |
 | --- | --- | --- | --- |
@@ -379,9 +379,11 @@ account** and **Storage**. Its rows work like
 [Settings](settings.md#buttons): the On/Off rows are switches, and the ?
 icon or `X` **Info** shows a row's full description.
 
+![Artwork & Metadata → Settings beside the Artwork words: the Art to fetch group with Replace existing art off and 2D box art, Wheel, Mix, Square art and Landscape art on](../assets/screenshots/mobile/artwork-settings.webp){ .nx-wide }
+
 | Row | Default | What it does |
 | --- | --- | --- |
-| **Replace existing art** | Off | Fetch art again for games that already have it. **Fetch missing art** then reads **Fetch all art**. |
+| **Replace existing art** | Off | Fetch art again for games that already have it. **Fetch missing details** then reads **Fetch all details**. |
 | **2D box art** | On | Also fetch the flat 2D cover, beside the 3D box. |
 | **Wheel** | On | Also fetch the game's logo. |
 | **Mix** | On | Also fetch the handheld's mix picture, or make it on the phone. See [Wheel and mix](#wheel-and-mix). |
