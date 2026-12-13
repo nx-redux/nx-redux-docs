@@ -416,10 +416,11 @@ the first.
 
 ### Grid { #consoles-grid }
 
-Rows of console logos that scroll up and down, each logo alone. The selected
-one is lit, with its game count under it.
+Rows of console logos that scroll up and down, each in its own tile. The
+selected one is lit, with a ring round its tile; its name and game count sit
+at the top.
 
-![Consoles tab in Grid style: rows of console logos, Game Boy Color selected in the accent with 2 games under it, the others in grey, the bottom row fading where more scroll in](../assets/screenshots/mobile/consoles-grid.webp)
+![Consoles tab in Grid style: rows of console logos in tiles, Arcade selected with a ring and "Arcade · 2 games" at the top, the others in grey, the bottom row fading where more scroll in](../assets/screenshots/mobile/consoles-grid.webp)
 
 - `Up` / `Down` move a row, `Left` / `Right` along it. From the first or
   last column, `Left` / `Right` switch tab.
@@ -456,14 +457,14 @@ in [Layouts](layouts.md) to **Vertical**.
 
 <figure markdown>
 
-![Consoles tab in horizontal Carousel, Dreamcast in the middle](../assets/screenshots/mobile/consoles-carousel.webp)
+![Consoles tab in horizontal Carousel, Dreamcast in the middle between Arcade and Famicom Disk System](../assets/screenshots/mobile/consoles-carousel.webp)
 
 <figcaption>Consoles, Horizontal</figcaption>
 </figure>
 
 <figure markdown>
 
-![Consoles tab in vertical Carousel, Dreamcast between Final Burn Neo and Famicom Disk System](../assets/screenshots/mobile/consoles-carousel-vertical.webp)
+![Consoles tab in vertical Carousel, Dreamcast between Arcade and Famicom Disk System](../assets/screenshots/mobile/consoles-carousel-vertical.webp)
 
 <figcaption>Consoles, Vertical</figcaption>
 </figure>
