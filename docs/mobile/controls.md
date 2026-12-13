@@ -514,7 +514,7 @@ and where it shows.
 Press `MENU`, hold `SELECT` + `START`, or use Android's Back gesture during a
 game. The menu has Continue, Save, Load, Reset, Options and Quit, with tabs
 for Achievements, Cheats and Players where they apply. **Options** holds
-Display, Controls, Gameplay, Multiplayer, Audio, Shortcuts, Shaders,
+Display (with Shaders), Controls, Gameplay, Multiplayer, Audio, Shortcuts,
 Emulator and Save Changes. With a pad skin, the menu opens inside the
 skin's screen. See [In-game Menu](in-game-menu.md).
 

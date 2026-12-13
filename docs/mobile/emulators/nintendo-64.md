@@ -99,7 +99,8 @@ takes effect at once, on both video plugins, without restarting the game.
     - The app sets GLideN64's screen size and **Native Resolution Factor**,
       and paraLLEl's upscaling. A size you raised before carries over as
       Max Scale.
-    - While a [shader](../in-game-menu.md#shaders) is on, Auto draws at 1x.
+    - While a shader takes the console's own picture
+      ([Shader Input](../in-game-menu.md#shader-input)), Auto draws at 1x.
 
 ## High-resolution texture packs
 

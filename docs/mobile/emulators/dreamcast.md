@@ -171,7 +171,8 @@ takes effect at once, on OpenGL ES and Vulkan, without restarting the game.
       rounded up (960 × 720 becomes 2x).
     - The lists follow the display: a small screen doesn't offer the
       higher scales.
-    - While a [shader](../in-game-menu.md#shaders) is on, Auto draws at 1x.
+    - While a shader takes the console's own picture
+      ([Shader Input](../in-game-menu.md#shader-input)), Auto draws at 1x.
 
 ## Emulator options { #core-options }
 

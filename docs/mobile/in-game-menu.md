@@ -219,20 +219,20 @@ You can use the whole menu by touch:
 
 ## Options
 
-![The Options page beside the first page, on a Game Boy game, Alleyway: Display, Controls, Gameplay, Audio, Shortcuts, Shaders, Emulator and Save Changes](../assets/screenshots/mobile/in-game-options.webp){ .nx-wide }
+![The Options page beside the first page, on a Game Boy game, Alleyway: Display, Controls, Gameplay, Audio, Shortcuts, Emulator and Save Changes](../assets/screenshots/mobile/in-game-options.webp){ .nx-wide }
 
 | Row | What it's for |
 | --- | --- |
-| [Display](#display) | Scaling, sharpness, overlay, screen offset, the Nintendo DS and 3DS screens, 3D resolution and the debug HUD. |
+| [Display](#display) | Scaling, sharpness, overlay, screen offset, the Nintendo DS and 3DS screens, 3D resolution, [shaders](#shaders) and the debug HUD. |
 | [Controls](#controls) | The controller rows, the console's own controls and **Adjust buttons**. |
 | [Gameplay](#gameplay) | Fast forward, rewind and Frame Skip. |
 | [Audio](#audio) | Resampling quality and Fill Audio Gaps. |
 | [Shortcuts](#shortcuts) | This console's or game's own shortcuts. |
-| [Shaders](#shaders) | Shader presets and their parameters. |
 | [Emulator](#emulator) | The emulator's own settings. |
 | [Save Changes](#save-changes) | Keep your changes for this console or this game, or restore defaults. |
 
-A group shows only when it has rows for the console.
+A group shows only when it has rows for the console. Display is always
+there.
 
 !!! important "Changes aren't saved until you use Save Changes"
     Changes in Options apply straight away but last only for this session.
@@ -264,7 +264,7 @@ To set these before a game starts, for a whole emulator or one game, use
 
 The picture. The rows work as described in [Options rows](#options-rows).
 
-![The Display page beside Options, on Alleyway: Bottom screen, Screen Scaling, Screen Sharpness, Overlay and Offset screen X](../assets/screenshots/mobile/in-game-frontend.webp){ .nx-wide }
+![The Display page beside Options, on Alleyway, scrolled down: Screen Sharpness, Overlay, Offset screen X and Y, Shaders highlighted, and Debug HUD](../assets/screenshots/mobile/in-game-frontend.webp){ .nx-wide }
 
 | Option | Values | Default | What it does |
 | --- | --- | --- | --- |
@@ -275,6 +275,7 @@ The picture. The rows work as described in [Options rows](#options-rows).
 | **Screen Sharpness** | NEAREST, LINEAR, SHARP | NEAREST | **LINEAR** smooths lines. **SHARP** keeps pixels crisp and even when the picture isn't a whole multiple of the game's size. |
 | **Overlay** | None, or an overlay bundled for this console | None | A frame image drawn around the game. |
 | **Offset screen X** / **Offset screen Y** | −64 to 64 | 0 | Move the game image by this many pixels. |
+| **Shaders** | | | Opens the [Shaders](#shaders) page: the shader, its input and its parameters. |
 | **Debug HUD** | Off, On | Off | Show frames per second, the core, the resolution and scaler information. |
 
 With **Pad skin** on, the skin sets the picture's size and place, so
@@ -428,9 +429,14 @@ As with every Options page, keep your changes with
 
 ## Shaders
 
+The Shaders page is the **Shaders** row in **Options →
+[Display](#display)**, just above **Debug HUD**.
+
 | Row | What it does |
 | --- | --- |
 | **Shader** | The shader preset to run, or None (the default). `A` opens the [shader picker](#the-shader-picker). |
+| **Shader Input** | Auto, Native or Full: the picture the shader gets. Only on consoles with a 3D Resolution. See [Shader Input](#shader-input). |
+| **Shader Screens** | Top screen, Both screens: the screens the shader is drawn on. Nintendo DS and 3DS only. See [Nintendo DS](emulators/nintendo-ds.md#shaders). |
 | **Shader Parameters** | The settings the active shader exposes. |
 | **Reset Parameters** | Restore the shader's default parameter values. |
 
@@ -472,6 +478,47 @@ when a preset in `Shaders/` was moved or deleted, or a game's settings came
 from another device that had it. The shader is a setting, not part of a save
 state, so save states load either way.
 
+### Shader Input
+
+Some shaders are made for the console's own picture, at its own size, and
+others for the full picture the game is drawn at with **3D Resolution**.
+**Shader Input** picks which one the shader gets.
+
+| Value | What it does |
+| --- | --- |
+| **Auto** (default) | Shaders with `native` in their file name get the console's own picture, and others the full picture at the 3D Resolution. |
+| **Native** | Every shader gets the console's own picture. |
+| **Full** | Every shader gets the full picture at the 3D Resolution. |
+
+The row shows only on consoles with a 3D Resolution: Nintendo DS, Nintendo
+3DS, PSP, PlayStation, PlayStation 2, GameCube and Wii, Dreamcast,
+Nintendo 64, Saturn and Wii U. It is in the in-game menu only; keep it for
+the game or the console with [Save Changes](#save-changes), as the shader.
+
+A shader is made for the console's own picture when its file name (not its
+folder) has the whole word `native`, in any case, with `-`, `_`, a space or
+brackets around it, or at the start or end of the name.
+`crt-native.slangp`, `crt_native.slangp` and `crt (native).slangp` all
+count; `nativeish.slangp` doesn't. The [shader picker](#the-shader-picker)
+shows the name without the word: `crt (native).slangp` shows as **crt**.
+
+Almost all the bundled shaders are made for the console's own picture: the
+CRT, handheld LCD, NTSC and VHS ones, and the ones that smooth pixel art.
+These take the full picture: AA Shader 4.0, Image Adjustment, Night Mode,
+Mix Frames, Response Time, Fast Sharpen, Colour Mini, Barrel Distortion and
+Stock.
+
+While a shader takes the console's own picture, **3D Resolution** on
+**Auto** draws at 1x. With a shader that takes the full picture, Auto keeps
+its usual scale. **Quality** and **Performance** keep their scale either
+way; with **Shader Input** on **Native**, the frame is shrunk back to the
+console's own size before the shader runs.
+
+??? info "More detail"
+
+    - On PlayStation with PCSX-ReARMed, a 2x frame goes to the shader as it
+      is drawn, even on **Native**.
+
 !!! tip "Heavy presets"
     Some presets run many passes, such as CRT Royale or the Mega Bezel
     presets from `slang-shaders`. On some phones the game then runs below
@@ -512,6 +559,11 @@ The list is read again each time the in-game menu opens, so a shader you
 copy in shows without restarting the game. App updates never touch the
 folder.
 
+Your own shaders follow [Shader Input](#shader-input) too: without `native`
+in the file name, a shader gets the full picture at the 3D Resolution. To
+give one the console's own picture, add `native` to its file name, such as
+`crt-royale-native.slangp`, or set **Shader Input** to **Native**.
+
 !!! tip "Prefer the `.glslp`"
     A preset can ask for sharp pixels (`filter_linear0 = false`), as most
     pixel-art shaders need. A single `.glsl` has no such setting, so it
@@ -524,8 +576,10 @@ folder.
       `glsl-shaders` set) are read; Cg presets aren't. A slang preset's
       `#reference` chains, `#include`s, lookup textures, frame history and
       parameter overrides all work.
-    - Two presets of one name in a folder (`x.glslp` beside `x.slangp`) are
-      listed with their extensions.
+    - If two of your shaders in one folder would show under the same name
+      (`crt.slangp` beside `crt-native.slangp`, or `x.glslp` beside
+      `x.slangp`), both show their whole file names, in the picker and on
+      the **Shader** row.
     - A user preset's passes and lookup textures are read from inside
       `Shaders/`, relative to the preset.
     - A shader's parameters start from its own defaults. Values you tuned on
@@ -536,14 +590,17 @@ folder.
 ??? info "More detail"
 
     - **Screen Sharpness** is used where the preset leaves the filter unset.
-    - **Shader Parameters** and **Reset Parameters** show only while a
-      shader is picked. **Shader Parameters** shows **No settings for this
-      shader.** when it has none.
+    - **Shader Input**, **Shader Screens**, **Shader Parameters** and
+      **Reset Parameters** show only while a shader is picked. **Shader
+      Parameters** shows **No settings for this shader.** when it has none.
     - On Nintendo DS and 3DS, the shader is drawn on the top screen only,
-      unless **Shader Screens** is **Both screens**. Each screen is
-      shaded at the console's own size, so scanlines fall one per real row
-      at any 3D Resolution. See
+      unless **Shader Screens** is **Both screens**. A shader that takes the
+      console's own picture shades each screen at the console's own size,
+      so scanlines fall one per real row at any 3D Resolution. See
       [Nintendo DS](emulators/nintendo-ds.md#shaders).
+    - Outside a game, in [Emulator Settings](emulator-settings.md) and Game
+      Settings, **Shader Screens** is under **Display**, and there is no
+      **Shader Input** row.
     - 50 slang presets are bundled from libretro's `slang-shaders`, such as
       CRT Geom, zFast CRT, CRT Easymode, CRT Royale, Dot, LCD3x, Game Boy,
       Sharp Bilinear, ScaleFX and xBRZ, plus **LCD3x Classic** (the older
@@ -734,8 +791,8 @@ details page for now.
 
 ## Save Changes
 
-Keeps what you changed in Display, Controls, Gameplay, Audio, Shortcuts,
-Shaders and Emulator.
+Keeps what you changed in Display (shaders included), Controls, Gameplay,
+Audio, Shortcuts and Emulator.
 
 ![The Save Changes page beside Options: Save for console, Save for game and Restore defaults](../assets/screenshots/mobile/in-game-save-changes.webp){ .nx-wide }
 
