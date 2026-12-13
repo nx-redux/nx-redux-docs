@@ -340,6 +340,35 @@ emulator choice, custom name and art move from disc 1 to the new game.
       another disc's file, that memory card and those states keep that disc's
       name, so the game doesn't use them.
 
+### Discs in a subfolder
+
+A sheet can also name files in a folder below its own. Some handheld cards
+keep a multi-disc game this way, with the discs in a hidden `.disk` folder:
+
+```
+Roms/Sony PlayStation (PS)/
+├── Final Fantasy VII (USA).m3u
+└── .disk/
+    ├── Final Fantasy VII (USA) (Disc 1).chd
+    └── Final Fantasy VII (USA) (Disc 2).chd
+```
+
+Each line of `Final Fantasy VII (USA).m3u` gives the path from the
+playlist's folder, such as `.disk/Final Fantasy VII (USA) (Disc 1).chd`. The
+game shows once and loads every disc.
+
+??? info "More detail"
+    - Any folder name works, such as `discs/`. The discs a sheet loads from a
+      visible folder don't show as games of their own; other games in that
+      folder still do.
+    - A line may separate folders with `\`, as in a playlist written on
+      Windows. Folder names may differ in letter case.
+    - A `.cue` in the subfolder names its tracks next to itself.
+    - A line can't reach outside the sheet's folder. One that starts with `/`,
+      uses `..` or names a drive such as `C:` is ignored.
+    - Moving games into `Roms/` and [Device Sync](../device-sync.md) take the
+      subfolder's discs along.
+
 To change disc, open the [in-game menu](../in-game-menu.md#the-first-page)
 and use the **Disc** row under **Continue** (it shows the disc in the drive,
 such as `1/2`). `LEFT` / `RIGHT` swap the disc. The choice is not saved.
