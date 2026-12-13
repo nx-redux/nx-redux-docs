@@ -151,7 +151,7 @@ nothing. See
 ### One game
 
 Open a game's context menu with `MENU` in a game list, and choose **Fetch
-art**. A panel opens on the right and the app fetches that game straight
+art**. A panel opens over the list and the app fetches that game straight
 away, then shows the pictures it found. `B` closes the panel. See
 [Context menus](main-menu.md#context-menus) for the rest of the menu.
 
@@ -160,10 +160,13 @@ A game that already has art shows **Change art** there instead. See
 
 ??? info "More detail"
 
-    - While it works, the panel says **Fetching art…**, then **Looking for
-      pictures…**. Pictures show as each source answers, under **Still
-      looking…** until the search ends.
-    - With nothing to show it says **No pictures found**.
+    - While a tab has no pictures yet, it shows a box with a spinner:
+      **Fetching 3D box…**, then **Searching for 3D box…**. Pictures show as
+      each source answers. While a source is still answering, a tile with a
+      spinner, **Looking…**, follows the pictures found so far.
+    - A tab nothing was found for says **No 3D box found**, with **Wrong
+      game?** and **Search again** in its box. See
+      [Which game is this?](#which-game-is-this).
     - **Fetch art** and **Change art** are only offered for games in a console
       an art source knows.
     - You don't have to fetch a game by hand: resting on a game fetches its
@@ -177,34 +180,42 @@ like. It is in a game's context menu (`MENU`), in the same place as **Fetch
 art**: a game with no art yet shows **Fetch art**, and a game that has art
 shows **Change art**.
 
-Both open a panel on the right. **Fetch art** fetches the game first, then
-shows what it found. **Change art** opens straight on the pictures the app
-already knows about.
+Both open a panel over the game list. **Fetch art** fetches the game first,
+then shows what it found. **Change art** opens straight on the pictures the
+app already knows about.
 
-![Bomberman Tournament's Change art panel over the Game Boy Advance list: Still looking… at the top, then the Screenshot section and the 2D box pictures](../assets/screenshots/mobile/artwork-change-art.webp){ .nx-wide }
+The panel has one tab for each kind of art, the current one in the accent
+colour. Each tab shows the picture in use large, then the pictures you can
+choose from under it.
 
-The panel has one section for each kind of art, in this order. A section with
-nothing to pick is left out, and the picture in use is marked.
+| Tab | Saved to | Pictures come from | Shown when |
+| --- | --- | --- | --- |
+| **Screenshot** | `.media/screenshot/` | ScreenScraper, libretro-thumbnails | Always |
+| **3D box** | `.media/boxart/` | ScreenScraper | Always |
+| **2D box** | `.media/boxart2d/` | ScreenScraper, libretro-thumbnails | **2D box art** is on (an Android game: always) |
+| **Wheel** | `.media/wheel/` | ScreenScraper, SteamGridDB logos | **Wheel** is on |
+| **Mix** | `.media/mix/` | ScreenScraper, or the one the app built | **Mix** is on |
+| **Square**, **Landscape**, **Portrait**, **Hero** | `.media/square/` and so on | SteamGridDB | A SteamGridDB key is set and that kind's switch is on |
 
-| Section | Saved to | Pictures come from |
-| --- | --- | --- |
-| **Screenshot** | `.media/screenshot/` | ScreenScraper, TheGamesDB, libretro-thumbnails, SteamGridDB heroes |
-| **2D box** | `.media/boxart2d/` | ScreenScraper, TheGamesDB, libretro-thumbnails, SteamGridDB grids |
-| **3D box** | `.media/boxart/` | ScreenScraper |
-| **Wheel** | `.media/wheel/` | ScreenScraper, TheGamesDB, SteamGridDB logos |
-| **Mix** | `.media/mix/` | ScreenScraper, or the one the app built |
-
-Choose a picture to use it. It replaces the file in that kind's folder, and
-you can pick in several sections at once. **Search again**, at the end, asks
-the sources for more pictures.
+The switches are in [Settings](#settings). Choose a picture to use it. It
+replaces the file in that kind's folder, and you can pick in several tabs
+at once.
 
 | Button | What it does |
 | --- | --- |
-| D-pad | Move over the pictures, then to **Search again** |
-| `A` | Use the highlighted picture, or search again |
+| `L1` / `R1` | Switch tabs |
+| D-pad | Move over the pictures |
+| `A` | Use the highlighted picture |
+| `X` | **Search again**: ask every source for more pictures |
+| `Y` | **Wrong game?**: pick the right game. See [Which game is this?](#which-game-is-this) |
+| `MENU` | **Delete** the picture in use |
 | `B` | Close the panel |
 
-On touch, tap a picture to use it, and tap beside the panel to close it.
+On touch, tap a tab to show it, tap a picture to use it, and tap beside the
+panel to close it.
+
+**Delete** asks first, such as **Delete the 3D box?** Once deleted, a fetch
+leaves that kind empty until you pick a picture for it here.
 
 ??? info "More detail: small previews, and picks that stay"
 
@@ -221,8 +232,48 @@ On touch, tap a picture to use it, and tap beside the panel to close it.
       pick.
     - A picture whose link no longer works leaves the list. A preview that
       would not load reads **Couldn't load**.
-    - The panel takes 60% of the screen's width in portrait and 45% in
-      landscape, never under 320 dp and never over 80%.
+
+### Which game is this? { #which-game-is-this }
+
+When the pictures are of another game, `Y` **Wrong game?** opens **Which game
+is this?**. It lists the games a source finds under the game's name, the one
+the game is matched to now marked **MATCHED**. Pick the right one: the app
+saves it and fills each tab with that game's first picture. Tabs where you
+picked a picture yourself keep it.
+
+There are two sources, switched with `L1` / `R1` or a tap on their name:
+
+- **SteamGridDB**, when a SteamGridDB key is set.
+- **ScreenScraper**, for any game in a console it knows, Android games too.
+
+**Search another name…**, the last row (or `Y`), opens the
+[NX keyboard](about.md#keyboard). On SteamGridDB, the name you type is
+searched straight away. On ScreenScraper, **Which console?** follows: pick
+the console to search that name on. It lists every console the app runs,
+plus **Android**, **PC (Windows)**, **Sony PlayStation 3**, **4** and **5**,
+**Sony PlayStation Vita**, **Microsoft Xbox**, **Xbox 360** and **Xbox One**,
+and **Nintendo Switch** and **Switch 2**, from A to Z, and starts on the
+game's own console. A line under the sources shows the console searched, such as **On
+Sony PlayStation 4**.
+
+| Button | What it does |
+| --- | --- |
+| D-pad | Move over the games, then to **Search another name…** |
+| `A` | Pick the highlighted game, or search another name |
+| `Y` | Search another name |
+| `L1` / `R1` | Switch source |
+| `B` | Back to the tabs |
+
+??? info "More detail"
+
+    - With a SteamGridDB key, **Change art** matches a console game by name on
+      SteamGridDB as it opens. When no game matches, it opens on **Which game
+      is this?**.
+    - A game picked on another console is kept with that console: every later
+      fetch asks ScreenScraper for that game there. That is how an Android
+      game that is a port of a console game gets the console version's box.
+    - The pick is kept in the game's [info](#game-info) file, and
+      [Reset artwork](#reset-artwork) keeps it.
 
 ### Which layout shows it
 
@@ -244,19 +295,25 @@ Backdrop art is set to 3D box art. Switch it to 2D box art?** Choose
 
 ### Android games
 
-Games in the Android console have the same menu item and panel. Their
-sections are **Screenshot**, **2D box** and **Wheel**, with no 3D box and no
-**Mix**. The pictures come from ScreenScraper and SteamGridDB, searched by the
-app's name.
+Games in the Android console have the same menu item and panel, with the same
+tabs; the **2D box** tab is always there, as an app's box is most often a 2D
+one. ScreenScraper looks the app up by its name on its Android platform, and
+SteamGridDB by its name. A game you [renamed](launcher.md#android-games) is
+looked up by its new name.
+
+When the pictures are of another game, or ScreenScraper has none for the app,
+use **Wrong game?**, switch to **ScreenScraper**, and choose **Search another
+name…**. Type the game's name and pick the console it came out on, such as
+PlayStation 4 for a port, to use that release's box art.
 
 ??? info "More detail"
 
     A picked picture is kept in the app's own storage, with the game's
-    screenshot. Until a game has a 2D box or a wheel, its screenshot is used
-    wherever a box is shown.
+    screenshot. Until a game has a box, its screenshot is used wherever a box
+    is shown.
 
     With **Mix** on, an Android game also gets a mix the app builds from its
-    screenshot, 2D box and wheel (never from a SteamGridDB hero). It is kept
+    screenshot, box and wheel (never from a SteamGridDB hero). It is kept
     with the game's other pictures, shown by
     [List art](layouts.md#list-art) → **Mix**, and deleted by
     [Reset artwork](#reset-artwork).
@@ -487,7 +544,7 @@ another kind when that one is missing.
     | **[Game Tracker](game-tracker.md)** | The 3D box art, then the 2D cover, then the screenshot |
 
     - Android games keep their screenshot as the last fallback for a box and
-      the game panel header. They have no 3D box.
+      the game panel header.
 
 ### Abstract art
 
@@ -503,8 +560,11 @@ missing and is still fetched.
 ### Android games
 
 Games in the Android console get their art here too, through **Fetch
-missing art** or **Fetch by console → Android**. Only a screenshot is
-fetched. Pick a 2D box or a wheel in [Change art](#android-games). See [Android games](launcher.md#android-games) for adding them.
+missing art** or **Fetch by console → Android**: the screenshot, box and
+wheel from ScreenScraper, and with a SteamGridDB key its square, landscape,
+portrait and hero art and its logo, each kind as [Settings](#settings) has
+it on. Pick other pictures in [Change art](#android-games). See
+[Android games](launcher.md#android-games) for adding them.
 
 ??? info "More detail"
 
