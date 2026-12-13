@@ -1,24 +1,23 @@
 # Artwork
 
-**Tools → Artwork** fetches box art and screenshots for your games, and
+**Tools → Artwork & Metadata** fetches box art and screenshots for your games, and
 each game's [info](#game-info): its synopsis, genre, year and publisher. It
 works through your whole library in the background, and you can keep playing
 while it runs.
 
-![Tools → Artwork: a small Artwork label with Fetch missing art, Fetch by console and Settings as large words at the bottom left](../assets/screenshots/mobile/artwork.webp){ .nx-wide }
+![Tools → Artwork & Metadata: a small Artwork & Metadata label with Fetch missing details (lit), Fetch by console and Settings as large words at the bottom left](../assets/screenshots/mobile/artwork.webp){ .nx-wide }
 
 The page opens with the actions as large words at the bottom left, under a
-small **Artwork** label. While a fetch runs or is paused, a line at the top
+small **Artwork & Metadata** label. While a fetch runs or is paused, a line at the top
 of the page shows how far it is. `A` opens
 a word and `B` goes back to Tools. The words are:
 
 | Row | What it does |
 | --- | --- |
-| **Resume art fetch (d/t)** | Carries on a paused fetch. Only shown while one is paused. |
-| **Fetch missing art** | Fetches art for every game that has none. Reads **Fetch all art** when **Replace existing art** is on. |
+| **Fetch missing details** | Fetches art and info for every game that lacks some. Reads **Fetch all details** when **Replace existing art** is on. |
 | **Fetch by console** | Fetches art for one console. |
-| **Progress** | Shows the current or last fetch. Only shown while there is a fetch, until you choose **Done** there. |
-| **Settings** | What to fetch, your ScreenScraper login, the SteamGridDB and TheGamesDB keys, **Clear unused images** and **Reset artwork**. See [Settings](#settings). |
+| **Progress** | Shows the current or last fetch, and resumes a paused one. Only shown while there is a fetch, until you choose **Done** there. |
+| **Settings** | What to fetch, your ScreenScraper login and SteamGridDB key, **Clear unused images**, **Optimize images** and **Reset artwork**. See [Settings](#settings). |
 
 ??? info "More detail"
 
@@ -28,29 +27,40 @@ a word and `B` goes back to Tools. The words are:
 
 ## Where the art comes from
 
-The app asks several sources in turn and stops as soon as a game has what it
-needs. A game is only asked for what it lacks.
+The app asks three sources in turn, each only for what a game still lacks.
 
-- **libretro-thumbnails** and **ScreenScraper** work with nothing from you.
-- A free ScreenScraper account goes much further, and **SteamGridDB** and
-  **TheGamesDB** are only used with your own free API key. See
+- **ScreenScraper** and **libretro-thumbnails** work with nothing from you.
+  A free ScreenScraper account goes much further.
+- **SteamGridDB** is only used with your own free API key. It adds
+  [square, landscape, portrait and hero art](#steamgriddb-art) for the Grid
+  and Carousel, and logos when ScreenScraper has no wheel. See
   [Accounts and keys](#accounts-and-keys).
+
+While no key is set, the Artwork page shows a card, **Better art for Grid
+and Carousel**. **Add key** opens [Settings](#settings) with the key prompt
+open, and **Not now** hides the card for good. On touch, its
+**steamgriddb.com** link opens the page where you get a key.
 
 ??? info "More detail: the order of sources"
 
     | Art | Sources, in order |
     | --- | --- |
     | **Box art** (3D box) | ScreenScraper 3D box |
-    | **2D box art** | ScreenScraper, libretro-thumbnails, TheGamesDB, then a SteamGridDB grid |
-    | **Screenshot** | ScreenScraper, libretro-thumbnails, TheGamesDB, then a SteamGridDB hero |
-    | **Wheel** (optional) | ScreenScraper, SteamGridDB, then TheGamesDB |
+    | **2D box art** | ScreenScraper, then libretro-thumbnails |
+    | **Screenshot** | ScreenScraper, then libretro-thumbnails |
+    | **Wheel** | ScreenScraper, then SteamGridDB logos |
+    | **Mix** | ScreenScraper, else the app builds one |
+    | **Square**, **landscape**, **portrait** and **hero art** | SteamGridDB |
 
     - A game with its box art and a screenshot is skipped, unless **Replace
       existing art** is on.
-    - SteamGridDB fills the gaps. A tall **grid** image is saved as 2D box
-      art and a wide **hero** image as the screenshot, each only when that
-      picture is still missing.
-    - The wheel is only fetched when you turn it on in [Settings](#settings).
+    - Without a 3D box, a 2D box is used as the game's box.
+    - Without a screenshot, landscape art stands in for it.
+    - The 2D box, wheel, mix and SteamGridDB's kinds are only fetched while
+      their switches are on in [Settings](#settings).
+    - A kind SteamGridDB has none of for a game is remembered and not asked
+      for again, unless **Replace existing art** is on or you reset that
+      kind.
     - When a source runs out of requests or stops answering, the fetch carries
       on with the others. The Artwork page shows a note for the source that
       stopped.
@@ -59,7 +69,7 @@ needs. A game is only asked for what it lacks.
 
 ### The whole library or one console
 
-Choose **Fetch missing art** for everything, or **Fetch by console** to pick
+Choose **Fetch missing details** for everything, or **Fetch by console** to pick
 one. Fetch by console lists each console with how many of its games lack
 art, such as **Dreamcast 6 missing**. Press `A` **Fetch** on one.
 
@@ -70,10 +80,10 @@ First-run setup can start the same fetch for you. See
 
 ??? info "More detail"
 
-    - If there is nothing to fetch, the app says **Every game has art**, or
-      **Every *console* game has art** for one console.
+    - If there is nothing to fetch, the app says **Every game has its
+      details**, or **Every *console* game has its details** for one console.
     - In first-run setup, the **Fetch artwork** step's **Fetch now** starts
-      **Fetch missing art** in the background, or **Fetch all art** with
+      **Fetch missing details** in the background, or **Fetch all details** with
       **Replace existing art** on.
 
 ### Progress
@@ -103,7 +113,7 @@ On touch, **Pause**, **Cancel** and **Done** are buttons above the list.
     | --- | --- |
     | **Waiting** | Queued |
     | **Searching** / **Downloading** | Being fetched now |
-    | **Done** | Box art and a screenshot were found, followed by the sources used. It adds **no screenshot** when the screenshot is a SteamGridDB hero, not a real one |
+    | **Done** | Box art and a screenshot were found, followed by the sources used. It adds **no screenshot** when landscape art stands in for the screenshot |
     | **Partial** | Only part was found, followed by **no box**, **no screenshot** or, with **Mix** on, **no mix** |
     | **Not found** | No source had art for it |
     | **Skipped** | It already has art, or no source covers its console |
@@ -116,11 +126,11 @@ On touch, **Pause**, **Cancel** and **Done** are buttons above the list.
 ### In the background
 
 A fetch keeps running when you leave the page, start a game or switch to
-another app, with a **Fetching artwork** notification. Art shows up in the
+another app, with a **Fetching game details** notification. Art shows up in the
 menus as each game finishes. There is no need to rescan.
 
-A paused fetch is kept, even after the app closes. **Resume art fetch (d/t)**
-on the Artwork page carries on from where it stopped.
+A paused fetch is kept, even after the app closes. Open **Progress** and
+press `Y` **Resume** to carry on from where it stopped.
 
 ??? info "More detail"
 
@@ -136,8 +146,7 @@ In landscape on a wide screen, such as an unfolded Fold, Artwork works like
 [Settings](settings.md): the page of the highlighted word shows on the right.
 With a [pad skin](controls.md#pad-skins) on the menu, the skin's screen
 decides, not the whole window.
-**Fetch missing art** and **Resume art fetch** have no page, so they show
-nothing. See
+**Fetch missing details** has no page, so it shows nothing. See
 [Foldables & Large Screens](foldables.md#two-pane-screens).
 
 ??? info "More detail"
@@ -187,6 +196,8 @@ app already knows about.
 The panel has one tab for each kind of art, the current one in the accent
 colour. Each tab shows the picture in use large, then the pictures you can
 choose from under it.
+
+![Mario Kart 7's Change art panel on the 3D box tab: the box in use large with ScreenScraper · us beside it, five 3D box choices under it with the one in use marked, and the hints Delete, Scroll, Wrong game?, Search again and Use](../assets/screenshots/mobile/artwork-change-art.webp){ .nx-wide }
 
 | Tab | Saved to | Pictures come from | Shown when |
 | --- | --- | --- | --- |
@@ -329,7 +340,7 @@ requests.
   store the info of the games they look up.
 - **When browsing:** rest on a game in a list for a moment and the app
   fetches its info in the background, along with any art it lacks. This is
-  **Fetch art and info when browsing** in [Settings](#settings), on by
+  **Fetch while browsing** in [Settings](#settings), on by
   default.
 
 The genre, year and publisher show under a game's play time in the menus,
@@ -362,74 +373,92 @@ See [Dual Screens](dual-screen.md).
 
 ## Settings
 
-**Artwork → Settings** holds what to fetch, your accounts and keys, Clear
-unused images and Reset artwork, on one page, in groups: **Art to fetch**,
-**Accounts**, then **Clear unused images** and **Reset artwork**. Its rows
-work like [Settings](settings.md#buttons): the On/Off rows are switches, and
-the ? icon or `X` **Info** shows a row's full description.
+**Artwork → Settings** holds what to fetch, your accounts, and the stored
+images, in groups: **Art to fetch**, **ScreenScraper account**, **SteamGridDB
+account** and **Storage**. Its rows work like
+[Settings](settings.md#buttons): the On/Off rows are switches, and the ?
+icon or `X` **Info** shows a row's full description.
 
-![Artwork → Settings beside the Artwork page: the Art to fetch group with Replace existing art, 2D box art, Wheel and Mix off and Fetch art and info when browsing on, then the Accounts label](../assets/screenshots/mobile/artwork-settings.webp){ .nx-wide }
+![Artwork & Metadata → Settings beside the Artwork words: the Art to fetch group with Replace existing art off and 2D box art, Wheel, Mix, Square art and Landscape art on](../assets/screenshots/mobile/artwork-settings.webp){ .nx-wide }
 
 | Row | Default | What it does |
 | --- | --- | --- |
-| **Replace existing art** | Off | Fetch art again for games that already have it. **Fetch missing art** then reads **Fetch all art**. |
-| **2D box art** | Off | Also fetch the flat 2D cover, beside the 3D box. A SteamGridDB grid is saved as 2D box art either way. |
-| **Wheel** | Off | Also fetch the game's logo. |
-| **Mix** | Off | Also fetch the handheld's mix picture, or make it on the phone. See [Wheel and mix](#wheel-and-mix). |
-| **Fetch art and info when browsing** | On | Fetch a game's missing art and its info when you rest on it in a list. See [Game info](#game-info). |
+| **Replace existing art** | Off | Fetch art again for games that already have it. **Fetch missing details** then reads **Fetch all details**. |
+| **2D box art** | On | Also fetch the flat 2D cover, beside the 3D box. |
+| **Wheel** | On | Also fetch the game's logo. |
+| **Mix** | On | Also fetch the handheld's mix picture, or make it on the phone. See [Wheel and mix](#wheel-and-mix). |
+| **Square art** | On | Also fetch SteamGridDB's square art, for square tiles. |
+| **Landscape art** | On | Also fetch SteamGridDB's landscape art. It stands in for a missing screenshot. |
+| **Portrait art** | On | Also fetch SteamGridDB's portrait art. |
+| **Hero art** | On | Also fetch SteamGridDB's hero art, the wide banner behind a game list. |
+| **Fetch while browsing** | On | Fetch a game's missing art and its info when you rest on it in a list. See [Game info](#game-info). |
 | **ScreenScraper login** / **ScreenScraper logout** | — | Log in to ScreenScraper, or log out. |
+| **Create an account** | — | Opens screenscraper.fr in the browser. Shown while you are logged out. |
 | **SteamGridDB API key** | Not set | `A` asks for the key. Once a key is set, the row is replaced by **Remove SteamGridDB key**. |
-| **TheGamesDB API key** | Not set | `A` asks for the key. Once a key is set, the row is replaced by **Remove TheGamesDB key**. |
+| **Get a key** | — | Opens steamgriddb.com in the browser. Shown while no key is set. |
 | **Clear unused images** | — | Delete the small previews kept for Change art. Shows how much space they take. |
+| **Optimize images** | — | Resize your art and save it as WebP. See [Optimize images](#optimize-images). |
 | **Reset artwork** | — | Delete art the app fetched. See [Reset artwork](#reset-artwork). |
 
 ??? info "More detail"
 
     - `A`, `LEFT` / `RIGHT` or a tap on the row switch the On/Off rows.
+    - Without a SteamGridDB key, **Square art**, **Landscape art**,
+      **Portrait art** and **Hero art** are dimmed, with **Needs a
+      SteamGridDB key** under them.
     - Once logged in, the ScreenScraper row shows today's requests under its
       name, such as `312 / 20,000 today`.
-    - A key row shows until its key is set; then only **Remove SteamGridDB
-      key** or **Remove TheGamesDB key** shows.
-    - Once your TheGamesDB key is set, a **TheGamesDB** row shows the requests
-      left under its name, such as `896 left this month`.
+    - **Remove SteamGridDB key** removes it straight away.
 
 ### Accounts and keys
 
 | Source | What you need |
 | --- | --- |
 | **ScreenScraper** | Works without an account, on a shared allowance. A free [ScreenScraper](https://www.screenscraper.fr/) account gives you your own daily allowance, which goes much further. |
-| **SteamGridDB** | Only used with your own free key from [SteamGridDB](https://www.steamgriddb.com/). |
-| **TheGamesDB** | Only used with your own free key from [TheGamesDB](https://thegamesdb.net/). |
+| **SteamGridDB** | Only used with your own free key from [SteamGridDB](https://www.steamgriddb.com/). Recommended: it adds square, landscape, portrait and hero art, and logos. |
 
-Choose **ScreenScraper login** to sign in, or a key row to enter a key. You
-type them on the [NX keyboard](about.md#keyboard), which a controller can
-drive.
+Choose **ScreenScraper login** to sign in, or **SteamGridDB API key** to
+enter the key. You type them on the [NX keyboard](about.md#keyboard), which
+a controller can drive.
 
 ??? info "More detail"
 
     - **ScreenScraper login** opens **Sign in to ScreenScraper**, with a
       **Username** and a **Password** field. Once you are in, the row reads
       **ScreenScraper logout** with your requests used today. Logout asks
-      first: fetches then use the anonymous allowance again.
-    - A key is checked before it is saved. If the source turns it down, the
-      app says so and does not save it.
-    - Login and logout are dimmed while art is downloading.
+      **Log out of ScreenScraper?** first: fetches then use the anonymous
+      allowance again.
+    - A key is checked before it is saved. If SteamGridDB turns it down, the
+      app says **SteamGridDB rejected this key** and does not save it.
+    - Login, logout and **Remove SteamGridDB key** are dimmed while art is
+      downloading.
 
 ### Reset artwork
 
-**Reset artwork** opens a list: **All**, then each console. Pick one, and
-the app asks **Delete fetched art for *console*? Art you added yourself is
-kept.** **Delete** removes it and says how many files went.
+**Reset artwork** lists each kind of art with how much space the app's
+fetched files of that kind take: **Screenshots**, **3D boxes**, **2D boxes**,
+**Wheels**, **Mixes**, **Square art**, **Landscape art**, **Portrait art** and
+**Hero art**, then **All art**. Pick one, and the app asks, such as **Delete
+fetched screenshots?** **Delete** removes that kind for every console and
+says how many files went.
 
 Only art the app fetched itself is deleted. Images you put in the folders
 yourself stay.
 
 ??? info "More detail"
 
-    - A fetch running for the same games is paused first.
-    - It also forgets the pictures you picked in Change art for those games,
-      along with their saved links and previews.
-    - The games' [info](#game-info) files are deleted too.
+    - When that kind is still on in **Art to fetch**, the question says the
+      next fetch brings it back.
+    - A kind with nothing to delete is dimmed. While a fetch runs, every row
+      is dimmed: pause or finish it first.
+    - One kind: only its files go, and the pictures you picked for it in
+      Change art are forgotten, so a fetch can fill it again.
+    - **All art** also deletes the games' [info](#game-info) files and
+      forgets every pick, saved link and preview from Change art. A game you
+      matched in [Which game is this?](#which-game-is-this) keeps that match.
+    - Square, landscape, portrait and hero art are listed without a
+      SteamGridDB key only while some game still has them.
+    - Android games' stored pictures of that kind are deleted too.
 
 ### Clear unused images
 
@@ -437,6 +466,27 @@ yourself stay.
 except the pictures in use. It asks **Clear unused images?** first, and
 **Delete** removes them. Nothing you see in the menus is lost: the previews
 download again the next time you open **Change art**.
+
+### Optimize images
+
+**Optimize images** resizes the pictures in your home folder's `.media`
+folders and saves them as WebP, which takes much less space. The row shows
+how much it would save. It asks **Optimize images?** first, and
+**Optimize** starts it.
+
+??? info "More detail"
+
+    - It covers every PNG and JPEG picture there, your own art included. A
+      picture is only replaced when the WebP is smaller.
+    - Screenshots are converted only where the phone can save them without
+      losing detail.
+    - A mix loses its clear edges. When only mixes would change, the row and
+      the question say how many.
+    - It keeps running when you leave Settings. Press `A` on the row again to
+      stop after the current picture.
+    - When it ends, the app says how many pictures it optimized and the space
+      saved.
+    - It is dimmed while art is downloading, or when nothing would change.
 
 ### Wheel and mix
 
@@ -487,16 +537,21 @@ Roms/Game Boy Advance (GBA)/.media/screenshot/Golden Sun.png
     | Folder | Image |
     | --- | --- |
     | `.media/boxart/` | 3D box art |
-    | `.media/boxart2d/` | Flat 2D cover, including SteamGridDB grids. An older `.media/box2d/` folder is still read. |
-    | `.media/screenshot/` | In-game screenshot, including SteamGridDB heroes |
+    | `.media/boxart2d/` | Flat 2D cover. An older `.media/box2d/` folder is still read. |
+    | `.media/screenshot/` | In-game screenshot |
     | `.media/wheel/` | The game's logo, with **Wheel** on |
     | `.media/mix/` | The mix, with **Mix** on |
+    | `.media/square/` | SteamGridDB square art |
+    | `.media/landscape/` | SteamGridDB landscape art |
+    | `.media/portrait/` | SteamGridDB portrait art |
+    | `.media/hero/` | SteamGridDB hero art |
 
-    - SteamGridDB grids are saved as 2D box art and heroes as screenshots.
-      In the home folder, older `grid/` and `hero/` folders are moved there
+    - In the home folder, an older `grid/` folder is moved into `boxart2d/`
       once, the first time the library is scanned; a file is left where it is
-      when its new folder already has one you placed yourself. In an extra
-      folder they are read where they are, and nothing is moved.
+      when `boxart2d/` already has one of that name you placed yourself. In
+      an extra folder it is read where it is, and nothing is moved.
+    - A SteamGridDB hero that an older version saved as the screenshot is
+      still treated as a hero.
     - Each image is named after the game's file without its extension, as a
       `.png` or `.jpg`. The app uses your own images like fetched art.
     - The handheld's old untyped mix image (`.media/<game>.png`) is ignored.
@@ -512,18 +567,23 @@ Roms/Game Boy Advance (GBA)/.media/screenshot/Golden Sun.png
 
 ## Where each image shows
 
-Backgrounds and tiles show the screenshot. Boxes show the box art that
-[Backdrop art](layouts.md#backdrop-art) picks, and the app falls back to
-another kind when that one is missing.
+Backgrounds and tiles show the screenshot, or the SteamGridDB art their
+layout's **Art type** picks. Boxes show the box art that
+[Backdrop art](layouts.md#backdrop-art) picks. The app falls back to
+another kind when one is missing.
 
 ??? info "More detail: every place and its fallbacks"
 
-    **The screenshot only:** every full-screen background (including game
-    list backgrounds in List and Backdrop), Carousel tiles, Grid tiles and
-    Home's pinned games. Without a screenshot they show the generated
-    [abstract art](#abstract-art). A SteamGridDB hero is wide, so it is used
-    on wide tiles and landscape backgrounds, but never on a portrait
-    background.
+    **Backgrounds:** a game list's background in List shows the hero, then the
+    screenshot. Backdrop and Carousel backgrounds show the hero, then the
+    screenshot, then landscape art. Without any they show the generated
+    [abstract art](#abstract-art). Wide art on a tall screen is drawn full
+    height.
+
+    **Tiles and cards** follow their layout's **Art type** (see
+    [SteamGridDB art](#steamgriddb-art)). Home's pinned games and shelves do
+    the same. Without SteamGridDB art they show the screenshot, where
+    landscape art comes first on wide tiles.
 
     **Boxes** follow **Layouts → Backdrop art** (3D box art, 2D box art or
     Wheel), then fall back through 3D box, 2D box, then wheel. They are:
@@ -535,6 +595,8 @@ another kind when that one is missing.
     | **The game panel** header | The same chain. Without any, the console's logo. |
     | **The [Game Switcher](game-switcher.md)**, when a game has no resume screenshot | The same chain. Without any, **No Preview**. |
 
+    Portrait art comes after the boxes in each chain.
+
     Other places:
 
     | Place | What it shows |
@@ -545,6 +607,36 @@ another kind when that one is missing.
 
     - Android games keep their screenshot as the last fallback for a box and
       the game panel header.
+
+### SteamGridDB art { #steamgriddb-art }
+
+With a SteamGridDB key, the app also fetches four kinds of art made for game
+launchers. Each has a switch in [Settings](#settings), on by default.
+
+| Art | Shape | Shown by |
+| --- | --- | --- |
+| **Square art** | Square | The Grid's square tiles (its **Art type** **Square art**, the default), and Carousel cards with **Art type** **Square art** |
+| **Landscape art** | Wide | The Grid's wide tiles (**Landscape art**) and landscape Carousel cards. It also stands in for a missing screenshot. |
+| **Portrait art** | Tall | Portrait Carousel cards, and boxes as the last fallback |
+| **Hero art** | Very wide banner | The background behind a game list |
+
+The **Art type** rows are in [Layouts](layouts.md#game-lists), for game
+lists and for Home in Grid and Carousel.
+
+??? info "More detail"
+
+    - A card or tile whose game lacks that art falls back: square to the
+      screenshot; landscape to the hero, then the screenshot; portrait to the
+      2D box. Then the generated [abstract art](#abstract-art).
+    - **Art type** offers only the kinds that are fetched, plus the one in
+      use.
+    - A game counts as missing art while a switched-on kind is missing and
+      SteamGridDB may still have it. A kind SteamGridDB has none of is
+      remembered.
+    - Landscape art counts as the game's screenshot, so a game that has it is
+      not fetched again just for a screenshot.
+    - Saved sizes: square 512 × 512, landscape 920 × 430, portrait 400 × 600,
+      hero 1920 × 620, as WebP.
 
 ### Abstract art
 
@@ -583,6 +675,5 @@ Art comes from these sources.
   wheels
 - [libretro-thumbnails](https://github.com/libretro-thumbnails/libretro-thumbnails):
   box art and screenshots, from the libretro project
-- [TheGamesDB](https://thegamesdb.net/): box art, screenshots and logos
-- [SteamGridDB](https://www.steamgriddb.com/): grids (as 2D box art),
-  heroes (as screenshots) and logos
+- [SteamGridDB](https://www.steamgriddb.com/): square, landscape, portrait
+  and hero art, and logos
