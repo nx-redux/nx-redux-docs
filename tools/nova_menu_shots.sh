@@ -11,9 +11,12 @@
 set -euo pipefail
 D=${NOVA_SERIAL:-c2c658b2}
 PKG=com.nxredux.mobile.dev
-DIR=${NOVA_SHOTS:-${TMPDIR:-/tmp}/nova-shots}
+DIR=${NOVA_SHOTS:-$HOME/.cache/nova-shots}
 PREFS=shared_prefs/nx-mobile.xml
+umask 077
 mkdir -p "$DIR"
+[[ -O "$DIR" ]] || { echo "$DIR is not yours"; exit 1; }
+chmod 700 "$DIR"
 
 guard() {
   local top i
