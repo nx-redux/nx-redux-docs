@@ -6,8 +6,11 @@ first.
 
 The **Emulation** section holds **Default emulators** (see
 [below](#default-emulators)), **Default settings**, **GPU driver** (see
-[GPU driver](emulators/index.md#gpu-driver)), and the
-[Save on quit and A resumes](#save-on-quit-and-a-resumes) switches.
+[GPU driver](emulators/index.md#gpu-driver)), the
+[Save on quit and A resumes](#save-on-quit-and-a-resumes) switches, and the
+**DS Download Play** and **3DS Download Play** switches (see
+[DS Download Play](local-wireless.md#ds-download-play) and
+[3DS Download Play](local-wireless.md#3ds-download-play)).
 
 ![Settings with Emulation open beside the sections: Default emulators (selected), Default settings, GPU driver at System driver, and the Save on quit and A resumes switches, both on](../assets/screenshots/mobile/settings-emulators.webp){ .nx-wide }
 

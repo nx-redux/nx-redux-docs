@@ -155,8 +155,12 @@ Party DS plays together only this way.
 3. Pick the host's game and press `A`. It downloads, then starts.
 
 Nothing of the player's is needed: no game, no BIOS, no firmware.
-**DS Download Play** is always in the Nintendo DS list, and a library with
-no DS games gets a **Nintendo DS** console with just that row.
+**DS Download Play** is the first row of the Nintendo DS list, and a library
+with no DS games still gets a **Nintendo DS** console with just that row. The
+first time you open that empty console, NX Redux asks whether to keep it:
+**Hide** removes the row and the console. **Tools → Settings → Emulation →
+DS Download Play** brings them back, and can also turn the row off when you
+have DS games.
 
 !!! tip "Smoothest on the cable or a hotspot"
     The host waits for each guest's answer several times a frame, so
@@ -195,8 +199,12 @@ receives a smaller version of it for the session.
    downloads and starts.
 
 Nothing of the player's is needed: no game, no BIOS, no system files.
-**3DS Download Play** is always in the Nintendo 3DS list, and a library
-with no 3DS games gets a **Nintendo 3DS** console with just that row.
+**3DS Download Play** is the first row of the Nintendo 3DS list, and a
+library with no 3DS games still gets a **Nintendo 3DS** console with just
+that row. The first time you open that empty console, NX Redux asks whether
+to keep it: **Hide** removes the row and the console. **Tools → Settings →
+Emulation → 3DS Download Play** brings them back, and can also turn the row
+off when you have 3DS games.
 
 !!! tip "Smoothest on the cable or a hotspot"
     A slow guest pulls the race out of sync. Use a [USB cable](#usb-cable)
