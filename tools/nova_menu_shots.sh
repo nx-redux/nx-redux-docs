@@ -7,7 +7,7 @@
 #   nova_menu_shots.sh shot <name>                    full-screen PNG into $NOVA_SHOTS
 #   nova_menu_shots.sh restore                        put the saved prefs back
 # Then: cwebp -q 80 -crop 5 0 1270 960 -resize 624 0 <name>.png -o docs/assets/screenshots/mobile/<name>.webp
-# The prefs backup holds account tokens: it stays in $NOVA_SHOTS (a temp folder), never in the repo.
+# The prefs backup holds account tokens: it stays in $NOVA_SHOTS (~/.cache/nova-shots, owner-only), never in the repo.
 set -euo pipefail
 D=${NOVA_SERIAL:-c2c658b2}
 PKG=com.nxredux.mobile.dev
