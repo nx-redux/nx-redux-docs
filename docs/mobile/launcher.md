@@ -90,8 +90,12 @@ consoles:
 - **Not tracked:** an Android game never shows on the Continue card or in the
   [Game Switcher](game-switcher.md), and it has no play time in the
   [Game Tracker](game-tracker.md).
-- **Context menu:** only **Pin to Home** or **Unpin from Home**, and **Fetch art**
-  or **Change art**.
+- **Context menu:** only **Pin to Home** or **Unpin from Home**, **Rename**,
+  and **Fetch art** or **Change art**.
+
+**Rename** changes the name a game shows under: its tile, its place in the
+A to Z order, and the name its art is searched by all follow it. Clear the
+name, or type the app's own name, to go back to the app's name.
 
 Android games also show on the [Games tab](main-menu.md#games-tab), with the
 games of every other console.
@@ -99,8 +103,11 @@ games of every other console.
 ??? info "More detail"
     - Each game shows its screenshot fetched with [Artwork](artwork.md).
       Until it has one, it gets abstract art made from its icon's colours.
-    - [Change art](artwork.md#change-art) offers a **Screenshot**, a **2D
-      box** and a **Wheel** for an Android game.
+    - [Change art](artwork.md#android-games) offers the same kinds of art as
+      for any other game. When it finds the wrong game, or none, search the
+      game's name on the console it came out on there.
+    - A renamed game keeps its pin on Home. Renaming does not change the app
+      itself or its name in Android.
     - Under its name a game shows a **Game** pill only: Android games have
       no genre, year or publisher.
     - A pinned Android game sits on Home with your other pinned games.
