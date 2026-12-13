@@ -68,13 +68,13 @@ never joins. Players are kept until you quit the game.
 - The Home or Guide button (`MENU`) opens the menu from any controller.
 - Any controller can move around the open menu.
 
-## The Players page
+## The Players tab { #the-players-page }
 
 With more than one controller connected (the built-in controls count as
 one), the in-game menu's [tab row](in-game-menu.md#the-game-panel) has a
 **Players** tab. It appears and goes as pads connect and disconnect. On a handheld's
 [second screen](dual-screen.md#players) it is in the game panel while you
-play. With a controller, `A` on the tab's name opens it as a full page.
+play.
 
 ![The Players tab in Dragon Ball Z: Budokai Tenkaichi 3's in-game menu: Player 1 and Player 2 both Empty](../assets/screenshots/mobile/in-game-players.webp){ .nx-wide }
 
@@ -84,12 +84,12 @@ play. With a controller, `A` on the tab's name opens it as a full page.
 
 ??? info "More detail"
 
-    - A tap on a row in the tab steps it to the next choice, as `RIGHT`
+    - A tap on a row, or `A` on it, steps it to the next choice, as `RIGHT`
       does.
     - The tab is hidden in a [netplay](netplay.md) match, where each device
       is one player.
-    - The page's footer reads **Close the menu, then press a button on a new
-      controller to join.**
+    - Under the rows, the in-game menu's tab reads **Close the menu, then
+      press a button on a new controller to join.**
     - Two controllers with the same name are numbered, such as **Xbox
       Wireless Controller (2)**.
 
