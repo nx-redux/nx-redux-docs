@@ -37,7 +37,7 @@ The page is titled with the emulator, the console and the tag, such as
 | Group | What it holds |
 | --- | --- |
 | **Display** | The picture: the Nintendo DS and 3DS screen rows, **3D Resolution**, **Graphics API**, **GPU driver**, **Wii Screen** and **Bottom screen**. See [Display](in-game-menu.md#display). |
-| **Controls** | **Button Mapping**, **Controller Type**, and the Nintendo 3DS and Wii controls. See [Controls](in-game-menu.md#controls). |
+| **Controls** | [**Turbo**](#turbo), **Button Mapping**, **Controller Type**, and the Nintendo 3DS and Wii controls. See [Controls](in-game-menu.md#controls). |
 | **Gameplay** | Fast forward, rewind, **Frame Skip** and **PS2 BIOS**. See [Gameplay](in-game-menu.md#gameplay). |
 | **Multiplayer** | **Local Wireless**, on Nintendo DS, 3DS and PSP. See [Local Wireless](local-wireless.md). |
 | **Audio** | **Audio Resampling Quality**, **Audio Buffer** and **Fill Audio Gaps**. See [Audio](in-game-menu.md#audio). |
@@ -101,6 +101,34 @@ What you set here is the console's setting, the same as the in-game menu's
       **Emulator** shows **This emulator's options aren't available outside
       a game.** Change them from the in-game menu instead.
     - The console's settings and **Save for console** write the same file.
+
+## Turbo
+
+**Controls → Turbo** on an emulator's page, or in a game's
+[Game Settings](#game-settings), sets that emulator's or that game's own
+[turbo](controls-settings.md#turbo): the **Hold Turbo** and **Toggle Turbo**
+shortcuts, **Hold Turbo Button**, **Turbo Period** and **Turbo Duty Cycle**.
+
+Each row follows the level under it until you change it, and reads
+**(default)** while it does:
+
+1. The game's own setting, from Game Settings or the in-game
+   **Save Changes → Save for game**.
+2. The emulator's, from this page or **Save Changes → Save for console**.
+3. **Tools → Settings → Controls → Turbo**, for every console.
+
+So a game can change only its **Turbo Period**, and still follow a
+**Hold Turbo Button** you change later in Settings.
+
+??? info "More detail"
+    - The settings are per emulator, not per console. Game Boy Advance on
+      gpSP (`GBA`) and on mGBA (`MGBA`) keep their own turbo, and a game
+      played on both has its own settings on each.
+    - On Game Boy, Game Boy Color, Super Game Boy and Game Boy Advance the
+      page also has **TA / TB Turbo**. See
+      [Game Boy & Game Boy Advance](emulators/game-boy.md#turbo).
+    - The other shortcuts are set for a console or a game in the in-game
+      [Options → Controls → Shortcuts](in-game-menu.md#shortcuts).
 
 ## Cable Link
 

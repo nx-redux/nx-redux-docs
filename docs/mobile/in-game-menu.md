@@ -217,15 +217,14 @@ You can use the whole menu by touch:
 
 ## Options
 
-![The Options page beside the first page, on a Game Boy game, Alleyway: Display, Controls, Gameplay, Audio, Shortcuts, Emulator and Save Changes](../assets/screenshots/mobile/in-game-options.webp){ .nx-wide }
+![The Options page beside the first page, on a Game Boy Advance game, Advance Wars: Display, Controls, Gameplay, Audio, Emulator and Save Changes](../assets/screenshots/mobile/in-game-options.webp){ .nx-wide }
 
 | Row | What it's for |
 | --- | --- |
 | [Display](#display) | Scaling, sharpness, overlay, screen offset, the Nintendo DS and 3DS screens, 3D resolution, [shaders](#shaders) and the debug HUD. |
-| [Controls](#controls) | The controller rows, the console's own controls and **Adjust buttons**. |
+| [Controls](#controls) | [Shortcuts](#shortcuts), [Turbo](#turbo), Button Mapping, the console's own controls and **Adjust buttons**. |
 | [Gameplay](#gameplay) | Fast forward, rewind and Frame Skip. |
 | [Audio](#audio) | Resampling quality and Fill Audio Gaps. |
-| [Shortcuts](#shortcuts) | This console's or game's own shortcuts. |
 | [Emulator](#emulator) | The emulator's own settings. |
 | [Save Changes](#save-changes) | Keep your changes for this console or this game, or restore defaults. |
 
@@ -315,11 +314,13 @@ screens have their own
 
 The controller, the console's own controls and the on-screen buttons.
 
-![The Controls page of a Game Boy game, Alleyway, with a controller connected: Pad Opacity (landscape) and Button Mapping, and no Adjust buttons](../assets/screenshots/mobile/in-game-console-settings.webp){ .nx-wide }
+![The Controls page of a Game Boy Advance game, Advance Wars, with no controller connected: Pad Opacity (landscape), Shortcuts, Turbo, Button Mapping and Adjust buttons](../assets/screenshots/mobile/in-game-console-settings.webp){ .nx-wide }
 
 | Row | Consoles | Values | Default |
 | --- | --- | --- | --- |
 | **Controller Type** | Sega Genesis, Sega CD, 32X | Auto, 3 buttons, 6 buttons | Auto |
+| [**Shortcuts**](#shortcuts) | Every console | Opens a page: this console's or game's own shortcuts | Settings' |
+| [**Turbo**](#turbo) | Every console | Opens a page: this console's or game's own turbo | Settings' |
 | **Button Mapping** | Every console | Opens a page: which controller key does each console button | Each button on its own key |
 | **New 3DS Controls** | Nintendo 3DS | Auto, On, Off | Auto |
 | **Wii Controller**, **Motion Controls** | Nintendo Wii | See [Nintendo Wii & GameCube](emulators/wii-gamecube.md#wii) | Auto |
@@ -398,8 +399,9 @@ set it in [Game Settings](emulator-settings.md#game-settings) or
 
 ## Shortcuts
 
-This console's or game's own [shortcuts](controls-settings.md#shortcuts),
-over the ones in **Tools → Settings → Controls → Shortcuts**: one row per
+**Options → Controls → Shortcuts** holds this console's or game's own
+[shortcuts](controls-settings.md#shortcuts), over the ones in
+**Tools → Settings → Controls → Shortcuts**: one row per
 shortcut, then **Touch button 1** to **Touch button 4**. A row ending in
 **(default)** follows Controls; once you change it, it is this console's or
 game's own.
@@ -424,6 +426,31 @@ As with every Options page, keep your changes with
     - The rewind rows are left out for consoles whose emulator can't rewind.
     - **Toggle mic** is only listed for the Nintendo DS and 3DS.
     - **Save & Quit** and **Toggle mic** can't be touch buttons.
+
+## Turbo
+
+**Options → Controls → Turbo** holds this console's or game's own
+[turbo](controls-settings.md#turbo), over **Tools → Settings → Controls →
+Turbo**: **Hold Turbo**, **Hold Turbo Button**, **Turbo Period**, **Turbo
+Duty Cycle** and the **Toggle Turbo** shortcuts. A row ending in
+**(default)** follows Settings; once you change it, it is this console's or
+game's own.
+
+![The Turbo page of a Game Boy Advance game, Advance Wars, with no controller connected: Hold Turbo Button B (default), TA / TB Turbo Emulator, Turbo Period 4 frames (default) and Turbo Duty Cycle Half Period (default)](../assets/screenshots/mobile/in-game-turbo.webp){ .nx-wide }
+
+- Bind a shortcut as on the [Shortcuts](#shortcuts) page: `A`, then the
+  button you want. `X` sets it to **None** here.
+- Change a value as on any [options row](#options-rows).
+- `Y` puts a row back to the default.
+- Changes apply at once. Keep them with [Save Changes](#save-changes), for
+  this console or this game.
+
+On Game Boy, Game Boy Color, Super Game Boy and Game Boy Advance, the page
+also has **TA / TB Turbo**: who fires the emulator's own turbo buttons. See
+[Game Boy & Game Boy Advance](emulators/game-boy.md#turbo).
+
+With no controller connected, only the values are listed, under a line
+saying to connect a controller to bind buttons.
 
 ## Shaders
 
