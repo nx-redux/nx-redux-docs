@@ -56,7 +56,7 @@ While a game is linked to another device, the menu is shorter. See
       match keeps the screen on.
     - With no controller and no pad on screen, the hints along the bottom
       show only what a tap can't do, such as **Locked only** and **Mute**
-      on the Achievements page.
+      on the Achievements tab.
 
 ## The first page
 
@@ -102,6 +102,9 @@ apply.
 | **Patches** | A PlayStation 2, GameCube or Wii game | The game's [patches](#patches), each with a switch. |
 | **Players** | The game has more than one player | Which controller is which player. See [Players](multiplayer.md#the-players-page). |
 
+A tab with nothing to list says so in a box, with how to get some where there
+is a way, such as **No cheats for this game.**
+
 ![The in-game menu's tab row under the game's header: Menu, Achievements and Cheats, with the Menu tab's rows below and Continue selected](../assets/screenshots/mobile/in-game-menu-panel.webp){ .nx-wide }
 
 With a controller:
@@ -110,14 +113,11 @@ With a controller:
 - `UP` from **Continue** moves onto the tab row. There `LEFT` / `RIGHT`
   step the tabs, and `DOWN` goes into the tab.
 - In a tab, `UP` / `DOWN` move between its rows, and `A` presses the
-  highlighted one: it turns a cheat or a patch on or off, or changes a
-  player's controller.
-- `A` on the **Achievements** or **Players** tab name opens its full page:
-  [Achievements](#achievements) or
-  [Players](multiplayer.md#the-players-page).
+  highlighted one: it turns a cheat or a patch on or off, changes a
+  player's controller, or opens an achievement's details.
 - `B` on another tab goes back to **Menu**.
 
-By touch, tap a tab, a cheat, a patch or a player row.
+By touch, tap a tab, a cheat, a patch, a player row or an achievement.
 
 ??? info "More detail"
 
@@ -437,8 +437,11 @@ The Shaders page is the **Shaders** row in **Options →
 | **Shader** | The shader preset to run, or None (the default). `A` opens the [shader picker](#the-shader-picker). |
 | **Shader Input** | Auto, Native or Full: the picture the shader gets. Only on consoles with a 3D Resolution. See [Shader Input](#shader-input). |
 | **Shader Screens** | Top screen, Both screens: the screens the shader is drawn on. Nintendo DS and 3DS only. See [Nintendo DS](emulators/nintendo-ds.md#shaders). |
-| **Shader Parameters** | The settings the active shader exposes. |
-| **Reset Parameters** | Restore the shader's default parameter values. |
+| **Shader Parameters** | The settings the active shader exposes. Only while a shader is chosen. |
+| **Reset Parameters** | Restore the shader's default parameter values. Only while a shader is chosen. |
+
+**Shader Input** and **Shader Screens** show with the shader None too, so you
+can set where a shader draws before you pick one.
 
 Shaders come bundled with the app, and you can add your own. The app runs
 RetroArch's **slang** presets (`.slangp`) and its older **GLSL** presets
@@ -470,7 +473,9 @@ Each group's line shows on its row and again over its list once it is open.
 - `B` goes back to the list, with the preset in use marked and highlighted.
 
 The second screen's Settings tab **Shader** row shows the preset by name and
-opens the same picker. See [Dual Screens](dual-screen.md#panel-settings).
+opens the same picker, on its own. There a preset is used without the preview
+strip, as the game is on the other screen. See
+[Dual Screens](dual-screen.md#panel-settings).
 
 If a preset can't load, a notice starting **Shader:** gives the reason, such
 as `Shader: not found: …`, and the game plays without a shader. This happens
@@ -699,7 +704,8 @@ To keep the cheats you turned on, use **Save Changes → Save for game**. See
 
 ??? info "More detail"
 
-    - With no cheats for the game, the tab says **No cheats for this game.**
+    - With no cheats for the game, the tab says **No cheats for this game.**,
+      in a box,
       and how to add some: download them with **Tools → Cheats & Patches**, or
       add a RetroArch `.cht` file, named as the file it looked for, in
       `Cheats/<TAG>/`.
@@ -759,7 +765,7 @@ To keep the patches you turned on, use
       Patches**; Dolphin's come with the app, so a GameCube or Wii game has no
       download line.
     - Until the game's own code has started, the tab says **Loading the
-      game's patches…**. On a fresh start, that's a few seconds after the
+      game's patches…** with a spinner. On a fresh start, that's a few seconds after the
       game's own start-up screen.
     - A code you saved **On** in the **Cheats** tab of a GameCube or Wii game
       keeps its state and now shows in **Patches**.
@@ -771,23 +777,33 @@ To keep the patches you turned on, use
 ## Achievements
 
 The game's [RetroAchievements](retroachievements.md) are on the
-**Achievements** [tab](#the-game-panel). With a controller on that tab's
-name, `A` opens them as a full page, where you can filter and mute them.
+**Achievements** [tab](#the-game-panel). Each row shows the badge, in colour
+once unlocked or greyed while locked, the name with its points in a small
+pill, and the description.
 
-Each row shows the badge, in colour once unlocked or greyed while locked,
-the name with its points in a small pill, and the description. Rows have no
-details page for now.
+`A` on a row, or a tap on it, opens the achievement's details in the tab:
+its badge large, its name, description and points, when you unlocked it or
+your progress, how many players have it, and its type. `B` goes back to the
+list.
+
+| Button | What it does |
+| --- | --- |
+| `A` | Open the highlighted achievement's details |
+| `Y` | **Locked only**: show only the achievements you haven't unlocked, or all of them again |
+| `X` | **Mute**: turn the achievement's notification off, or on again |
+| `B` | Back to the list from the details, or to **Menu** |
 
 ??? info "More detail"
 
     - The tab shows once the game's session has started: RetroAchievements is
       on, you are signed in, and the game has a set on RetroAchievements.
     - The order follows **Achievement sort order**.
-    - On the page, `Y` switches between all achievements and only the locked
-      ones. With every achievement unlocked, the locked list reads
-      **Everything unlocked.**
-    - `X` mutes or unmutes the achievement's notifications. A muted
-      achievement shows `[M]` before its name.
+    - A muted achievement carries a **Muted** pill after its points, and its
+      details say **Muted**. `X` mutes in the details too.
+    - With every achievement unlocked, **Locked only** leaves a box saying
+      **Everything unlocked.** and to turn the filter off to see them all.
+    - With no controller and no pad on screen, **Locked only** and **Mute**
+      are buttons in the hint bar, and **Back** while the details are open.
 
 ## Save Changes
 

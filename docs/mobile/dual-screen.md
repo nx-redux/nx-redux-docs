@@ -252,7 +252,8 @@ game's bottom screen back.
       while the game is split or the panel is up, and neither is the
       [half-folded](foldables.md#nintendo-ds-and-3ds-half-folded) layout.
       `SELECT` + `Left` / `Right` does nothing then.
-    - A shader is drawn on the game's top screen only.
+    - A shader is drawn on the top screen, and on the touch screen too with
+      **Shader Screens** set to **Both screens**.
     - **3D Resolution** is worked out from the size the screens have on the
       displays that show them.
 
@@ -362,11 +363,24 @@ Each applies straight away.
 | **Volume** | The device's media volume. |
 | **Screen Scaling** | How the picture fits the screen. |
 | **Screen Sharpness** | How the picture is smoothed. |
-| **Shader** | The shader drawn over the picture. |
+| **Shader** | The shader drawn over the picture. A tap opens the [shader picker](in-game-menu.md#the-shader-picker) on its own. |
 | **All options** | Opens the in-game menu on its [Options](in-game-menu.md#options) page. |
 
 To keep a change for next time, save it from **All options**. A row the
 game's layout holds is dimmed.
+
+In the **Shader** picker, a tap on a preset uses it straight away, and you
+watch it on the top screen. `B` from the picker's first list, or **Back**,
+returns to the Settings tab.
+
+??? info "More detail"
+    - The picker is one column at every level: a group such as **CRT** opens
+      in its place.
+    - A Nintendo DS or 3DS game with **Shader Screens** set to **Both
+      screens** still shows the preview strip, as its touch screen takes the
+      shader too. While it's up, the panel goes down: the touch screen is
+      back on the bottom screen with the shader, and the strip sits at its
+      foot. `B` returns to the picker in the panel.
 
 ![The game panel's Settings tab in Batman Returns: Volume at 33%, Screen Scaling, Screen Sharpness and Shader None, then “Changes apply now. Save them from All options.” and All options](../assets/screenshots/mobile/dual-screen-panel-settings.webp){ .nx-wide }
 
@@ -374,7 +388,11 @@ game's layout holds is dimmed.
 
 Each row shows the achievement's badge, its name with its points in a small
 pill, and its description. The badge says where you are: in colour once
-unlocked, greyed while locked. Rows open nothing.
+unlocked, greyed while locked. A muted achievement carries a **Muted** pill.
+
+Tap a row to open its details, as in the
+[in-game menu](in-game-menu.md#achievements). **‹ Back**, or a tap on a tab,
+returns to the list.
 
 ![The game panel's Achievements tab: Newbie Collector unlocked in colour, the rest greyed, each with its points and description](../assets/screenshots/mobile/game-panel-achievements.webp){ .nx-wide }
 
@@ -408,7 +426,7 @@ for next time, use [Save Changes → Save for game](in-game-menu.md#save-changes
 The **Player 1** to **Player 4** rows show each player's controller, **Empty**
 or the name with **(disconnected)**. Tap a row to step it to the next
 controller, or **Empty**. It works as the
-[Players page](multiplayer.md#the-players-page).
+[Players tab](multiplayer.md#the-players-page).
 
 ## Kids Mode
 
@@ -426,4 +444,5 @@ are closed, an app that isn't allowed is sent back from either screen. See
 - The panel can't be driven with buttons. Its tabs in the
   [in-game menu](in-game-menu.md) on one screen can.
 - The panel's Settings tab has no brightness row.
-- Achievements in the panel have no details page for now.
+- The panel's Achievements tab has no **Locked only** or **Mute**: use the
+  in-game menu's.
