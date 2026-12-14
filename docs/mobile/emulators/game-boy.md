@@ -40,6 +40,29 @@ Boy's `A`. On top of the Game Boy's own buttons:
 
 The on-screen pad marks them `TA`, `TB`, `TL` and `TR`.
 
+### Turbo
+
+These turbo buttons are the emulator's own: it fires them at its own speed
+(on Gambatte and gpSP, the **Turbo Button Period** option sets it). To fire
+them at the app's [Turbo Period and Turbo Duty Cycle](../controls-settings.md#turbo)
+instead, set **TA / TB Turbo** to **App** on the console's or game's Turbo page: in
+the game's **Options → Controls → Turbo**, or in
+[Emulator Settings](../emulator-settings.md#turbo).
+
+| TA / TB Turbo | `X`, `Y` (`TA`, `TB`) and mGBA's `L2`, `R2` (`TL`, `TR`) |
+| --- | --- |
+| **Emulator** (default) | The emulator's turbo, at its own speed |
+| **App** | The app's turbo of `A`, `B`, `L` and `R`, at Turbo Period and Turbo Duty Cycle |
+
+??? info "More detail"
+    - On these consoles the Turbo page has no **Toggle Turbo** for the
+      buttons that are already turbo, and **Hold Turbo Button** doesn't
+      offer them: `X` and `Y`, and on mGBA `L2` and `R2` too.
+    - gpSP's `L2` and `R2` aren't turbo buttons: on gpSP they keep their
+      **Toggle Turbo** shortcuts.
+    - During a netplay or link session the emulator always fires them, even
+      at **App**, so both players' games run the same.
+
 ## Link cable
 
 Game Boy, Game Boy Color and Game Boy Advance games link with another phone

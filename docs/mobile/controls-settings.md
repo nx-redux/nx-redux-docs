@@ -1,7 +1,7 @@
 # Controls settings
 
 **Tools → Settings → Controls** sets how strong the vibration is, your
-in-game shortcuts, and which controller buttons are `SELECT`, `START` and
+in-game shortcuts and turbo, and which controller buttons are `SELECT`, `START` and
 `MENU`. The rows work as on every [Settings](settings.md#buttons) page:
 `Left` / `Right` step a value, and `A` or a tap flips a switch or picks a
 choice. Where Settings shows two panes, press `A` on a row first; see
@@ -12,13 +12,14 @@ choice. Where Settings shows two panes, press `A` on a row first; see
 | [**Pad vibration**](#pad-vibration) | Tick when you press the on-screen pad | Off, Light, Medium, Strong | Light |
 | [**Game rumble**](#game-rumble) | Strength of the game's own rumble | Off, Light, Medium, Strong | Medium |
 | [**Shortcuts**](#shortcuts) | Controller buttons and touch buttons for fast forward, rewind, save states and reset | | |
+| [**Turbo**](#turbo) | Buttons that fire over and over while held, and how fast | | |
 | [**System buttons**](#system-buttons) | Which buttons on your controller are `SELECT`, `START` and `MENU` | | |
 | [**Reset to defaults**](#reset-to-defaults) | Puts this page back to its defaults | | |
 
 Moving and resizing the on-screen buttons is on the Appearance page: see
 [Button layout](#button-layout).
 
-![Settings, with Controls open beside the sections: Pad vibration Light, Game rumble Medium, Shortcuts, System buttons and Reset to defaults](../assets/screenshots/mobile/settings-controls.webp){ .nx-wide }
+![Settings, with Controls open beside the sections: Pad vibration Light, Game rumble Medium, Shortcuts, Turbo, System buttons and Reset to defaults](../assets/screenshots/mobile/settings-controls.webp){ .nx-wide }
 
 ## Pad vibration
 
@@ -125,7 +126,8 @@ button combination, or from up to four touch buttons on the on-screen pad.
 Out of the box no controller button is bound, and **Touch button 3** and
 **Touch button 4** are **Save State** and **Load State**. Every console and
 game uses these, unless its in-game
-[Options → Shortcuts](in-game-menu.md#shortcuts) page sets its own.
+[Options → Controls → Shortcuts](in-game-menu.md#shortcuts) page sets its own.
+The turbo shortcuts are on the [Turbo](#turbo) page.
 
 | Shortcut | What it does |
 | --- | --- |
@@ -202,6 +204,9 @@ Move the row with the other buttons in [Button layout](#button-layout).
     - A rewind button is hidden while the console's **Rewind** is off, or in
       a game that can't rewind.
     - **Save & Quit** and **Toggle mic** aren't offered for the touch buttons.
+    - A touch button can also be **Hold Turbo** or a **Toggle Turbo**
+      action, which reads **Turbo A**, **Turbo B** and so on. See
+      [Turbo](#turbo).
     - Two touch buttons can have the same action.
     - The touch buttons are hidden during a netplay match. While a game's
       [local wireless](local-wireless.md) is on, the save, load, fast
@@ -210,8 +215,50 @@ Move the row with the other buttons in [Button layout](#button-layout).
 ### Clear all
 
 Sets every shortcut to **None** and takes every touch button off the pad,
-**Save State** and **Load State** included. It asks first. With no
+**Save State** and **Load State** included. It asks first. The turbo
+shortcuts stay: the [Turbo](#turbo) page has its own reset. With no
 controller connected, it still clears the hidden shortcut rows.
+
+## Turbo
+
+Turbo fire presses a button over and over for as long as you hold it, for
+shooters, menus you mash through, and button-mashing events.
+
+![Settings → Controls → Turbo with no controller connected: the line about connecting one, then Hold Turbo Button B, Turbo Period 4 frames, Turbo Duty Cycle Half Period and Reset to defaults](../assets/screenshots/mobile/settings-controls-turbo.webp){ .nx-wide }
+
+| Row | What it does | Values | Default |
+| --- | --- | --- | --- |
+| **Hold Turbo** | A shortcut: while you hold it, the **Hold Turbo Button** fires over and over | A button or `MENU` combination | None |
+| **Hold Turbo Button** | The button **Hold Turbo** fires. That button itself stays a normal one | A, B, X, Y, L, L2, R, R2 | B |
+| **Turbo Period** | How many frames one press and release take together. Lower fires faster | 2 to 30 frames | 4 frames |
+| **Turbo Duty Cycle** | How many frames of the period the button stays pressed | Half Period, 1 to 30 frames | Half Period |
+| **Toggle Turbo A** to **Toggle Turbo R2** | Shortcuts: each press turns turbo on or off for that button. While it's on, holding the button fires it over and over | A button or `MENU` combination | None |
+| **Reset to defaults** | Clears the turbo shortcuts and puts the three values back. It asks first | | |
+
+- **Hold Turbo** is for a quick burst: hold the shortcut and the button
+  fires. Let go and it stops.
+- **Toggle Turbo** is for a long stretch: turn it on once, then the button
+  itself fires while you hold it, until you turn it off or the game closes.
+- Bind the shortcuts as on the [Shortcuts](#binding-a-button) page. With no
+  controller connected, the shortcut rows are hidden. On the on-screen pad,
+  give a [touch button](#touch-buttons) **Hold Turbo** or a **Toggle Turbo**
+  action instead.
+
+Every console and game uses this page, unless its own Turbo page changes
+it: in the game's [Options → Controls → Turbo](in-game-menu.md#turbo), or
+in [Emulator Settings](emulator-settings.md#turbo) for a whole emulator or
+one game.
+
+??? info "More detail"
+    - A game may miss presses that come too fast. If turbo seems to do
+      nothing, raise **Turbo Period**.
+    - A **Turbo Duty Cycle** as long as the period or longer keeps the button
+      pressed the whole time.
+    - Turbo is off during a [netplay](netplay.md) match and a link session,
+      so the players stay in step.
+    - Game Boy, Game Boy Color and Game Boy Advance already have turbo
+      buttons of their own. See
+      [Game Boy & Game Boy Advance](emulators/game-boy.md#turbo).
 
 ## System buttons
 
@@ -260,5 +307,5 @@ and power are never bound.
 
 Puts **Pad vibration** and **Game rumble** back to their defaults. It asks
 first: `A` resets, `B` keeps everything. Your [shortcuts](#shortcuts),
-[system buttons](#system-buttons) and [button layouts](#button-layout)
-stay: each has its own reset.
+[turbo](#turbo), [system buttons](#system-buttons) and
+[button layouts](#button-layout) stay: each has its own reset.
