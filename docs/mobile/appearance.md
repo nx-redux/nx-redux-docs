@@ -11,7 +11,7 @@ styles have their own category, [Layouts](layouts.md).
   row's name, the current one ringed: tap one, or press `A` to step to the
   next. See [Settings](settings.md#touch).
 
-![Settings, with Appearance open beside the sections: Pad skin On, Pad theme NX Carbon, the Accent swatches with Teal ringed, the Secondary accent swatches with Auto ringed, Text size Large, Button layout and Reset to defaults](../assets/screenshots/mobile/settings-appearance.webp){ .nx-wide }
+![Settings on the Retroid Pocket Nova, with Appearance open beside the sections: the Accent swatches with Teal ringed, the Secondary accent swatches with Auto ringed, Unselected art Greyscale and Reset to defaults](../assets/screenshots/mobile/settings-appearance.webp){ .nx-wide }
 
 | Setting | What it does | Values | Default |
 | --- | --- | --- | --- |
@@ -19,6 +19,7 @@ styles have their own category, [Layouts](layouts.md).
 | [**Pad theme**](#pad-theme) | The skin's colour. Shows only with Pad skin On | NX Carbon, NX Onyx, NX Obsidian, NX Plasma, NX Ember, NX Volt, NX Tide | NX Carbon |
 | [**Accent**](#accent) | The selection colour | White, Red, Orange, Amber, Lime, Teal, Sky, Violet, Pink | White |
 | [**Secondary accent**](#secondary-accent) | Switches that are on, and the bar behind a selected value | Auto, Teal, Red, Rust, Bronze, Moss, Navy, Plum, Wine, Graphite | Auto |
+| [**Unselected art**](#unselected-art) | How the game pictures you are not on look | Row focus, Full colour, Greyscale | Row focus |
 | [**Button layout**](#button-layout) | Move and resize the on-screen buttons, per console | Default, Custom | Default |
 | [**Reset to defaults**](#reset-to-defaults) | Puts this page back to its defaults | | |
 
@@ -141,6 +142,17 @@ setting's value. It shows on the Settings pages, a game's
   **Rust**, **Bronze**, **Moss**, **Navy**, **Plum**, **Wine** and
   **Graphite**. Text on them is light.
 
+## Unselected art
+
+How Home's Grid and Carousel, and every game list's Grid, draw the game
+pictures that are not selected.
+
+- **Row focus** (default): the row you are on in colour, the others in grey.
+- **Full colour**: every picture in colour.
+- **Greyscale**: every picture but the selected one in grey.
+
+Tools, stats and text always stay in colour.
+
 ## Text size
 
 NX Redux has one text size, sized to read on a small handheld screen. There
@@ -162,10 +174,10 @@ you pick the console and open the editor for portrait or landscape. See
 
 ## Reset to defaults
 
-Puts **Pad skin**, **Pad theme**, **Accent** and **Secondary accent** back
-to their defaults, and every console's
+Puts **Pad theme**, the pad's buttons, **Accent**, **Secondary accent** and
+**Unselected art** back to their defaults, and every console's
 [button layout](#button-layout) back where the skin puts it. It asks first:
 `A` resets, `B` keeps everything. It leaves the [Layouts](layouts.md) page
 alone: that page has its own **Reset to defaults**. With a controller
-connected it resets only **Accent** and **Secondary accent**, the rows the
-page shows.
+connected it resets only **Accent**, **Secondary accent** and **Unselected
+art**, the rows the page shows.

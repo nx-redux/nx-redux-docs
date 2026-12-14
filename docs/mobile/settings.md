@@ -33,7 +33,7 @@ sections, or eight while a second screen is connected.
 - A reset row (**Reset to defaults**, **Clear all**, **Reset console**) asks
   first: `A` resets, `B` keeps everything.
 
-![Appearance's Reset to defaults asking first: Pad theme, Pad buttons, Accent, Secondary accent, Text size and Button layout go back to their defaults, with Cancel and Reset](../assets/screenshots/mobile/settings-reset-confirm.webp){ .nx-wide }
+![Appearance's Reset to defaults asking first: Accent, Secondary accent and Unselected art go back to their defaults, with Reset and Cancel](../assets/screenshots/mobile/settings-reset-confirm.webp){ .nx-wide }
 
 Held upright, Settings shows one level at a time: first the section words,
 then the open section's rows in their place. The page's first line names the
