@@ -125,15 +125,14 @@ to go back a page.
     - Without a controller, the first page is **On-screen pad in the
       menu**: **Pad skin** On or Off, and its **Pad theme**. See
       [Pad skin](appearance.md#pad-skin).
-    - With a controller, or the pad skin on, **Page title and button
-      hints** shows or hides each.
     - Then a page each for the **Home**, **Consoles**, **Collections** and
-      **Tools** layouts.
+      **Tools** layouts: **Layout**, with **Orientation** or **Art type**
+      where the layout has them, and a picture that follows your choice.
 
     ![Setup · Step 11/18: Home layout, with Layout Minimal, Continue, and a picture of the layout](../assets/screenshots/mobile/first-run-layout-home.webp){ .nx-wide }
 
-    - Last, **Game lists layout**, with the **Games tab** switch, On or Off.
-      See [Games tab](main-menu.md#games-tab).
+    - Last, **Game lists layout**: how a console's or a collection's games
+      lay out, set the same way.
 
     ![Setup · Step 15/18: Game lists layout, with Layout Minimal, Continue, and a picture of a console's games in it](../assets/screenshots/mobile/first-run-layout-game-lists.webp){ .nx-wide }
 
