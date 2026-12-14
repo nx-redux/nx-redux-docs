@@ -75,90 +75,84 @@ page's buttons, such as **Continue** or **Skip**, sit at the bottom. Press `B`
 to go back a page.
 
 1. **Welcome.** Press **Get started**.
-2. **Text size.** **Large** or **Small**. Every page after it, setup's own
-   included, reads at the size you pick. See [Text size](appearance.md#text-size).
-
-    ![Setup · Step 1/10: Text size, with Size Large and Continue below it](../assets/screenshots/mobile/first-run-text-size.webp){ .nx-wide }
-
-3. **Bottom screen.** Only on a handheld with a built-in second screen: tap
+2. **Bottom screen.** Only on a handheld with a built-in second screen: tap
    **This is the bottom screen** on the lower screen. See
    [Dual Screens & External Displays](dual-screen.md#first-run-setup).
-4. **Permissions.** **All files access** and **Notifications**, where your
+3. **Permissions.** **All files access** and **Notifications**, where your
    phone has them. See [Allow All files access](#allow-all-files-access).
-5. **Your folders.** The home folder, an extra ROMs folder, and the Android
+4. **Your folders.** The home folder, an extra ROMs folder, and the Android
    games on your phone. See [Choose a home folder](#choose-a-home-folder),
    [Add a ROMs folder](#add-a-roms-folder) and [Android games](#android-games).
-6. **Your handheld.** **Do you also play on an NX Redux handheld?** Choose
+5. **Your handheld.** **Do you also play on an NX Redux handheld?** Choose
    **Yes, I have one** or **No**.
 
-    ![Setup · Step 7/14: Do you also play on an NX Redux handheld?, with Yes, I have one and No](../assets/screenshots/mobile/first-run-handheld.webp){ .nx-wide }
+    ![Setup · Step 3/11: Do you also play on an NX Redux handheld?, with Yes, I have one and No](../assets/screenshots/mobile/first-run-handheld.webp){ .nx-wide }
 
     - With **Yes**, the next page is **Match your handheld**: set **Save
       format**, **Save state format** and **Use extracted file name** as on
       the handheld's **Settings → System**, so each loads the other's saves.
 
-    ![Setup · Step 8/16: Match your handheld, with Save format and Save state format Retroarch (uncompressed), Use extracted file name Off, and Continue](../assets/screenshots/mobile/first-run-match-handheld.webp){ .nx-wide }
+    ![Setup · Step 4/13: Match your handheld, with Save format and Save state format Retroarch (uncompressed), Use extracted file name Off, and Continue](../assets/screenshots/mobile/first-run-match-handheld.webp){ .nx-wide }
 
-7. **Bring your saves.** Copy battery saves and save states **From a
+6. **Bring your saves.** Copy battery saves and save states **From a
    folder**, **From a zip file** or **From RetroArch**, or **Skip**. See
    [Import saves](library.md#import-saves).
 
-    ![Setup · Step 9/16: Bring your saves, with From a folder, From a zip file, From RetroArch and Skip](../assets/screenshots/mobile/first-run-saves.webp){ .nx-wide }
+    ![Setup · Step 5/13: Bring your saves, with From a folder, From a zip file, From RetroArch and Skip](../assets/screenshots/mobile/first-run-saves.webp){ .nx-wide }
 
     - With a handheld, [Device Sync](device-sync.md) opens next, in place:
       sync with the handheld now, or **Skip**.
 
-8. **Fetch artwork.** Sign in to ScreenScraper or add a SteamGridDB key if
+7. **Fetch artwork.** Sign in to ScreenScraper or add a SteamGridDB key if
    you like, then **Fetch now** to fetch box art and screenshots in the
    background. A SteamGridDB key adds square art for the Grid and Carousel.
    See [Artwork](artwork.md).
 
     ![Setup: Fetch artwork for your 265 games, with ScreenScraper Sign in, SteamGridDB key and TheGamesDB key Not set, Fetch now and Skip](../assets/screenshots/mobile/first-run-artwork.webp){ .nx-wide }
 
-9. **RetroAchievements.** **Sign in** or **Skip**. Signed in, the next page
+8. **RetroAchievements.** **Sign in** or **Skip**. Signed in, the next page
    offers to download the achievement data in the background. See
    [RetroAchievements](retroachievements.md).
 
-    ![Setup: RetroAchievements, with Sign in and Skip](../assets/screenshots/mobile/first-run-retroachievements.webp){ .nx-wide }
+    ![Setup · Step 8/13: RetroAchievements, with Sign in and Skip](../assets/screenshots/mobile/first-run-retroachievements.webp){ .nx-wide }
 
-10. **Customise the layout?** **Yes, customise** picks the menu's look page by
+9. **Customise the layout?** **Yes, customise** picks the menu's look page by
     page, each with a picture. **Use the defaults** skips them. See
     [Menu Layouts](layouts.md).
 
-    ![Setup: Customise the layout?, with Yes, customise and Use the defaults](../assets/screenshots/mobile/first-run-customise.webp){ .nx-wide }
+    ![Setup · Step 10/13: Customise the layout?, with Yes, customise and Use the defaults](../assets/screenshots/mobile/first-run-customise.webp){ .nx-wide }
 
     - Without a controller, the first page is **On-screen pad in the
       menu**: **Pad skin** On or Off, and its **Pad theme**. See
       [Pad skin](appearance.md#pad-skin).
-    - With a controller, or the pad skin on, **Page title and button
-      hints** shows or hides each.
     - Then a page each for the **Home**, **Consoles**, **Collections** and
-      **Tools** layouts.
+      **Tools** layouts: **Layout**, with **Orientation** or **Art type**
+      where the layout has them, and a picture that follows your choice.
 
-    ![Setup: Home layout, with Layout Minimal and Stats On, and a picture of the layout](../assets/screenshots/mobile/first-run-layout-home.webp){ .nx-wide }
+    ![Setup · Step 11/18: Home layout, with Layout Minimal, Continue, and a picture of the layout](../assets/screenshots/mobile/first-run-layout-home.webp){ .nx-wide }
 
-    - Last, **Game lists layout**, with the **Games tab** switch, On or Off.
-      See [Games tab](main-menu.md#games-tab).
+    - Last, **Game lists layout**: how a console's or a collection's games
+      lay out, set the same way.
 
-    ![Setup: Game lists layout, with Layout Backdrop and the Games tab switch On](../assets/screenshots/mobile/first-run-layout-game-lists.webp){ .nx-wide }
+    ![Setup · Step 15/18: Game lists layout, with Layout Minimal, Continue, and a picture of a console's games in it](../assets/screenshots/mobile/first-run-layout-game-lists.webp){ .nx-wide }
 
-11. **Pick your accents.** Your **Accent** and **Secondary accent**.
+10. **Pick your accents.** Your **Accent** and **Secondary accent**.
 
-    ![Setup: Pick your accents, with a row of swatches for Accent and another for Secondary accent](../assets/screenshots/mobile/first-run-accents.webp){ .nx-wide }
+    ![Setup · Step 16/18: Pick your accents, with a row of swatches for Accent and another for Secondary accent](../assets/screenshots/mobile/first-run-accents.webp){ .nx-wide }
 
-12. **Who's this for?** **Just me** goes on. **My kids** sets up
+11. **Who's this for?** **Just me** goes on. **My kids** sets up
     [Kids Mode](kids-mode.md) right there.
 
-    ![Setup · Step 16/17: Who's this for?, with Just me selected and My kids beside it](../assets/screenshots/mobile/first-run-who.webp){ .nx-wide }
+    ![Setup · Step 17/18: Who's this for?, with Just me selected and My kids beside it](../assets/screenshots/mobile/first-run-who.webp){ .nx-wide }
 
-13. **Ready, player one.** Press **Press Start** to open the main menu.
+12. **Ready, player one.** Press **Press Start** to open the main menu.
 
-    ![Setup · Step 17/17: Ready, player one, with Press Start](../assets/screenshots/mobile/first-run-ready.webp){ .nx-wide }
+    ![Setup · Step 18/18: Ready, player one, with Press Start](../assets/screenshots/mobile/first-run-ready.webp){ .nx-wide }
 
 Everything setup asks can be changed later in **Tools → Settings**.
 
 ??? info "More detail"
-    - From **Text size** on, the page title counts the steps, such as
+    - After the welcome, the page title counts the steps, such as
       **Setup · Step 3/11**. The total grows when an answer adds pages, such
       as **Yes, I have one** or **Yes, customise**.
     - Setup doesn't ask about your controller's buttons. If `SELECT`,
@@ -191,7 +185,7 @@ empty folder, or one NX Redux used before. Press `A` **Pick folder** and
 choose it. Without All files access there is nothing to pick: the home folder
 is [`Android/media/com.nxredux.mobile/`](#without-all-files-access).
 
-![Setup · Step 3/11: Pick a home folder, with Pick folder selected and the line that an SD card's root works too](../assets/screenshots/mobile/first-run-home-folder.webp){ .nx-wide }
+![Setup · Step 1/11: Pick a home folder, with Pick folder selected and the line that an SD card's root works too](../assets/screenshots/mobile/first-run-home-folder.webp){ .nx-wide }
 
 The app creates the NX Redux layout inside the folder you pick:
 
@@ -320,7 +314,7 @@ moved. The app fetches the RetroAchievements data again.
 
 Right after the home folder, the app asks **Add a ROMs folder?**
 
-![Setup · Step 5/12: Add a ROMs folder?, with Add folder selected and Skip beside it at the bottom](../assets/screenshots/mobile/first-run-add-roms.webp){ .nx-wide }
+![Setup · Step 2/11: Add a ROMs folder?, with Add folder selected and Skip beside it at the bottom](../assets/screenshots/mobile/first-run-add-roms.webp){ .nx-wide }
 
 - If you already keep games somewhere else on the phone, press `A`
   **Add folder** and pick that folder. It is scanned in place: nothing is

@@ -180,9 +180,8 @@ every console, A to Z. `L2` / `R2` jump by letter there.
 
 ## Can I make the text smaller?
 
-Yes. **Tools → Settings → Appearance → Text size** has **Large** (the
-default) and **Small**. It sets the text of the lists, page titles and
-button hints across the app. First-run setup asks it first. See
+Change Android's own font size in the system settings: the app's text
+follows it. NX Redux has no text size setting of its own. See
 [Text size](../../mobile/appearance.md#text-size).
 
 ## Where does the game artwork come from?

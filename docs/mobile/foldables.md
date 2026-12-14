@@ -186,7 +186,7 @@ With a controller or the on-screen pad, two panes change what `Left` and
 - The row that opened the right pane is grey in the left pane, with a `›`
   after it.
 
-![Settings → Appearance on the Fold's cover screen held sideways, Pad skin off: the Text size row ringed, with < and > round Large and Small](../assets/screenshots/mobile/two-pane-change-row.webp){ .nx-wide }
+![Settings → Appearance on the Retroid Pocket Nova: the Accent row ringed, with < and > round its swatches, and the hints Change and Done](../assets/screenshots/mobile/two-pane-change-row.webp){ .nx-wide }
 
 On one page, `Left` / `Right` change a value straight away. Touch changes
 values directly everywhere.
