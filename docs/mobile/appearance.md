@@ -1,7 +1,7 @@
 # Appearance
 
 **Tools → Settings → Appearance** sets the look of the app: the pad skin,
-the colours, the text size and where the on-screen buttons sit. The menu
+the colours and where the on-screen buttons sit. The menu
 styles have their own category, [Layouts](layouts.md).
 
 - `Left` / `Right` step the highlighted row's value. Where Settings shows
@@ -9,8 +9,7 @@ styles have their own category, [Layouts](layouts.md).
   [Two-pane screens](foldables.md#settings).
 - **Accent** and **Secondary accent** show a circle per colour under the
   row's name, the current one ringed: tap one, or press `A` to step to the
-  next. **Text size** shows its choices on the row the same way. See
-  [Settings](settings.md#touch).
+  next. See [Settings](settings.md#touch).
 
 ![Settings, with Appearance open beside the sections: Pad skin On, Pad theme NX Carbon, the Accent swatches with Teal ringed, the Secondary accent swatches with Auto ringed, Text size Large, Button layout and Reset to defaults](../assets/screenshots/mobile/settings-appearance.webp){ .nx-wide }
 
@@ -20,7 +19,6 @@ styles have their own category, [Layouts](layouts.md).
 | [**Pad theme**](#pad-theme) | The skin's colour. Shows only with Pad skin On | NX Carbon, NX Onyx, NX Obsidian, NX Plasma, NX Ember, NX Volt, NX Tide | NX Carbon |
 | [**Accent**](#accent) | The selection colour | White, Red, Orange, Amber, Lime, Teal, Sky, Violet, Pink | White |
 | [**Secondary accent**](#secondary-accent) | Switches that are on, and the bar behind a selected value | Auto, Teal, Red, Rust, Bronze, Moss, Navy, Plum, Wine, Graphite | Auto |
-| [**Text size**](#text-size) | Size of the text across the app | Large, Small | Large |
 | [**Button layout**](#button-layout) | Move and resize the on-screen buttons, per console | Default, Custom | Default |
 | [**Reset to defaults**](#reset-to-defaults) | Puts this page back to its defaults | | |
 
@@ -145,22 +143,11 @@ setting's value. It shows on the Settings pages, a game's
 
 ## Text size
 
-The size of the text across the app.
-
-- **Large** (default).
-- **Small**: three quarters of the size, with more rows per screen.
-
-The text also follows Android's own font size setting.
-[First-run setup](getting-started.md) asks for the text size before anything
-else.
+NX Redux has one text size, sized to read on a small handheld screen. There
+is no setting for it: to make the text larger or smaller, change Android's
+own font size in the system settings.
 
 ??? info "More detail"
-    - It sizes every list, the Settings pages and the in-game menu included,
-      with the page titles, the tab names and the hint bar. It also sizes the
-      game names and stats in the game lists' Carousel, Backdrop and Grid,
-      Home's cards and stats strip, the RetroAchievements lists and the
-      achievements panel, the value lists and the dialogs. The on-screen pad's
-      labels keep their size.
     - Android's font size is held between 85% and 130%, so a very small or
       very large system font does not crowd the screens. Text on fixed
       shapes, such as the pad's labels, the tab names and the hint bar, keeps
@@ -175,10 +162,10 @@ you pick the console and open the editor for portrait or landscape. See
 
 ## Reset to defaults
 
-Puts **Pad skin**, **Pad theme**, **Accent**, **Secondary accent** and
-**Text size** back to their defaults, and every console's
+Puts **Pad skin**, **Pad theme**, **Accent** and **Secondary accent** back
+to their defaults, and every console's
 [button layout](#button-layout) back where the skin puts it. It asks first:
 `A` resets, `B` keeps everything. It leaves the [Layouts](layouts.md) page
 alone: that page has its own **Reset to defaults**. With a controller
-connected it resets only **Accent**, **Secondary accent** and **Text
-size**, the rows the page shows.
+connected it resets only **Accent** and **Secondary accent**, the rows the
+page shows.

@@ -55,7 +55,7 @@ usual orientation back.
 ## First-run setup
 
 On a handheld with a built-in second screen, setup asks **Which is the bottom
-screen?** right after the text size. Both screens show a **This is the bottom
+screen?** right after the welcome. Both screens show a **This is the bottom
 screen** button: tap the one on the screen below. **Skip** leaves it on
 **Auto**.
 

@@ -34,9 +34,7 @@ While a game is linked to another device, the menu is shorter. See
       [Controller buttons](controls.md#controller-buttons).
     - The menu uses your **Accent** and **Secondary accent** from
       [Appearance](appearance.md): the highlighted word is in the accent,
-      and the value bar on the secondary accent. Its rows, the save slot's
-      text and its dialogs follow [**Text size**](appearance.md#text-size)
-      there too.
+      and the value bar on the secondary accent.
     - In the skin's glass the menu is laid out for the glass's shape, and
       the skin's row of touch shortcuts hides while the menu is open. On a
       Nintendo DS or 3DS skin on a phone held upright, the menu covers both

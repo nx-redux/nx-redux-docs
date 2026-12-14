@@ -9,7 +9,7 @@ sections, or eight while a second screen is connected.
 | --- | --- |
 | [**Library**](library.md#settings-library) | Your games and consoles with **Rescan**, the home folder, your ROM folders, All files access, **Saves**, **Import BIOS**, **Clear Download Play data**, Android games, and the Unassigned and Hidden games |
 | [**Emulation**](emulator-settings.md) | **Default emulators**, **Default settings** for each emulator's options, **GPU driver**, **Save on quit**, **A resumes**, and the **DS Download Play** and **3DS Download Play** switches |
-| [**Appearance**](appearance.md) | Pad skin, Pad theme, Accent, Secondary accent, Text size and Button layout |
+| [**Appearance**](appearance.md) | Pad skin, Pad theme, Accent, Secondary accent and Button layout |
 | [**Layouts**](layouts.md) | The style of each main menu tab and of the game lists, the page title and hints, and the Game Switcher |
 | [**Controls**](controls-settings.md) | Pad vibration, Game rumble, Shortcuts and System buttons |
 | [**Second screen**](dual-screen.md#settings) | **Enable** and **Bottom screen**. Shows only while a second screen is connected |
@@ -36,7 +36,8 @@ sections, or eight while a second screen is connected.
 ![Appearance's Reset to defaults asking first: Pad theme, Pad buttons, Accent, Secondary accent, Text size and Button layout go back to their defaults, with Cancel and Reset](../assets/screenshots/mobile/settings-reset-confirm.webp){ .nx-wide }
 
 Held upright, Settings shows one level at a time: first the section words,
-then the open section's rows in their place. `B` goes back up a level.
+then the open section's rows in their place. The page's first line names the
+way there, such as **Settings / Layouts / Home**. `B` goes back up a level.
 
 <div class="nx-phones" markdown>
 <div markdown>
