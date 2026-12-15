@@ -90,7 +90,7 @@ console in [Emulator Settings](../emulator-settings.md). Keep a change for
 the game or the console with
 [Save Changes](../in-game-menu.md#save-changes).
 
-![The Display page of the in-game Options in Dragon Ball Z: Budokai Tenkaichi 3: 3D Resolution at Auto · 2x now, Max Scale, Bottom screen, Screen Scaling and Screen Sharpness](../../assets/screenshots/mobile/ps2-console-settings.webp){ .nx-wide }
+![The Display page of the in-game Options in Dragon Ball Z: Budokai Tenkaichi 3: 3D Resolution at Auto · 2x now, Max Scale, Graphics API, Screen Scaling, Screen Sharpness and Overlay](../../assets/screenshots/mobile/ps2-console-settings.webp){ .nx-wide }
 
 | Row | Group | Values | Default | See |
 | --- | --- | --- | --- | --- |

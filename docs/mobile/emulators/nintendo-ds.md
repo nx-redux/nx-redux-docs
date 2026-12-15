@@ -85,7 +85,7 @@ layout and the rows follow. Emulator Settings and Game Settings list every
 row, so you can set up each orientation there. In a game, **Shader Screens**
 is on the [Shaders](../in-game-menu.md#shaders) page instead.
 
-![The Display page in Mario Kart DS: Layout (landscape) reading Unavailable, 3D Resolution at Auto · 3x now, Max Scale, Big Screen and Bottom screen](../../assets/screenshots/mobile/ds-console-settings.webp){ .nx-wide }
+![The Display page in Mario Kart DS: Layout (landscape) on Large screen, 3D Resolution at Auto · 3x now, Max Scale, Big Screen on Top screen, Screen Scaling and Screen Sharpness](../../assets/screenshots/mobile/ds-console-settings.webp){ .nx-wide }
 
 | Row | Values | Default | See |
 | --- | --- | --- | --- |
