@@ -143,7 +143,7 @@ In every layout the buttons are the same:
 | `A` **Play** / **Resume** / **Open** | Start the game, or open the tool. **Resume** continues from its auto-save |
 | `Y` **Netplay** | Play the selected game with another device. Shown for games that have [netplay](netplay.md) |
 | `X` **Details** | Open the [Details panel](#details-panel) for the selected game |
-| `MENU` **Options** | **Pin** / **Unpin**, and **Play from start** when the game has an auto-save |
+| `MENU` **Options** | **Pin to Home** / **Unpin from Home**, and **Play from start** when the game has an auto-save |
 | `SELECT` **Recent** | Open the [Game Switcher](game-switcher.md) |
 | `START` **Search** | [Search](#search) your games |
 
@@ -241,7 +241,7 @@ The default layout. Just the names, big, on plain black: no art, no cards.
 | `Left` / `Right` | Switch tab |
 
 ??? info "More detail"
-    - A long name wraps at its words onto up to three lines.
+    - A selected name too long for the screen scrolls sideways.
     - With touch, drag the names up and down; let go and they settle on the
       name you threw them to.
     - While the pinned tools have the selection, List and Minimal keep the
@@ -251,9 +251,9 @@ The default layout. Just the names, big, on plain black: no art, no cards.
 
 - **Pin a game:** press `MENU` on it in a game list and choose **Pin to Home**.
   **Unpin from Home** removes it again. On Home, `MENU` on the Continue card or a
-  shelf game offers **Pin**, and on a pinned game **Unpin**.
-- **Pin a tool:** press `MENU` on it in the Tools tab and choose **Pin**.
-  **Unpin** removes it.
+  shelf game offers **Pin to Home**, and on a pinned game **Unpin from Home**.
+- **Pin a tool:** press `MENU` on it in the Tools tab and choose **Pin to
+  Home**. **Unpin from Home** removes it.
 - You can pin up to **12** games. At the limit the app says
   "Pins are full (12). Unpin one first."
 - While [Kids Mode](kids-mode.md) is on, a tool's menu has no **Pin**, and
@@ -446,7 +446,7 @@ To build one from a game list:
 3. Pick an existing collection, or **New Collection…** to make one and name
    it.
 
-![Bomberman Tournament's menu in the Game Boy Advance list, with Add to Collection selected](../assets/screenshots/mobile/add-to-collection.webp)
+![Ace Combat 5's menu in the PlayStation 2 list, with Add to collection selected](../assets/screenshots/mobile/add-to-collection.webp)
 
 Press `MENU` on a collection, or long-press it, to **Rename** or **Delete**
 it. Delete asks first, and removes only the list: the games stay in your
@@ -490,10 +490,11 @@ tools than fit, every row is full and the rest scroll.
 
 </div>
 
-`A` **Open** opens the tool. `MENU` on a tool, or a long press, offers **Pin**
-or **Unpin**, which puts it on [Home](#pinning-games-and-tools).
+`A` **Open** opens the tool. `MENU` on a tool, or a long press, offers **Pin
+to Home** or **Unpin from Home**, which puts it in Home's
+[bottom row](#pinning-games-and-tools).
 
-![The RetroAchievements tool's menu with Unpin, over the Tools grid](../assets/screenshots/mobile/tool-menu.webp)
+![The RetroAchievements tool's menu with Pin to Home, over the Tools grid with RetroAchievements named at the top](../assets/screenshots/mobile/tool-menu.webp)
 
 The tools have their own pages: [RetroAchievements](retroachievements.md),
 [Game Tracker](game-tracker.md), [Artwork](artwork.md),
@@ -711,7 +712,23 @@ switch between them.
   [RetroAchievements on game lists](retroachievements.md#on-game-lists)
   for its buttons.
 
-![The achievements panel over the Game Boy Advance list: Astro Boy - Omega Factor (0 of 66) and its achievements with their points and descriptions, Riding the Metro selected](../assets/screenshots/mobile/achievements-panel.webp)
+<div class="grid" markdown>
+
+<figure markdown>
+
+![The Details tab over the PlayStation 2 list: Dragon Ball Z - Budokai Tenkaichi 3's screenshot with its box on the corner, Fighting · 2007 · Bandai, and its description](../assets/screenshots/mobile/details-panel.webp)
+
+<figcaption>Details</figcaption>
+</figure>
+
+<figure markdown>
+
+![The Achievements tab over the PlayStation 2 list: Dragon Ball Z - Budokai Tenkaichi 3, 0 of 153, its achievements with their points and descriptions, Gotta Learn the Know-How selected](../assets/screenshots/mobile/achievements-panel.webp)
+
+<figcaption>Achievements</figcaption>
+</figure>
+
+</div>
 
 ??? info "More detail"
     - The panel opens on **Details** when the game has details.
@@ -734,7 +751,7 @@ Press `MENU` on a game to see what you can do with it. The menu depends on
 where the game is listed. Its items come in named groups: **Play**,
 **Organise**, **Set up** and **This list**.
 
-![Bomberman Tournament's context menu in the Game Boy Advance list, in two columns: Play from start, Pin Item, Hide Game, Rename Rom, Add to Collection, Game Settings, Netplay, Change art and Emulator](../assets/screenshots/mobile/context-menu.webp)
+![Ace Combat 5's context menu in the PlayStation 2 list: Play from start under Play; Pin to Home, Add to collection, Hide game and Rename under Organise; Game Settings and Change art under Set up](../assets/screenshots/mobile/context-menu.webp)
 
 | Group | Item | What it does |
 | --- | --- | --- |
@@ -795,10 +812,10 @@ where the game is listed. Its items come in named groups: **Play**,
 
 When you hide a tab in [Layouts](layouts.md#showing-and-hiding-tabs), `MENU`
 on any item of the main menu ends with an entry for each hidden tab
-(**Games**, **Consoles**, **Collections** or **Tools**). Pick one to open that tab over
+(**Games**, **Consoles**, **Collections** or **Tools**), under **Set up**. Pick one to open that tab over
 the current one; `B` returns.
 
-![Home with the Tools tab hidden, only Home, Games and Consoles along the bottom: Mario Kart DS's menu, with Play from start, Netplay, Pin and Tools, Tools selected](../assets/screenshots/mobile/hidden-tabs-menu.webp)
+![Home with the Collections tab hidden, only Home, Games, Consoles and Tools along the top: Dragon Ball Z - Budokai Tenkaichi 3's menu with Play from start, Pin to Home and Collections, Collections selected](../assets/screenshots/mobile/hidden-tabs-menu.webp)
 
 ??? info "More detail"
     - Only a hidden tab that has something in it is offered. Items that
@@ -821,7 +838,7 @@ list: see [Searching a game list](#searching-a-game-list).
 3. The matches open as a game list titled **Search:** and your words, such
    as **Search: mario kart**.
 
-![The Search prompt over Home with “castlevania” typed, the NX keyboard below it with its Search key, and Start Search first in the hints](../assets/screenshots/mobile/search-prompt.webp)
+![The Search prompt over Home with “castlevania” typed, the NX keyboard below it with its Search key, and START Search first in the hints](../assets/screenshots/mobile/search-prompt.webp)
 
 `B`, or a tap outside the prompt, closes it without searching.
 
@@ -829,7 +846,7 @@ The results list games from every console, in your game list style. In
 List each row carries its console's tag, such as `GBA`. The list reads **No
 results** when nothing matches.
 
-![Search results for castlevania in Carousel style: Castlevania - Aria of Sorrow's box in colour, its neighbours' boxes in grey, its name in the accent with its time, achievements and next achievement](../assets/screenshots/mobile/search-results.webp)
+![Search results for castlevania in Carousel style, 1 / 3: Castlevania - Aria of Sorrow's box in colour over its picture, its name in the accent with Platform, 2003 · Konami and 0 of 66 · Next: Old Bones](../assets/screenshots/mobile/search-results.webp)
 
 | Button | What it does |
 | --- | --- |

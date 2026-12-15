@@ -330,7 +330,7 @@ achievements in the menus; each page's
 [Info](layouts.md#game-info) rows in Layouts can hide them. On two screens, the top screen shows them with the synopsis.
 See [Dual Screens](dual-screen.md).
 
-![Astro Boy - Omega Factor's caption: its play time and a Platform pill, then 2003 · THQ](../assets/screenshots/mobile/game-info-caption.webp){ .nx-wide }
+![Dragon Ball Z - Budokai Tenkaichi 3's caption in the PlayStation 2 list: a Fighting pill, 2007 · Bandai, 0 of 153 with the next achievement, and 55s · Today](../assets/screenshots/mobile/game-info-caption.webp){ .nx-wide }
 
 ??? info "More detail"
 
