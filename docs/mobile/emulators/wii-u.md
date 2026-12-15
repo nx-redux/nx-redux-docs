@@ -158,14 +158,17 @@ keeps its 16:9 shape and fills the room it has.
 | **Side by side** | Next to each other, the same size. |
 
 **Big Screen** picks which screen is the big one, and **SWAP** changes it.
-Until you pick one, it's the GamePad, as it takes touches; with a second
-screen, the TV goes on the picture display. The GamePad takes touches wherever it is drawn, except
-as the small picture-in-picture screen.
+Until you pick one, it's the TV; a game that needs the GamePad's touches
+takes a **SWAP**. The GamePad takes touches wherever it is drawn, except as
+the small picture-in-picture screen.
 
 Each orientation keeps its own layout, as on the DS: **Layout (portrait)**,
 **Layout (portrait, controller)** (while a controller hides the pad) and
-**Layout (landscape)**. Until you pick one, both are **Single screen**: the
-big screen alone. Some games show their own screen on the GamePad, such as
+**Layout (landscape)**. Until you pick one, landscape is **Single screen**
+(the big screen alone) where the window is wide, such as a phone, the Flip
+or the Fold's cover, and **Large screen** elsewhere (the Fold's inner
+screen, tablets, 4:3 handhelds). Portrait is **Large screen**, and portrait
+with a controller **Stacked**. Some games show their own screen on the GamePad, such as
 Mario Kart 8's map: **SWAP** shows the TV. `SELECT` + `LEFT` / `RIGHT`
 changes the one you're in and saves it for the game straight away.
 

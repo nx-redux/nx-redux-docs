@@ -18,9 +18,10 @@ It has two layouts, picked in
 ![The Game Switcher showing Mario Kart DS, Nintendo DS 2 / 15, with its time and achievements over the Remove, Back and Resume hints](../assets/screenshots/mobile/game-switcher.webp)
 
 Each game fills the screen with its picture, with its name, console and place
-in the list, such as **1 / 23**. The info line above the hints shows when you
-last played it and for how long, then its achievements, or its genre, year
-and publisher, as [Game info](layouts.md#game-info) picks.
+in the list, such as **1 / 23**. The info line above the hints shows its
+play time and when you last played it, its achievements, and its genre,
+year and publisher, as the Game Switcher's
+[Info](layouts.md#game-info) rows in Layouts pick.
 
 - `LEFT` / `RIGHT`, or a swipe, move between games.
 - `A` **Resume**, or a tap on the picture, continues the game.
@@ -29,10 +30,8 @@ and publisher, as [Game info](layouts.md#game-info) picks.
 
 ??? info "More detail"
 
-    - With [**Game info**](layouts.md#game-info) on **Achievements** (the
-      default), the info line shows your achievement progress and the next
-      achievement to unlock, for games that have achievements. Other games,
-      and every game with **Details**, show the genre and release.
+    - Achievements show for games that have them while you are signed in
+      to RetroAchievements.
     - **Remove** asks **Remove "‹name›" from recents?**; choose **Remove** to
       confirm.
     - On a touchscreen with no controller there is no hint bar: **Remove** is
@@ -77,8 +76,9 @@ rows.
 ## The picture
 
 In Full screen the picture is the game's resume point screenshot, or else its
-box art. The box follows **Backdrop art** in
-[Layouts](layouts.md#backdrop-art). See [Artwork](artwork.md) for where box
+box art. The box follows the game lists'
+[Art type](layouts.md#backdrop-art) when it is a box kind (3D box, 2D box,
+Wheel or Mix), else the box kind you used before, 3D box art by default. See [Artwork](artwork.md) for where box
 art comes from.
 
 ??? info "More detail"
@@ -86,23 +86,20 @@ art comes from.
     The switcher shows the first of these it has for the game:
 
     1. the screenshot of its resume point,
-    2. the box art **Backdrop art** names, then its 3D box art, its 2D box
-       art, then its wheel, shown in a case,
+    2. that box kind, then its 3D box art, its 2D box art, then its wheel,
+       shown in a case,
     3. **No Preview**.
 
 ## Play time and achievements
 
-The info line follows [**Extra info**](layouts.md#extra-info),
-[**Game info**](layouts.md#game-info) and
+The info line follows **Layouts → Game Switcher → Info** (Details,
+Achievements, Play time) and
 [**Button hints**](layouts.md#page-title-and-button-hints) in
 **Tools → Settings → Layouts**, in both layouts.
 
 ??? info "More detail"
 
-    - With **Extra info** hidden, the info line is left out.
-    - **Game info** picks what shows with the play time: the game's genre,
-      year and publisher (**Details**) or its achievements
-      (**Achievements**, the default).
+    - With every Info row hidden, the info line is left out.
     - With **Button hints** hidden, the hint bar's row stays, without hints.
       In Full screen the info line moves into it, and the row keeps its dark
       shade so the line reads over a light picture.

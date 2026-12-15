@@ -205,9 +205,9 @@ From ScreenScraper, with the art. The app also looks them up in the
 background for the game you rest on. A game shows **Game** until its info
 has arrived. See [Game info](../../mobile/artwork.md#game-info).
 
-A game with achievements shows them in that place by default. To show the
-genre, year and publisher for every game, set **Layouts → Game info** to
-**Details**. See [Game info](../../mobile/layouts.md#game-info).
+The details, achievements and play time all show by default. Each page's
+**Info** rows in **Layouts** hide any of them. See
+[Info](../../mobile/layouts.md#game-info).
 
 ## Why does artwork need a ScreenScraper account or API keys?
 

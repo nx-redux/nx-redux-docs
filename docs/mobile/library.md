@@ -469,8 +469,8 @@ publisher and synopsis are kept there too, in `.media/info/`. See
 [Artwork](artwork.md) and [Game info](artwork.md#game-info).
 
 `.media` is a hidden folder, and the app writes it only in the home folder.
-Art for games in an extra folder goes under `Roms/.sources/` in the home
-folder.
+Art for games in an extra folder goes in its console's home folder
+(`Roms/<Console (TAG)>/.media/`), shared by every copy of the game.
 
 ## Unpacked games cache
 

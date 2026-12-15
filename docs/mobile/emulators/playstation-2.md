@@ -1,6 +1,6 @@
 # PlayStation 2
 
-PlayStation 2 games run on the bundled **ARMSX2** core (version 2.9.2), a
+PlayStation 2 games run on the bundled **ARMSX2** core (version 3.0.3), a
 PCSX2 build for Android phones.
 
 | | ARMSX2 |
