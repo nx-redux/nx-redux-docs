@@ -1,6 +1,6 @@
 # Nintendo 3DS
 
-Nintendo 3DS games run on the bundled **Azahar** core (2126.2). The app
+Nintendo 3DS games run on the bundled **Azahar** core (2127.1.1). The app
 lays out the two screens. Games with local play link with other phones:
 see [Local wireless](#local-wireless).
 
@@ -352,7 +352,8 @@ big one.
 
 Games that listen for a blow, a shout or your voice hear your phone's
 microphone while the **Mic** is on. The mic button is hidden until you show
-it with the **Mic** tile in the game panel's
+it with **Mic button** in the game's Game Settings → Audio (in game,
+**Options → Audio**), or the **Mic** tile in the game panel's
 [Shortcuts](../dual-screen.md#shortcuts) tab. Then turn the Mic on with
 **MIC** on the pad skin, with a controller the round **mic button** in the
 screen's bottom-left corner, or a **Toggle mic**
@@ -478,8 +479,10 @@ and **Performance** keep their scale either way.
 
 ## Save states
 
-Save states from earlier Azahar versions load. If one can't be read, the
-load fails with a message and the game plays on.
+Save states made before v0.9.0 (Azahar 2126 and older) no longer load:
+Azahar 2127 changed their format. Loading one fails with a message and the
+game plays on; in-game saves are not affected. If a state can't be read
+for any other reason, the same happens.
 
 ## Cheats and achievements
 

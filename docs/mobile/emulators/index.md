@@ -53,6 +53,7 @@ Pocket's `Option`, are on [Other Systems](other-systems.md).
 | PICO-8 | `P8` | fake-08 |
 | Doom, Heretic, Hexen | `PRBOOM` | PrBoom |
 | ColecoVision | `COLECO` | Gearcoleco |
+| Sharp X68000 | `X68000` | PX68K |
 | [Arcade](arcade.md) | `FBN` | FinalBurn Neo |
 | Android | none | The game's own app (see [Launcher Mode & Android Games](../launcher.md)) |
 
@@ -61,13 +62,14 @@ phone that the app starts for you. They have no core and no folder.
 
 ??? info "More detail: emulator versions"
     - The emulators are updated with the app. Where an emulator has a
-      release of its own, the app carries melonDS DS 1.4.0, Azahar 2126.2,
-      ARMSX2 2.9.2 and Gearcoleco 1.7.6 with later fixes. The others are
+      release of its own, the app carries melonDS DS 1.4.0, Azahar 2127.1.1,
+      ARMSX2 3.0.3, PPSSPP 2.0 and Gearcoleco 1.8.2, some with later fixes. The others are
       builds of their projects' code rather than a numbered release.
     - Save states made by an older version of an emulator still load, with
-      one exception: a [FinalBurn Neo](arcade.md#save-states) state whose
-      size changed, such as a Neo Geo game's, is refused and the game
-      starts fresh.
+      two exceptions: a [FinalBurn Neo](arcade.md#save-states) state whose
+      size changed, such as a Neo Geo game's, and any 3DS state made before
+      v0.9.0 (Azahar 2127 changed the format). Such a state is refused and
+      the game starts fresh; in-game saves are not affected.
 
 ## Choosing an emulator
 
