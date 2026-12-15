@@ -41,11 +41,10 @@ While a game is linked to another device, the menu is shorter. See
       screens. On a foldable's inner screen or a tablet, the menu opens in
       the skin's bottom screen and the paused game stays on the top one:
       see [Two screens in one skin](foldables.md#two-screen-skin).
-    - On a wide landscape screen, such as an unfolded foldable held sideways
-      or a phone in landscape, the menu shows two pages side by side. See
-      [Foldables & Large Screens](foldables.md#two-pane-screens).
-    - In portrait, the **Options** page opens beside the first page where
-      its words fit, and a deeper page takes the whole width.
+    - The **Options** page opens beside the first page: on a wide landscape
+      screen, such as an unfolded foldable held sideways or a phone in
+      landscape, and in portrait where its words fit. Every page under it
+      takes the whole width.
     - With a [second screen](dual-screen.md) in use, the menu opens on the
       bottom screen, under the game panel's header, with no tab row. The
       top screen shows the paused picture under a pause mark.
@@ -229,7 +228,8 @@ You can use the whole menu by touch:
 | [Save Changes](#save-changes) | Keep your changes for this console or this game, or restore defaults. |
 
 A group shows only when it has rows for the console. Display is always
-there.
+there. Each group opens as one page across the whole screen, and so does
+every page inside it.
 
 !!! important "Changes aren't saved until you use Save Changes"
     Changes in Options apply straight away but last only for this session.
@@ -261,7 +261,7 @@ To set these before a game starts, for a whole emulator or one game, use
 
 The picture. The rows work as described in [Options rows](#options-rows).
 
-![The Display page beside Options, on Alleyway, scrolled down: Screen Sharpness, Overlay, Offset screen X and Y, Shaders highlighted, and Debug HUD](../assets/screenshots/mobile/in-game-frontend.webp){ .nx-wide }
+![The Display page on Alleyway, scrolled down: Screen Sharpness, Overlay, Offset screen X and Y, Shaders highlighted, and Debug HUD](../assets/screenshots/mobile/in-game-frontend.webp){ .nx-wide }
 
 | Option | Values | Default | What it does |
 | --- | --- | --- | --- |
@@ -486,7 +486,7 @@ RetroArch's **slang** presets (`.slangp`) and its older **GLSL** presets
 | **Effects** | Other looks: motion blur, colour controls, a curved screen, a painted picture. |
 | **Personal** | Presets from the `Shaders/` folder in your home folder, a folder at a time. Only shown when it has some. See [Your own shaders](#your-own-shaders). |
 
-![The shader picker in Batman Returns: None, ticked, then the CRT, Handheld, Smoothing and NTSC groups, each with a line on what its shaders do](../assets/screenshots/mobile/shader-picker.webp){ .nx-wide }
+![The shader picker in Super Mario World: None, ticked, then the CRT, Handheld, Smoothing, NTSC and Effects groups, each with a line on what its shaders do](../assets/screenshots/mobile/shader-picker.webp){ .nx-wide }
 
 Each group's line shows on its row and again over its list once it is open.
 
@@ -678,27 +678,21 @@ The pages scroll smoothly as you move.
 | `A` **Toggle** | On a switch: turn it on or off |
 | `A` **Choose** | On a value with `›`: open the list of its values. `UP` / `DOWN` move, `A` picks, `B` closes |
 | `A` **Adjust** | On a row that changes the picture: open [adjust mode](#adjust-mode) |
-| `A` **Change** | On a row of choices, in two panes: start changing it. `LEFT` / `RIGHT` then step the value, and `A` or `B` finish |
-| `LEFT` / `RIGHT` **Change** | On one page: step the value to the previous or next choice |
+| `A` **Change** | On a row of choices: start changing it. `LEFT` / `RIGHT` then step the value, and `A` or `B` finish |
 | `X` **Info** | Show the row's full description |
 
-Where the menu shows two pages side by side, `LEFT` and `RIGHT` only move
-between the pages: `LEFT` goes back to the page on the left, and `RIGHT`
-opens the highlighted row's page. They never change a value there, so a row
-changes only when you press `A` on it. Where the menu shows one page, `LEFT`
-/ `RIGHT` change the value straight away. Touch changes a value directly
-everywhere.
+`LEFT` and `RIGHT` never change a value on their own, so a row changes only
+when you press `A` on it. On any other row `LEFT` goes back, as `B` does, and
+on a row that opens a page `RIGHT` opens it, as `A` does. Touch changes a
+value directly.
 
 ??? info "More detail"
     - The **?** icon beside a name, and `X` **Info**, show only when the
       row's line is cut off or there is more to read. Tap the icon to open
       the description.
     - `UP` / `DOWN` scroll a long description. `A`, `B` or `X` close it.
-    - While you change a row of choices in two panes, `UP` / `DOWN` finish
-      and move to the next row.
-    - On one page, `A` on a row of choices steps to the next one.
-    - In two panes, the open row on the left page is grey, with a `›` after
-      it.
+    - While you change a row of choices, `UP` / `DOWN` finish and move to
+      the next row.
 
 ## Emulator
 
@@ -835,7 +829,7 @@ list.
 Keeps what you changed in Display (shaders included), Controls, Gameplay,
 Audio, Shortcuts and Emulator.
 
-![The Save Changes page beside Options: Save for console, Save for game and Restore defaults](../assets/screenshots/mobile/in-game-save-changes.webp){ .nx-wide }
+![The Save Changes page: Save for console, Save for game and Restore defaults](../assets/screenshots/mobile/in-game-save-changes.webp){ .nx-wide }
 
 | Choice | What it does |
 | --- | --- |

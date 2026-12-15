@@ -303,7 +303,7 @@ be bound, and no other row can take them:
 | Nintendo Wii | `L3` Recenter, `R3` `HOME` |
 | Dreamcast, GameCube | `L` and `R`, the analog triggers |
 
-![Mario Party DS's in-game Button Mapping: R on R1 selected, then the dimmed Swap screens (L2), Stylus (R2), Swap screens 2 (L3) and Touch (R3) rows, and the first built-in combo, Menu on SELECT + START](../assets/screenshots/mobile/button-mapping.webp){ .nx-wide }
+![Mario Party DS's in-game Button Mapping: R on R1 selected below L, then the Swap screens (L2), Stylus (R2), Swap screens 2 (L3) and Touch (R3) rows](../assets/screenshots/mobile/button-mapping.webp){ .nx-wide }
 
 **Built-in combos** are listed dimmed after the buttons:
 

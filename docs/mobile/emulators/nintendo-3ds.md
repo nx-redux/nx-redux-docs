@@ -145,7 +145,7 @@ and Game Settings list every row, so you can set up each orientation there.
 In a game, **Shader Screens** is on the
 [Shaders](../in-game-menu.md#shaders) page instead.
 
-![The Display page in Mario Kart 7: Layout (landscape) reading Unavailable, 3D Resolution at Auto · 2x now, Max Scale, Bottom screen and Screen Scaling](../../assets/screenshots/mobile/3ds-console-settings.webp){ .nx-wide }
+![The Display page in Mario Kart 7: Layout (landscape) on Large screen, 3D Resolution at Auto · 2x now, Max Scale, Graphics API, Screen Scaling and Screen Sharpness](../../assets/screenshots/mobile/3ds-console-settings.webp){ .nx-wide }
 
 | Row | Values | Default | See |
 | --- | --- | --- | --- |
