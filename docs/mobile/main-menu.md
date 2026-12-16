@@ -28,6 +28,9 @@ dropped when it has nothing to show.
       tools they sit at the right instead.
     - A black frame with rounded corners goes round every page: 12 dp on a
       touch screen, 5 dp with a controller or a pad skin.
+    - With a controller or a pad skin the top and bottom rows are lower too
+      (35 dp instead of 44 dp), giving the page more room, and Home's
+      pinned tools are a little smaller to fit.
     - The on-screen pad is a [pad skin](controls.md#pad-skins) drawn round
       the menu. While a controller is connected the menu has no pad and
       fills the screen.
@@ -94,7 +97,12 @@ a swipe switch tabs.
       current tab's name and each icon. With nothing left in it, the row is
       dropped and the page takes its room.
     - `SELECT` + `Left` / `Right` shows a short notice naming the new
-      layout. It does nothing while the **Layout icon** is hidden.
+      layout. It works with the **Layout icon** hidden too.
+    - On Home and the game lists it steps the Carousel across, then on end
+      on the left, then on the right, before the next layout. Consoles has
+      one vertical Carousel. On two screens or a tablet, where a Carousel
+      only runs across, the vertical steps are skipped and the side you
+      picked is kept for later.
     - With only one tab left, an **NX Redux** title stands in its place. The
       same goes for a tab opened over another.
     - `SELECT` and `START` act when you let go of them. Pressed together,

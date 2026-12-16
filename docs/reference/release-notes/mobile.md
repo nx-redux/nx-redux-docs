@@ -39,12 +39,14 @@ emulators across the board.
 - **Tabs on top.** The tab words sit at the top, and every page
   (Home, Consoles, Collections, Tools, the Games tab and console lists)
   is laid out on Home's frame, with hints and pinned tools sharing one
-  bottom row. Two screens and tablets get layouts of their own. See
+  bottom row; with a controller or a pad skin the top and bottom rows are
+  lower. Two screens and tablets get layouts of their own. See
   [Main Menu](../../mobile/main-menu.md).
 - **Home layouts redone:** Calm grid with a ring on the selection,
   Minimal and List with the game's console and stats at the top, and
   Carousel with its own art type and backdrop. Play time says when you
-  last played. `SELECT` + `LEFT` / `RIGHT` switches layout. See
+  last played. `SELECT` + `LEFT` / `RIGHT` switches layout, the
+  Carousel on end on either side too. See
   [Layouts](../../mobile/layouts.md).
 - **Game list Carousel** with an **Art type** (3D box, 2D box, Wheel,
   Mix, Square, Landscape, Portrait) and a **Backdrop** switch, which

@@ -206,6 +206,10 @@ the top row: the selected game's **Console**, the page's **Name** and its
 **Count**. A hidden part is left out and the rest closes up; the line goes
 only when all of it is hidden.
 
+In a console's game list the console's name stands in the top row. It
+follows the Games tab's **Console**, not [Tab name](#top-row); a
+collection's name follows **Tab name**.
+
 **Button hints** (on the Layouts page) set to **Hide** removes the hints
 from the main menu's bottom row and the game lists. Hints share that row
 with Home's pinned tools, and the row is dropped when it has nothing to
@@ -273,7 +277,7 @@ or hides each, all **Show** by default:
 | Row | Hidden |
 | --- | --- |
 | **Tabs** | The tab names leave the top row; the row and its icons stay. |
-| **Tab name** | With **Tabs** hidden, the current tab's name no longer stands in their place. |
+| **Tab name** | With **Tabs** hidden, the current tab's name no longer stands in their place. A collection's game list loses its name too. |
 | **Recent icon** | `SELECT` still opens Recent. |
 | **Search icon** | `START` still opens Search. |
 | **Layout icon** | The layout changes here, or with `SELECT` + `Left` / `Right`. |
