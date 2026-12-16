@@ -20,6 +20,7 @@ each one's games go and what is special about it. `MENU`, or `SELECT` +
 | ColecoVision | `Roms/Colecovision (COLECO)/` | Gearcoleco | Needed: `colecovision.rom` or `coleco.rom` in `Bios/COLECO/` |
 | Pokémon mini | `Roms/Pokémon mini (PKM)/` | PokeMini | Optional: one is built in. `bios.min` in `Bios/PKM/` is used when present. |
 | PICO-8 | `Roms/Pico-8 (P8)/` | fake-08 | Not needed |
+| Sharp X68000 | `Roms/Sharp X68000 (X68000)/` | PX68K | Needed: `iplrom.dat` (or `iplrom30.dat`, `iplromco.dat`, `iplromxv.dat`) and `cgrom.dat` in `Bios/X68000/` |
 | Doom | `Roms/Doom (PRBOOM)/` | PrBoom | Not needed: `prboom.wad` is bundled. The game's IWAD can also sit in `Bios/PRBOOM/`. |
 
 Saves go in `Saves/<tag>/`, such as `Saves/FC/`.
@@ -122,6 +123,26 @@ picture is turned the right way up there.
 
 The bottom and right face buttons are `O` and `X`. PICO-8 games have no save
 states, and don't resume where you left off.
+
+### Sharp X68000
+
+Games are floppy images (`.dim`, `.xdf`, `.d88`, `.hdm` and others), hard
+disks (`.hdf`), `.m3u` and `.zip`. A zip boots with its first two disks
+inserted; loose `(Disk 1 of 2)` files get an `.m3u`, as
+[multi-disc games](index.md#multi-disc-games) do. The on-screen pad is Doom's, with
+`L2`, `R2`, `L3` and `R3`.
+
+| Control | X68000 |
+| --- | --- |
+| D-pad, `A`, `B` | The 2-button joystick |
+| `Y` | `Z` key |
+| `SELECT`, `START` | `ESC`, `XF1` |
+| `L1`, `R1` | `OPT.1`, `OPT.2` |
+| `L2` | Open the PX68K menu (disk swap and options) |
+| `R2` | Show the on-screen keyboard |
+| `L3`, `R3` | Mouse buttons |
+
+There are no achievements: RetroAchievements doesn't support the X68000.
 
 ### Doom
 

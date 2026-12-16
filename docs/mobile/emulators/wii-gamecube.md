@@ -10,7 +10,7 @@ Wii and GameCube games run on the bundled **Dolphin** core.
 | [File types](index.md) | `wbfs` `wia` `rvz`, and `iso` `ciso` `gcz` `wad` `elf` `dol` `m3u` in the Wii folder | `gcm` `gcz` `tgc` `ciso`, and `iso` `elf` `dol` `m3u` in the GameCube folder |
 
 - A GameCube disc in the Wii folder plays as GameCube.
-- Save states are large, about 100 MB each.
+- Save states are large, about 200 MB each.
 - **Graphics API** can switch a game to Vulkan. On a phone with an Arm Mali
   GPU, **Auto** uses Vulkan once a custom
   [GPU driver](index.md#gpu-driver) is in use. See

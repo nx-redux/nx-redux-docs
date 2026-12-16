@@ -151,9 +151,9 @@ layout.
 | **Not started** | Games you have never played. Picked again each day. |
 | **Pick up again** | Games you last played more than 14 days ago, most played first. |
 
-[Layouts](layouts.md) can hide the **Most played**, **New** and **Not
-started** shelves, each with its own row in **Layouts → Home**. **Pick up
-again** always shows when it has games.
+[Layouts](layouts.md) can hide any shelf (**Most played**, **New**, **Not
+started**, **Pick up again**), each with its own row under **Layouts → Home
+→ Shelves**.
 
 ??? info "More detail"
     - Shelves show in portrait and landscape alike. Each shelf shows only

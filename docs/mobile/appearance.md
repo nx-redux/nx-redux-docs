@@ -127,7 +127,7 @@ There are nine light colours, shown as swatches: **White** (default),
 
 *Home with the Sky accent*
 
-![Minimal Home with the Sky accent: Astro Boy - Omega Factor selected in sky blue](../assets/screenshots/mobile/accent-home.webp)
+![Minimal Home with the Sky accent: Mario Kart 7 selected in sky blue, and the Home tab word in sky blue along the top](../assets/screenshots/mobile/accent-home.webp)
 
 ## Secondary accent
 

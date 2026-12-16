@@ -252,11 +252,13 @@ screen together.
 Some games ask you to blow or shout into the DS's microphone: Fossil Fighters,
 Zelda Spirit Tracks and Nintendogs, for example.
 
-The mic button is hidden until you want it. Tap the **Mic** tile in the game
-panel's [Shortcuts](../dual-screen.md#shortcuts) tab to show it: **MIC** on
-the on-screen pad, or with a controller the round **mic button** in the
-screen's bottom-left corner. The choice is kept for every DS and 3DS game;
-tap the tile again to hide it.
+The mic button is hidden until you want it. Show it per game with **Mic
+button** in the game's Game Settings → Audio (in game, **Options →
+Audio**), or tap the **Mic** tile in the game panel's
+[Shortcuts](../dual-screen.md#shortcuts) tab: **MIC** on the on-screen pad,
+or with a controller the round **mic button** in the screen's bottom-left
+corner. The in-game **Save Changes** for the console makes it every game's
+choice.
 
 Then turn the **Mic** on when the game asks, and off again afterwards:
 

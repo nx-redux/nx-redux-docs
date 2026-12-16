@@ -9,9 +9,9 @@ sections, or eight while a second screen is connected.
 | --- | --- |
 | [**Library**](library.md#settings-library) | Your games and consoles with **Rescan**, the home folder, your ROM folders, All files access, **Saves**, **Import BIOS**, **Clear Download Play data**, Android games, and the Unassigned and Hidden games |
 | [**Emulation**](emulator-settings.md) | **Default emulators**, **Default settings** for each emulator's options, **GPU driver**, **Save on quit**, **A resumes**, and the **DS Download Play** and **3DS Download Play** switches |
-| [**Appearance**](appearance.md) | Pad skin, Pad theme, Accent, Secondary accent and Button layout |
-| [**Layouts**](layouts.md) | The style of each main menu tab and of the game lists, the page title and hints, and the Game Switcher |
-| [**Controls**](controls-settings.md) | Pad vibration, Game rumble, Shortcuts and System buttons |
+| [**Appearance**](appearance.md) | Pad skin, Pad theme, Accent, Secondary accent, Button layout and Unselected art |
+| [**Layouts**](layouts.md) | Each tab's layout, page title and info, the top row, the button hints and the Game Switcher |
+| [**Controls**](controls-settings.md) | Pad vibration, Game rumble, Shortcuts, Turbo and System buttons |
 | [**Second screen**](dual-screen.md#settings) | **Enable** and **Bottom screen**. Shows only while a second screen is connected |
 | [**Kids Mode**](kids-mode.md) | A PIN-guarded play schedule and the apps a young child may open. See [Kids Mode](#kids-mode) |
 | [**System**](about.md) | Player name, Pause when unfocused, Screen care, Use as home screen, Keyboard, Debug log, the app's version and your device's details, and the licenses |

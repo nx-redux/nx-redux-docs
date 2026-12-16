@@ -286,24 +286,6 @@ Sony PlayStation 4**.
     - The pick is kept in the game's [info](#game-info) file, and
       [Reset artwork](#reset-artwork) keeps it.
 
-### Which layout shows it
-
-Picking a 2D box, 3D box or wheel can leave the layout showing a different
-kind of box. The panel then asks **Show this picture?**, such as **Layouts →
-Backdrop art is set to 3D box art. Switch it to 2D box art?** Choose
-**Switch** to change that setting, or **Keep** to leave it.
-
-??? info "More detail"
-
-    - It asks about [Backdrop art](layouts.md#backdrop-art). When Backdrop art
-      already matches but [List art](layouts.md#list-art) is a different box
-      kind, it asks about List art instead. When both differ, one answer
-      switches both.
-    - It does not ask when the setting already matches, or when List art is
-      Screenshot, Mix or None.
-    - Picking a mix asks about List art only: when List art isn't Mix, it
-      asks to switch List art to Mix.
-
 ### Android games
 
 Games in the Android console have the same menu item and panel, with the same
@@ -343,13 +325,12 @@ requests.
   **Fetch while browsing** in [Settings](#settings), on by
   default.
 
-The genre, year and publisher show under a game's play time in the menus,
-or the game's achievements where it has some, as
-[Layouts → Game info](layouts.md#game-info) picks (achievements by
-default). On two screens, the top screen shows them with the synopsis.
+The genre, year and publisher show with a game's play time and
+achievements in the menus; each page's
+[Info](layouts.md#game-info) rows in Layouts can hide them. On two screens, the top screen shows them with the synopsis.
 See [Dual Screens](dual-screen.md).
 
-![Astro Boy - Omega Factor's caption in Backdrop: its play time and a Platform pill, then 2003 · THQ](../assets/screenshots/mobile/game-info-caption.webp){ .nx-wide }
+![Dragon Ball Z - Budokai Tenkaichi 3's caption in the PlayStation 2 list: a Fighting pill, 2007 · Bandai, 0 of 153 with the next achievement, and 55s · Today](../assets/screenshots/mobile/game-info-caption.webp){ .nx-wide }
 
 ??? info "More detail"
 
@@ -494,7 +475,7 @@ The NX Redux handheld shows a game's **wheel** (its logo) and a **mix**: one
 picture of the screenshot, the box and the wheel. The app can fetch both, so
 a card shared with a handheld has them ready. The app shows them too:
 [List art](layouts.md#list-art) can be **Mix** or **Wheel**, and
-[Backdrop art](layouts.md#backdrop-art) can be **Wheel**.
+a Carousel's [Art type](layouts.md#backdrop-art) can be **Wheel** or **Mix**.
 
 ??? info "More detail"
 
@@ -560,22 +541,23 @@ Roms/Game Boy Advance (GBA)/.media/screenshot/Golden Sun.png
     - **Multi-disc games** kept in their own folder: the art goes in the
       `.media` of the folder above it, named after the game's folder.
     - **Extra ROM folders:** the app writes only inside your home folder. Art
-      it fetches for a game in an extra folder goes in
-      `Roms/.sources/<id>/<folder>/.media/` in your home folder. A `.media`
-      folder you keep next to the games in the extra folder is still read,
-      and its images win.
+      for a game in an extra folder goes in its console's home folder,
+      `Roms/<Console (TAG)>/.media/`, shared by every copy of the game. Art
+      from older versions in `Roms/.sources/` moves there on a
+      **Rescan** or a bulk art fetch. A `.media` folder you keep next to
+      the games in the extra folder is still read, and its images win.
 
 ## Where each image shows
 
 Backgrounds and tiles show the screenshot, or the SteamGridDB art their
-layout's **Art type** picks. Boxes show the box art that
-[Backdrop art](layouts.md#backdrop-art) picks. The app falls back to
+layout's **Art type** picks. Boxes show the box kind the game lists'
+[Art type](layouts.md#backdrop-art) picks. The app falls back to
 another kind when one is missing.
 
 ??? info "More detail: every place and its fallbacks"
 
     **Backgrounds:** a game list's background in List shows the hero, then the
-    screenshot. Backdrop and Carousel backgrounds show the hero, then the
+    screenshot. A Carousel's Backdrop shows the hero, then the
     screenshot, then landscape art. Without any they show the generated
     [abstract art](#abstract-art). Wide art on a tall screen is drawn full
     height.
@@ -585,8 +567,8 @@ another kind when one is missing.
     the same. Without SteamGridDB art they show the screenshot, where
     landscape art comes first on wide tiles.
 
-    **Boxes** follow **Layouts → Backdrop art** (3D box art, 2D box art or
-    Wheel), then fall back through 3D box, 2D box, then wheel. They are:
+    **Boxes** follow the game lists' **Art type** when it is a box kind (3D
+    box art, 2D box art, Wheel or Mix), then fall back through 3D box, 2D box, then wheel. They are:
 
     | Place | What it shows |
     | --- | --- |

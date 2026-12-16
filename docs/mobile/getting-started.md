@@ -9,7 +9,7 @@ features to Android phones, tablets, foldables and Android handhelds. It runs re
 systems through emulators bundled in the app, with nothing extra to download.
 
 <figure class="nx-phone" markdown>
-![NX Redux on the Home tab, on the cover screen of a folded Galaxy Z Fold, inside the NX Carbon pad skin: Mario Kart DS on the Continue card, and the Home, Games, Consoles, Collections and Tools tabs at the bottom](../assets/screenshots/mobile/home-full.webp){ .nx-phone__screen }
+![NX Redux on the Home tab, on the cover screen of a folded Galaxy Z Fold, inside the NX Carbon pad skin: Carousel Home with Mario Kart 7's box in the middle over its backdrop, Continue playing under it, and the Home, Games, Consoles and Collections tabs along the top](../assets/screenshots/mobile/home-full.webp){ .nx-phone__screen }
 ![](../assets/landing/mobile/zfold8.webp){ .nx-phone__frame }
 </figure>
 

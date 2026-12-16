@@ -223,7 +223,8 @@ You can use the whole menu by touch:
 | [Display](#display) | Scaling, sharpness, overlay, screen offset, the Nintendo DS and 3DS screens, 3D resolution, [shaders](#shaders) and the debug HUD. |
 | [Controls](#controls) | [Shortcuts](#shortcuts), [Turbo](#turbo), Button Mapping, the console's own controls and **Adjust buttons**. |
 | [Gameplay](#gameplay) | Fast forward, rewind and Frame Skip. |
-| [Audio](#audio) | Resampling quality and Fill Audio Gaps. |
+| Multiplayer | [Local Wireless](local-wireless.md) for DS, 3DS and PSP. |
+| [Audio](#audio) | Resampling quality, Fill Audio Gaps, and the DS and 3DS **Mic button**. |
 | [Emulator](#emulator) | The emulator's own settings. |
 | [Save Changes](#save-changes) | Keep your changes for this console or this game, or restore defaults. |
 
@@ -375,6 +376,7 @@ How the game runs.
 | --- | --- | --- |
 | **Audio Resampling Quality** | Low, Medium, High, Max | High |
 | **Fill Audio Gaps** | Auto, On, Off | Auto |
+| **Mic button** (DS, 3DS) | Hide, Show | Hide |
 
 - **Audio Resampling Quality** is how carefully the game's sound is
   converted to your phone's sample rate, as on the handheld. **High** sounds

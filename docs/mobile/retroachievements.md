@@ -209,12 +209,10 @@ right. Open it with `X` (**Details** in the hint bar), or on a touchscreen,
 the info icon at the right of the list's title, then switch to its
 **Achievements** tab with `R1` or a tap.
 
-A Carousel's or Backdrop's caption shows a game's achievements, such as
-**3 of 40** and **Next:** with your next goal, ahead of its play time. A
-game without achievements shows its genre, year and publisher. To show
-those for every game, set [Layouts → Game info](layouts.md#game-info) to
-**Details**. A List, Grid or Minimal list has one info line: a game you
-have played shows its play time there, any other its achievements.
+A Carousel's caption and a Grid's name line show a game's achievements,
+such as **3 of 40**, ahead of its play time. To leave them out, hide
+**Achievements** in the page's [Info](layouts.md#game-info) rows in
+Layouts.
 
 ![The achievements panel over the Game Boy Advance list, showing an achievement's details: Astro Boy - Omega Factor's Riding the Metro, Complete Stage 1., its points, its unlock rate and the Progression pill](../assets/screenshots/mobile/ra-panel.webp)
 

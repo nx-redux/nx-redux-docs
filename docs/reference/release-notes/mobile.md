@@ -8,6 +8,142 @@ What changed in each release of NX Redux for Android phones, tablets and
 Android handhelds. Download the APK from the
 [releases page](https://github.com/nx-redux/nx-mobile/releases).
 
+## v0.9.0
+
+*16 December 2026*
+
+A new look for the main menu: **tabs on top**, every page on Home's
+frame, four redone **Home layouts** and layouts of their own for two
+screens and tablets. Game lists get a **Carousel** with a choice of art
+and an optional backdrop, art fetching keeps the **right match** and adds
+SteamGridDB's Square, Landscape, Portrait and Hero art, and loose
+multi-disc sets get their own `.m3u`. A new console, the **Sharp
+X68000**, joins, along with **turbo fire**, **Shader Input** and updated
+emulators across the board.
+
+!!! warning "Save states from earlier versions"
+    **3DS save states** made before v0.9.0 no longer load: the new Azahar
+    changed their format. **Some arcade states** (Neo Geo at least) no
+    longer load either. In both cases the game itself starts fine, and
+    in-game saves and high scores are not affected. Save in game before
+    updating if you rely on a state.
+
+### New features
+
+- **Sharp X68000** on PX68K, in `Roms/Sharp X68000 (X68000)/`. It needs
+  `iplrom.dat` (or `iplrom30.dat`, `iplromco.dat`, `iplromxv.dat`) and
+  `cgrom.dat` in `Bios/X68000/`. Floppy and hard disk images, `.m3u` and
+  `.zip`. `L2` opens the PX68K menu and `R2` the on-screen keyboard. No
+  achievements: RetroAchievements doesn't support the X68000. See
+  [Other Systems](../../mobile/emulators/other-systems.md).
+- **Tabs on top.** The tab words sit at the top, and every page
+  (Home, Consoles, Collections, Tools, the Games tab and console lists)
+  is laid out on Home's frame, with hints and pinned tools sharing one
+  bottom row; with a controller or a pad skin the top and bottom rows are
+  lower. Two screens and tablets get layouts of their own. See
+  [Main Menu](../../mobile/main-menu.md).
+- **Home layouts redone:** Calm grid with a ring on the selection,
+  Minimal and List with the game's console and stats at the top, and
+  Carousel with its own art type and backdrop. Play time says when you
+  last played. `SELECT` + `LEFT` / `RIGHT` switches layout, the
+  Carousel on end on either side too. See
+  [Layouts](../../mobile/layouts.md).
+- **Game list Carousel** with an **Art type** (3D box, 2D box, Wheel,
+  Mix, Square, Landscape, Portrait) and a **Backdrop** switch, which
+  replaces the Backdrop layout. Grid can show Landscape art. Every
+  layout option is in one **Layout** panel.
+- **Layouts settings** have one page per tab, with **Info** (Details,
+  Description, Achievements, Play time), **Page title** and **Top row**
+  groups. First setup asks less.
+- **Artwork and metadata:** a game's match is saved and asked first;
+  **Which game is this?** picks another. **Change art** is a full-screen
+  panel with a tab per kind. New SteamGridDB kinds (free key): Square,
+  Landscape, Portrait and Hero. **Optimize images** turns art into WebP
+  to save space. **Fetch missing details** also fills in games that have
+  art but no info. See [Artwork](../../mobile/artwork.md).
+- **Turbo fire.** **Toggle Turbo** and **Hold Turbo** shortcuts, with
+  Turbo Button, Turbo Period and Turbo Duty Cycle, on a **Turbo** page in
+  **Settings → Controls** and in game under **Options → Controls**. The
+  arcade skin's `TA` / `TB` buttons fire. On Game Boy and Game Boy
+  Advance, **TA / TB Turbo** picks whether the emulator or the app fires
+  them. See [Controls](../../mobile/controls.md).
+- **Shader Input.** A shader with `native` in its file name gets the
+  console's own picture (CRT, scanline and LCD shaders); others get the
+  full upscaled picture. **Auto / Native / Full** on the in-game Shaders
+  page overrides it. 3D Resolution Auto drops to 1x only for a native
+  shader.
+- **Multi-disc sets.** Loose discs named `(Disc 1)`, `(Disc 2)` get a
+  `<Game>.m3u` written beside them, list once and swap discs. Disc 1's
+  saves, states and play time move to the playlist. Disc sheets may also
+  name files in subfolders, such as `.disk/`, as the handheld lays them
+  out.
+- **Two apps on two screens.** With NX Redux as the home app on a
+  two-screen device, the next app opens on the bottom while the top one
+  keeps running. **Swap screens**, **Move** and **Close** are in the main
+  menu. See [Dual Screen](../../mobile/dual-screen.md).
+- **Details panel.** X on a game opens **Details** (screenshot, box,
+  genre, year, publisher and synopsis) beside **Achievements**.
+- **Android games:** **Rename**, and Change art searches ScreenScraper
+  for any console. The app drawer can **hide apps** (**Show hidden** on
+  X, icon style on Y). See [Launcher](../../mobile/launcher.md).
+- **Mic button** per game in **Game Settings → Audio** for DS and 3DS.
+- **Download Play:** a DS or 3DS console with no games but its Download
+  Play row asks once whether to keep it. **Settings → Emulation** has a
+  switch for each.
+
+### Improvements
+
+- **Emulators updated:** Azahar 2127.1.1 (3DS: faster, lower input
+  latency, game fixes), ARMSX2 3.0.3 (PS2: Vulkan batching, game fixes),
+  PPSSPP 2.0 (PSP), Dolphin (whole save states, an Adreno shader fix),
+  FinalBurn Neo (527 new sets, among them Sega Model 2 and Namco System 22
+  games), Genesis Plus GX, PCSX ReARMed (faster GPU on arm64), PicoDrive,
+  Flycast, FCEUmm (faster), Snes9x, mGBA, SwanStation, Beetle VB,
+  YabaSanshiro and Gearcoleco 1.8.2.
+- **FinalBurn Neo sets:** about 30 fan-hack sets (Street Fighter
+  Alpha/Zero, Final Fight EX, Darkstalkers…) moved to new versions, and a
+  few were renamed or folded (`4in1` is now `4funin1`; the Killer
+  Instinct versions are inside `kinst` / `kinst2`), so those old zips no
+  longer match.
+- **3DS defaults:** Disable Right Eye Render is on (turn it off for a
+  game that flickers), Accurate Multiplication is off, and Graphics API
+  Auto is Vulkan on Adreno. Smoother Mario Kart 7, Super Mario 3D Land
+  and New Super Mario Bros. 2.
+- **Wii U:** the TV is the big screen by default, and the layout default
+  follows the window.
+- **Faster and lighter menus:** a faster start, a smoother Grid and much
+  less memory held while a game runs.
+- **One text size.** **Appearance → Text size** is gone; Android's own
+  font size still applies. First setup is one step shorter.
+- **Art to fetch:** 2D box, Wheel and Mix are on by default, for
+  existing installs too, so the next missing-art fetch also gets them.
+- **Extra folders' art** lives in the home console folder's `.media`,
+  shared by every copy of a game. Art in `Roms/.sources/` moves there on
+  a rescan or an art fetch.
+- **In-game menu:** Shaders moved to **Options → Display**, Shortcuts to
+  **Options → Controls**, and the pages under Options open full width.
+  Achievements and Players work inside their tabs.
+- **Hint bars** start at the left everywhere, and **B Back** shows
+  wherever B goes back.
+- **Notifications** sit on the panel colour with more padding.
+- **Arcade** shows an ARCADE wordmark in place of the FinalBurn Neo logo.
+- **Android 16:** the app targets Android 16 (API 36).
+
+### Fixes
+
+- **DS:** sprites draw correctly in OpenGL on Adreno 6xx (Retroid Pocket
+  5).
+- **Shaders:** scanline shaders draw even lines on vertical arcade
+  games.
+- **Release builds:** the menu no longer takes a running or suspended
+  game for gone, which could drop it or close its play time early.
+- **Held buttons:** a key held by two presses (a touch button, a pad key,
+  Hold Turbo) stays held until both let go.
+- **Small screens:** the Carousel no longer jumps when a controller is
+  plugged in or hints hide; the Settings root starts near the top on
+  short screens; framed screens keep the frame off the top and bottom
+  rows.
+
 ## v0.8.0
 
 *29 November 2026 · v0.8.1 on 29 November*

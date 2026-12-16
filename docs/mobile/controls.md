@@ -453,8 +453,9 @@ saves). To feel a game's rumble:
 | `START` | On the main menu, [search](main-menu.md#search) your games. In a game list, [search that list's games](main-menu.md#searching-a-game-list) |
 | `MENU`, or a long press | Open the context menu |
 | `L1` / `R1` | Switch main menu tabs. In a console's game list, jump to the previous or next letter |
-| `L2` / `R2` | On the [Games tab](main-menu.md#games-tab), jump to the previous or next letter |
-| `Left` / `Right` | In a game list drawn as a List, Minimal or a vertical Carousel or Backdrop, move a page. See [Game lists](main-menu.md#game-lists) |
+| `L2` / `R2` | Jump to the previous or next letter on the [Games tab](main-menu.md#games-tab) and the Consoles, Collections and Tools tabs |
+| `SELECT` + `Left` / `Right` | Switch the page to its previous or next [layout](main-menu.md#switching-layouts) |
+| `Left` / `Right` | In a game list drawn as a List, Minimal or a vertical Carousel, move a page. See [Game lists](main-menu.md#game-lists) |
 
 **Which button confirms:**
 
@@ -505,8 +506,8 @@ and where it shows.
     - While the Netplay hint is hidden, or with touch alone, **Netplay**
       comes next.
     - With the
-      [Details panel](layouts.md#layout-options-and-details-panel)
-      row set to Hide, **Details** joins the **Set up** items.
+      [Details icon](layouts.md#top-row)
+      hidden, **Details** joins the **Set up** items.
     - With [Kids Mode](kids-mode.md) on, the menu offers play items only.
 
 ## In-game menu
@@ -514,8 +515,8 @@ and where it shows.
 Press `MENU`, hold `SELECT` + `START`, or use Android's Back gesture during a
 game. The menu has Continue, Save, Load, Reset, Options and Quit, with tabs
 for Achievements, Cheats and Players where they apply. **Options** holds
-Display (with Shaders), Controls, Gameplay, Multiplayer, Audio, Shortcuts,
-Emulator and Save Changes. With a pad skin, the menu opens inside the
+Display (with Shaders), Controls (with Shortcuts and Turbo), Gameplay,
+Multiplayer, Audio, Emulator and Save Changes. With a pad skin, the menu opens inside the
 skin's screen. See [In-game Menu](in-game-menu.md).
 
 For fast forward, rewind, reset and Save & Quit without the menu, bind
