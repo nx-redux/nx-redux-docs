@@ -59,14 +59,14 @@
               <figure class="nx-device nx-device--mobile">
                 <div class="nx-device__frame">
                   <div class="nx-device__screen" aria-hidden="true">
-                    <img class="nx-slide is-active" src="{{ 'assets/landing/mobile/skin-home.webp' | url }}" alt="">
-                    <img class="nx-slide" src="{{ 'assets/screenshots/mobile/pad-gba.webp' | url }}" alt="">
-                    <img class="nx-slide" src="{{ 'assets/landing/mobile/skin-consoles.webp' | url }}" alt="" loading="lazy">
-                    <img class="nx-slide" src="{{ 'assets/landing/mobile/skin-game-list.webp' | url }}" alt="" loading="lazy">
-                    <img class="nx-slide" src="{{ 'assets/screenshots/mobile/pad-ds.webp' | url }}" alt="" loading="lazy">
-                    <img class="nx-slide" src="{{ 'assets/screenshots/mobile/pad-ps2.webp' | url }}" alt="" loading="lazy">
-                    <img class="nx-slide" src="{{ 'assets/screenshots/mobile/pad-n64.webp' | url }}" alt="" loading="lazy">
-                    <img class="nx-slide" src="{{ 'assets/screenshots/mobile/pad-gc.webp' | url }}" alt="" loading="lazy">
+                    <img class="nx-slide is-active" src="{{ 'assets/landing/mobile/home.webp' | url }}" alt="">
+                    <img class="nx-slide" src="{{ 'assets/landing/mobile/consoles-carousel.webp' | url }}" alt="">
+                    <img class="nx-slide" src="{{ 'assets/landing/mobile/game-list-carousel.webp' | url }}" alt="" loading="lazy">
+                    <img class="nx-slide" src="{{ 'assets/landing/mobile/game-list-backdrop-v.webp' | url }}" alt="" loading="lazy">
+                    <img class="nx-slide" src="{{ 'assets/landing/mobile/game-list-grid.webp' | url }}" alt="" loading="lazy">
+                    <img class="nx-slide" src="{{ 'assets/landing/mobile/home-minimal.webp' | url }}" alt="" loading="lazy">
+                    <img class="nx-slide" src="{{ 'assets/landing/mobile/skin-ps2.webp' | url }}" alt="" loading="lazy">
+                    <img class="nx-slide" src="{{ 'assets/landing/mobile/skin-gc.webp' | url }}" alt="" loading="lazy">
                   </div>
                   <img class="nx-device__photo" src="{{ 'assets/landing/mobile/zfold8.webp' | url }}"
                        alt="Galaxy Z Fold 8, folded, running NX Redux on its cover screen" width="537" height="800">
@@ -282,7 +282,7 @@
              data-loader-url="{{ 'javascripts/vendor/three/GLTFLoader.js' | url }}"
              data-fold-glb="{{ 'assets/landing/models/zfold8.glb' | url }}"
              data-dual-glb="{{ 'assets/landing/models/new_nintendo_3ds_xl.glb' | url }}"
-             data-cover-url="{{ 'assets/landing/mobile/skin-home.webp' | url }}"
+             data-cover-url="{{ 'assets/landing/mobile/home.webp' | url }}"
              data-states='[{% for s in ds_states %}{"fold":"{{ s.fold | url }}","dual":"{{ s.dual | url }}"}{% if not loop.last %},{% endif %}{% endfor %}]'>
           <div class="nx-2s__copy">
             <h2 id="nx-ds-title" class="nx-features__title">Two screens &amp; foldables</h2>
