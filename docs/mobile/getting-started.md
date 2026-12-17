@@ -98,6 +98,8 @@ to go back a page.
    folder**, **From a zip file** or **From RetroArch**, or **Skip**. See
    [Import saves](library.md#import-saves).
 
+    **Skip** is selected first, as most people have nothing to bring.
+
     ![Setup · Step 5/13: Bring your saves, with From a folder, From a zip file, From RetroArch and Skip](../assets/screenshots/mobile/first-run-saves.webp){ .nx-wide }
 
     - With a handheld, [Device Sync](device-sync.md) opens next, in place:
@@ -180,14 +182,30 @@ Change it later in **Tools → Settings → Library → All files access**.
 
 ## Choose a home folder
 
-With All files access on, the app asks you to **Pick a home folder**: an
-empty folder, or one NX Redux used before. Press `A` **Pick folder** and
-choose it. Without All files access there is nothing to pick: the home folder
-is [`Android/media/com.nxredux.mobile/`](#without-all-files-access).
+The home folder is where NX Redux keeps your games, BIOS and saves. With All
+files access on, the app makes an `NXRedux` folder for you:
 
-![Setup · Step 1/11: Pick a home folder, with Pick folder selected and the line that an SD card's root works too](../assets/screenshots/mobile/first-run-home-folder.webp){ .nx-wide }
+- **Phone storage only.** The app makes `NXRedux` on the phone's storage, or
+  uses the one already there, without asking. The next page says where it
+  is. Press `B` there to choose another place.
+- **With an SD card.** The app asks **Where should NX Redux keep its
+  folder?**, with a row for each storage and **Pick another folder**. The SD
+  card shows by its name, with **SD card** beside it. Choose one, and the app
+  makes `NXRedux` there, or uses the one already there.
+- **Pick another folder** opens the app's
+  [folder picker](library.md#the-folder-picker), for a folder of your own.
 
-The app creates the NX Redux layout inside the folder you pick:
+Without All files access there is nothing to choose: the home folder is
+[`Android/media/com.nxredux.mobile/`](#without-all-files-access).
+
+![Setup · Step 1/9: Where should NX Redux keep its folder?, with Internal shared storage, a card named NovaBlack with SD card beside it, and Pick another folder](../assets/screenshots/mobile/first-run-home-folder.webp){ .nx-wide }
+
+!!! tip "Already have ROMs, from ES-DE or another app?"
+    Leave them where they are. The next page, **Add a ROMs folder?**, adds
+    that folder as an extra folder: the app reads it and moves nothing in
+    it. See [Add a ROMs folder](#add-a-roms-folder).
+
+The app creates the NX Redux layout inside the home folder:
 
 | Folder | What goes there |
 | --- | --- |
@@ -217,10 +235,11 @@ on the handheld's card. `.userdata` is a hidden folder: turn on hidden files
 in your file manager to see it. See [Saves](library.md#saves).
 
 ??? info "More detail"
-    - The app's own [folder picker](library.md#the-folder-picker) opens. It
-      needs All files access.
-    - On a folder with other files, the picker says games found in it will
-      be sorted into `Roms`.
+    - The folder can't be made, on a full or read-only card for one: the
+      page stays and says so. Choose another storage or **Pick another
+      folder**.
+    - **Pick another folder** needs All files access. On a folder with other
+      files, the picker says games found in it will be sorted into `Roms`.
     - When the folder already holds games, the next page says **Found N
       games in** the folder, a line per console.
     - Games outside `Roms/`, and a console split over two folders, are tidied
@@ -230,11 +249,9 @@ in your file manager to see it. See [Saves](library.md#saves).
     ![Setup · Step 4/12: Found 271 games in NXRedux, a line per console with its game count, and Continue](../assets/screenshots/mobile/first-run-found-games.webp){ .nx-wide }
 
 !!! note "Pick a folder, not a root"
-    Android's picker can't use the storage root, the SD card root or the
-    Download folder. Pick or create a folder inside one of them, such as
-    `NXRedux`. With All files access, the app's own picker can use an SD
-    card's root, but not the phone's storage root, and can make a folder for
-    you with `X` **New folder**.
+    With **Pick another folder**, the app's picker can use an SD card's root,
+    but not the phone's storage root, and can make a folder for you with `X`
+    **New folder**.
 
 ## Without All files access
 
@@ -278,7 +295,9 @@ Everything you play is in the home folder, so a copy of it is a backup.
 - **Copy the folder.** Copy the whole home folder to a computer, and later to
   the new phone. Include the hidden `.userdata` folder: file managers and some
   computer tools skip hidden files unless you turn them on. On the new phone,
-  [pick that folder as the home folder](#choose-a-home-folder).
+  put it at the top of the phone's storage or the SD card as `NXRedux`, and
+  [setup uses it](#choose-a-home-folder); or choose it with **Pick another
+  folder**.
 
 Because the saves are in the home folder, uninstalling and reinstalling the
 app keeps them, as long as the home folder is your own and not
