@@ -158,7 +158,7 @@ Nothing of the player's is needed: no game, no BIOS, no firmware.
 **DS Download Play** is the first row of the Nintendo DS list, and a library
 with no DS games still gets a **Nintendo DS** console with just that row. The
 first time you open that empty console, NX Redux asks whether to keep it:
-**Hide** removes the row and the console. **Tools → Settings → Emulation →
+**Hide** removes the row and the console. **Apps → Settings → Emulation →
 DS Download Play** brings them back, and can also turn the row off when you
 have DS games.
 
@@ -178,6 +178,8 @@ have DS games.
     - It is our own app in place of the DS menu's Download Play, so a
       guest needs no files from a DS. Its downloads are kept for this
       phone only.
+    - A guest needs no **Local Wireless** setting: **DS Download Play** turns
+      it on by itself. Only the host's own game needs it on.
     - DS Download Play has no save states, resume point or achievements,
       and makes no Recents entry.
     - It shows the top screen alone until the game starts, then your
@@ -202,7 +204,7 @@ Nothing of the player's is needed: no game, no BIOS, no system files.
 **3DS Download Play** is the first row of the Nintendo 3DS list, and a
 library with no 3DS games still gets a **Nintendo 3DS** console with just
 that row. The first time you open that empty console, NX Redux asks whether
-to keep it: **Hide** removes the row and the console. **Tools → Settings →
+to keep it: **Hide** removes the row and the console. **Apps → Settings →
 Emulation → 3DS Download Play** brings them back, and can also turn the row
 off when you have 3DS games.
 
@@ -221,7 +223,9 @@ off when you have 3DS games.
     - A system message over the game, such as the USB prompt, keeps the
       session. Switching to another app ends it: the downloaded game can't
       rejoin its host.
-    - **Local Wireless** has to be on (Game Settings → Multiplayer).
+    - A guest needs no **Local Wireless** setting: **3DS Download Play** turns
+      it on by itself. Only the host's own game needs it on (Game Settings →
+      Multiplayer).
     - If you own the game too and have played it once on this phone, its
       Game Settings apply to the downloaded game, except the graphics, 3D resolution, layout and controls, which
       come from **3DS Download Play**'s own Game Settings.

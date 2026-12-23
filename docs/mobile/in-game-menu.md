@@ -110,8 +110,9 @@ With a controller:
 - `UP` from **Continue** moves onto the tab row. There `LEFT` / `RIGHT`
   step the tabs, and `DOWN` goes into the tab.
 - In a tab, `UP` / `DOWN` move between its rows, and `A` presses the
-  highlighted one: it turns a cheat or a patch on or off, changes a
-  player's controller, or opens an achievement's details.
+  highlighted one: it turns a cheat or a patch on or off, or opens an
+  achievement's details. On a player's row, `A` starts changing its
+  controller; see [Players](multiplayer.md#the-players-page).
 - `B` on another tab goes back to **Menu**.
 
 By touch, tap a tab, a cheat, a patch, a player row or an achievement.
@@ -271,15 +272,17 @@ The picture. The rows work as described in [Options rows](#options-rows).
 | **Bottom screen** | System default, Main screen, Second screen | System default | Picks the touch screen for this console, while a second screen is connected. See [Dual Screens & External Displays](dual-screen.md#for-one-console). |
 | **Screen Scaling** | Auto, Native, Aspect, Fullscreen | Auto | **Auto**: fills the room the game has, at its shape (see below). **Native**: integer scaling. **Aspect**: the core's aspect ratio. **Fullscreen**: fills the screen. |
 | **Screen Sharpness** | NEAREST, LINEAR, SHARP | NEAREST | **LINEAR** smooths lines. **SHARP** keeps pixels crisp and even when the picture isn't a whole multiple of the game's size. |
-| **Overlay** | None, or an overlay bundled for this console | None | A frame image drawn around the game. |
+| **Overlay** | None, or an overlay for this console | None | A frame image drawn around the game: one that comes with the app, or [your own](#your-own-overlays). |
 | **Offset screen X** / **Offset screen Y** | −64 to 64 | 0 | Move the game image by this many pixels. |
 | **Shaders** | | | Opens the [Shaders](#shaders) page: the shader, its input and its parameters. |
 | **Debug HUD** | Off, On | Off | Show frames per second, the core, the resolution and scaler information. |
 
-With **Pad skin** on, the skin sets the picture's size and place, so
-**Screen Scaling**, **Overlay**, the offsets and the Nintendo DS layout rows
-aren't listed. Turn [**Pad skin**](appearance.md#pad-skin) off to use them
-over a full-screen game.
+With **Pad skin** on, the skin sets the picture's size and place. **Screen
+Scaling** and **Overlay** then read **Unavailable**, with the lines **Turn
+Pad skin off to change scaling** and **Turn Pad skin off to use overlays**,
+and the offsets and the Nintendo DS layout rows aren't listed. Turn
+[**Pad skin**](appearance.md#pad-skin) off to use them over a full-screen
+game.
 
 **Auto** fits every console's picture to the room it has, at the game's
 shape, at whatever size that comes to. Only **Native** keeps the picture
@@ -311,6 +314,34 @@ screens have their own
       (`MD`), Game Gear, Atari Lynx and Neo Geo Pocket Color. None is shown
       until you pick one.
 
+### Your own overlays
+
+An overlay is a `.png` with a see-through opening in the middle. Put yours in
+`Overlays/`, in your [home folder](getting-started.md#choose-a-home-folder),
+in a folder named after the console's tag:
+
+```text
+Overlays/
+├── GBA/
+│   └── my-frame.png
+└── MD/
+    ├── 768p/
+    │   └── my-frame.png
+    └── 720p/
+        └── my-frame.png
+```
+
+They join the bundled ones in **Overlay**, by file name. The game's picture
+is placed inside the opening.
+
+??? info "More detail"
+
+    - A `.png` right in the console's folder is drawn as a 4:3 picture, on
+      every screen. For two shapes of one overlay, use the same file name in
+      `768p/` (4:3 and taller screens) and `720p/` (16:9 and other wide
+      screens). With only one of them, that one is used everywhere.
+    - Yours is used in place of a bundled overlay with the same name.
+
 ## Controls
 
 The controller, the console's own controls and the on-screen buttons.
@@ -327,6 +358,7 @@ The controller, the console's own controls and the on-screen buttons.
 | **Wii Controller**, **Motion Controls** | Nintendo Wii | See [Nintendo Wii & GameCube](emulators/wii-gamecube.md#wii) | Auto |
 | **Motion Controls** | Nintendo Wii U | On, Off. See [Motion](emulators/wii-u.md#motion) | On |
 | **Pad Opacity (landscape)** | Every console, with **Pad skin** off | 100%, 60%, 40%, 25% | 60% |
+| [**Touch Controls**](#touch-controls) | Every console | Show, Hide | Show |
 | **Adjust buttons** | Every console, while the on-screen buttons are drawn and no controller is connected | | |
 
 - **Controller Type** is the Sega pad the game sees.
@@ -336,6 +368,8 @@ The controller, the console's own controls and the on-screen buttons.
   [Button Mapping](controls.md#button-mapping).
 - **Pad Opacity (landscape)** is how opaque the see-through on-screen
   buttons are over the game.
+- **Touch Controls** shows or hides the on-screen buttons. See
+  [below](#touch-controls).
 - **Adjust buttons** opens the button layout editor over the paused game,
   for the layout you are playing on: move and resize the button groups, then
   go back to the menu. See
@@ -348,6 +382,27 @@ The controller, the console's own controls and the on-screen buttons.
     - **Adjust buttons** shows only with no controller connected, since a
       controller hides the on-screen buttons. It edits the pad skin's
       layout, or the see-through buttons' own layout with **Pad skin** off.
+
+### Touch Controls { #touch-controls }
+
+Set **Touch Controls** to **Hide** for a game you play by touching its
+screen, or one that needs no buttons. The pad and its skin go, and the game
+fills the screen, as with a controller connected.
+
+Open the menu with Android's Back. The game says so when it starts:
+**Touch controls hidden. Back opens the menu.** To bring the buttons back,
+set the row to **Show**. Keep your choice for this console or this game with
+[Save Changes](#save-changes).
+
+??? info "More detail"
+
+    - Your [touch shortcuts](controls.md#touch-shortcuts), and the DS and
+      3DS mic button, stay in the bottom corners of the screen.
+    - A DS, 3DS or Wii U game held upright uses the layout it has with a
+      controller.
+    - Stylus mode turns off: a touch goes straight to the touch screen.
+    - With a controller connected the row changes nothing, since the buttons
+      are hidden already.
 
 ## Gameplay
 
@@ -403,7 +458,7 @@ set it in [Game Settings](emulator-settings.md#game-settings) or
 
 **Options → Controls → Shortcuts** holds this console's or game's own
 [shortcuts](controls-settings.md#shortcuts), over the ones in
-**Tools → Settings → Controls → Shortcuts**: one row per
+**Apps → Settings → Controls → Shortcuts**: one row per
 shortcut, then **Touch button 1** to **Touch button 4**. A row ending in
 **(default)** follows Controls; once you change it, it is this console's or
 game's own.
@@ -432,7 +487,7 @@ As with every Options page, keep your changes with
 ## Turbo
 
 **Options → Controls → Turbo** holds this console's or game's own
-[turbo](controls-settings.md#turbo), over **Tools → Settings → Controls →
+[turbo](controls-settings.md#turbo), over **Apps → Settings → Controls →
 Turbo**: **Hold Turbo**, **Hold Turbo Button**, **Turbo Period**, **Turbo
 Duty Cycle** and the **Toggle Turbo** shortcuts. A row ending in
 **(default)** follows Settings; once you change it, it is this console's or
@@ -447,9 +502,11 @@ game's own.
 - Changes apply at once. Keep them with [Save Changes](#save-changes), for
   this console or this game.
 
-On Game Boy, Game Boy Color, Super Game Boy and Game Boy Advance, the page
-also has **TA / TB Turbo**: who fires the emulator's own turbo buttons. See
-[Game Boy & Game Boy Advance](emulators/game-boy.md#turbo).
+On Game Boy, Game Boy Color, Super Game Boy, Game Boy Advance, NES and Famicom
+Disk System, the page also has **TA / TB Turbo**: who fires the emulator's own
+turbo buttons. See [Game Boy & Game Boy Advance](emulators/game-boy.md#turbo)
+and [NES and Famicom Disk
+System](emulators/other-systems.md#nes-and-famicom-disk-system).
 
 With no controller connected, only the values are listed, under a line
 saying to connect a controller to bind buttons.
@@ -702,7 +759,7 @@ The running emulator's own settings, grouped into its categories. Only
 options that can change while the game runs are listed, and a line at the
 top says so. The rest apply when a game starts: set them in the game's
 [Game Settings](emulator-settings.md#game-settings), or for every game in
-**Tools → Settings → Emulation → Default settings**
+**Apps → Settings → Emulation → Default settings**
 ([Emulator Settings](emulator-settings.md)).
 
 ??? info "More detail"
@@ -727,7 +784,7 @@ To keep the cheats you turned on, use **Save Changes → Save for game**. See
 
     - With no cheats for the game, the tab says **No cheats for this game.**,
       in a box,
-      and how to add some: download them with **Tools → Cheats & Patches**, or
+      and how to add some: download them with **Apps → Cheats & Patches**, or
       add a RetroArch `.cht` file, named as the file it looked for, in
       `Cheats/<TAG>/`.
     - When a game's cheats come from several files, each row names its
@@ -742,7 +799,7 @@ To keep the cheats you turned on, use **Save Changes → Save for game**. See
 
 A PlayStation 2, GameCube or Wii game's patches are on the **Patches**
 [tab](#the-game-panel). For a PS2 game they are PCSX2's widescreen,
-no-interlacing, 60 FPS and fix patches, from **Tools → Cheats & Patches**. For
+no-interlacing, 60 FPS and fix patches, from **Apps → Cheats & Patches**. For
 a GameCube or Wii game they are Dolphin's own patches for the game (fixes,
 speed hacks, 60 FPS) and its built-in codes for 60 FPS and widescreen, which
 come with the app. Each patch has a switch: tap the row, or press `A` on it
@@ -782,7 +839,7 @@ To keep the patches you turned on, use
 ??? info "More detail"
 
     - With no patches for the game, the tab says **No patches for this game.**
-      On a PS2 game it adds how to download them with **Tools → Cheats &
+      On a PS2 game it adds how to download them with **Apps → Cheats &
       Patches**; Dolphin's come with the app, so a GameCube or Wii game has no
       download line.
     - Until the game's own code has started, the tab says **Loading the

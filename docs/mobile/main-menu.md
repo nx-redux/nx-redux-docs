@@ -1,14 +1,15 @@
 # Main Menu & Home
 
 The main menu is split into five tabs: **Home**, **Games**, **Consoles**,
-**Collections** and **Tools**. The app opens on Home, or on the first tab you
-have not hidden.
+**Collections** and **Apps**. The app opens on Home, or on the first tab you
+have not hidden. A page of [Android widgets](layouts.md#widgets) can sit to
+the left of Home.
 
 ![Home in Minimal on a first run: the Home, Games, Consoles, Collections and Tools tabs along the top with the Recent, Search and Layout icons at the right, Pick a game selected in the accent, and New and Not started games below as outlined names](../assets/screenshots/mobile/home.webp)
 
 Each tab and the game lists can be drawn in different styles, picked in
 [Menu Layouts](layouts.md): see [Home](#home), [Games](#games-tab),
-[Consoles](#consoles), [Collections](#collections), [Tools](#tools) and
+[Consoles](#consoles), [Collections](#collections), [Apps](#tools) and
 [Game lists](#game-lists).
 
 You can drive every screen with the on-screen pad, a controller or touch.
@@ -21,7 +22,7 @@ bottom row for the button hints and Home's pinned tools. The bottom row is
 dropped when it has nothing to show.
 
 ??? info "More detail"
-    - Home, Consoles, Collections, Tools and the game lists can each be a
+    - Home, Consoles, Collections, Apps and the game lists can each be a
       List, a Grid, a Carousel or Minimal (just the names).
     - While [Button hints](layouts.md#page-title-and-button-hints) is on,
       the hints start at the left of the bottom row. Beside Home's pinned
@@ -37,9 +38,9 @@ dropped when it has nothing to show.
     - On two screens the main menu stays on the bottom screen, and the top
       one shows the highlighted game's details. See
       [Dual Screens](dual-screen.md).
-    - In [Kids Mode](kids-mode.md) the menu is cut down: no Tools tab during
-      play time, an **Apps** tab with the allowed apps, no pinned tools on
-      Home, and a lock icon after **Search** for the parent's PIN.
+    - In [Kids Mode](kids-mode.md) the menu is cut down: during play
+      time the **Apps** tab holds only the allowed apps, there are no pinned
+      tools on Home, and a lock icon after **Search** opens the parent's PIN.
 
 ## Tabs
 
@@ -49,7 +50,7 @@ dropped when it has nothing to show.
 | [**Games**](#games-tab) | Every game from every console, A to Z |
 | [**Consoles**](#consoles) | One entry per system that has games in it |
 | [**Collections**](#collections) | Your own lists of games |
-| [**Tools**](#tools) | The built-in tools, Settings included |
+| [**Apps**](#tools) | The built-in tools, Settings included, the App Drawer and the Android apps you added |
 
 - **Switch tabs** with `L1` / `R1`, tap a tab, or swipe the page sideways.
   `Left` / `Right` switch tabs too.
@@ -72,8 +73,10 @@ dropped when it has nothing to show.
       takes a fresh press.
     - Swiping sideways switches tabs in List, Minimal and Grid. The page
       slides with your finger while the tabs and the icons stay put, and
-      the tab changes once you let go past a third of the way, or flick. A Carousel
-      swipe moves its row instead.
+      the tab changes once you let go past a third of the way, or flick.
+    - In a horizontal Carousel a swipe moves the row. Once the row rests on
+      its last card, swipe on to go to the next tab, or on its first card,
+      back to the previous one.
     - Touching and holding the tab row also opens a hidden tab. If a tab you
       are on goes away, the menu moves to the next tab.
 
@@ -140,7 +143,7 @@ Pick one in [Settings → Layouts → Home](layouts.md#home), with the
   every layout. When they don't all fit, the last place shows **+N**, which
   opens the **Pinned tools** sheet. `Down` from the page moves onto them.
 - **This month** and **Most played** cards (the [Stats](layouts.md#home-stats))
-  sit right after Continue in Grid and Carousel.
+  sit right after Continue in Grid, and to its left in Carousel.
 - **Play time** reads with when you last played, such as "3h 16m ·
   Yesterday".
 
@@ -195,11 +198,12 @@ your pinned games and the shelves.
 
 ![Home in Grid on a first run: the Pick a game card ringed in the accent, the name line "Welcome to NX Redux · 76 games ready" at the top, and the New and Not started games as square tiles, the others in grey](../assets/screenshots/mobile/home-layout-grid.webp)
 
-- **The name line** at the top names the selected item and why it is on
-  Home: "Continue playing", "Pinned", "Added 3 days ago", "Not started
-  yet", "Last played 3 weeks ago".
+- **The name line** at the top names the selected item and why it is on Home
+  (on a small screen, on a second line under the name): "Continue playing",
+  "Pinned", "Added 3 days ago", "Not started yet", "Last played 3 weeks ago".
 - **Art type** (Layouts → Home): **Square art** (default) or **Landscape
-  art**, which makes every game, and the stats cards, two squares wide.
+  art**, which makes every game, and the stats cards, two squares wide. On a
+  short screen the squares are smaller, so more fit in a row.
 - [Unselected art](appearance.md) in Appearance picks whether the other
   tiles are greyed.
 
@@ -225,7 +229,10 @@ The same games in one row, drawn as a game list's
 
 - Under the selection: its console in grey, its name in your accent, then
   why it is on Home.
-- The This month and Most played cards come before Continue.
+- The **All games**, **Most played** and **This month** cards sit to the left
+  of Continue. **All games** opens the [Games](#games-tab) tab. On a fresh install
+  none of them show: the row starts with **Pick a game**, which gives the
+  number of games itself.
 
 | Button | What it does |
 | --- | --- |
@@ -260,8 +267,9 @@ The default layout. Just the names, big, on plain black: no art, no cards.
 - **Pin a game:** press `MENU` on it in a game list and choose **Pin to Home**.
   **Unpin from Home** removes it again. On Home, `MENU` on the Continue card or a
   shelf game offers **Pin to Home**, and on a pinned game **Unpin from Home**.
-- **Pin a tool:** press `MENU` on it in the Tools tab and choose **Pin to
-  Home**. **Unpin from Home** removes it.
+- **Pin a tool or an app:** press `MENU` on it in the Apps tab and choose
+  **Pin to Home**. **Unpin from Home** removes it. An app can also be pinned
+  from the [App Drawer](launcher.md#android-apps).
 - You can pin up to **12** games. At the limit the app says
   "Pins are full (12). Unpin one first."
 - While [Kids Mode](kids-mode.md) is on, a tool's menu has no **Pin**, and
@@ -281,7 +289,7 @@ it has a game list's [title icons](#title-icons).
 | Button | What it does |
 | --- | --- |
 | `L1` / `R1` | Switch tabs |
-| `L2` / `R2` | Jump to the first game of the previous or next letter |
+| `L2` / `R2` | Jump to the first game of the previous or next letter. Hold it to keep going |
 | `Left` / `Right` | Switch tabs, as on the other tabs |
 | `A` **Resume** / **Open** | Launch the game |
 | `X` **Details** | Open the [Details panel](#details-panel) |
@@ -301,8 +309,8 @@ like the other [hidden tabs](#hidden-tabs).
     - The **Search** icon and `START` search every game here, not only this
       list, since the list already holds them all.
     - A ROM's `MENU` has the items of a [search result](#context-menus); an
-      Android game's has **Pin to Home** / **Unpin from Home** and its art
-      item.
+      Android game's has the items of the
+      [Android console](launcher.md#the-android-console).
     - With Button hints on, the hints sit in the bottom row: **Options**,
       **Netplay**, **Details**, then `R2` **Jump**.
     - `Left` / `Right` switch tabs as on any tab: always in List, Minimal
@@ -313,19 +321,19 @@ like the other [hidden tabs](#hidden-tabs).
 
 ## Consoles
 
-One entry per system that has games in it, each with its logo and how many
-games it holds. The tab is drawn in its style from
-[Layouts](layouts.md#consoles): **List**, **Grid**, **Carousel** (the
-default) or **Minimal**.
+One entry per system that has games in it, each with its logo. **Count** in
+[Layouts](layouts.md#consoles) also shows how many games it holds. The tab is
+drawn in its style from [Layouts](layouts.md#consoles): **List**, **Grid**,
+**Carousel** (the default) or **Minimal**.
 
 | Button | What it does |
 | --- | --- |
 | `A` **Open** | Open the console's [game list](#game-lists) |
-| `L2` / `R2` | Jump to the previous or next letter |
+| `L2` / `R2` | Jump to the previous or next letter. Hold it to keep going |
 | `SELECT` **Recent** | Open the [Game Switcher](game-switcher.md) |
 | `START` **Search** | [Search](#search) your games |
 
-Collections and Tools take the same buttons, and `MENU` adds their options.
+Collections and Apps take the same buttons, and `MENU` adds their options.
 `SELECT` + `Left` / `Right` switches the tab's layout, as on Home.
 
 ??? info "More detail"
@@ -346,13 +354,12 @@ the first.
     - Only a fresh press wraps: holding the button stops at the end.
     - Where more rows scroll in, the list fades out at that edge, with no
       scroll arrows. The highlight stays a row clear of the fade.
-    - Collections and Tools lists work the same way.
+    - Collections and Apps lists work the same way.
 
 ### Grid { #consoles-grid }
 
 Rows of console logos that scroll up and down, each in its own tile. The
-selected one is lit, with a ring round its tile; its name and game count sit
-at the top.
+selected one is lit, with a ring round its tile; its name sits at the top.
 
 ![Consoles tab in Grid style: console logos on tiles, Arcade selected with a ring and "Arcade · 1 game" at the top, the others in grey](../assets/screenshots/mobile/consoles-grid.webp)
 
@@ -369,7 +376,7 @@ at the top.
       selection stays a row clear of the edge.
     - The logos are sized by how much of the tile they cover, so wide and
       tall logos look the same size.
-    - Collections and Tools in Grid work the same way, with each
+    - Collections and Apps in Grid work the same way, with each
       collection's name and each tool's icon in place of a logo.
 
 ### Carousel { #consoles-carousel }
@@ -382,7 +389,7 @@ controller, and its neighbours to the sides.
 The Consoles and Home Carousels, and a game list's Carousel, can also run
 **down** the screen instead of across: set **Orientation** in
 [Layouts](layouts.md) to **Vertical** (a game list's and Home's to
-**Vertical left** or **Vertical right**). The Collections and Tools
+**Vertical left** or **Vertical right**). The Collections and Apps
 Carousels always run across.
 
 - `Up` / `Down` move through the items, wrapping as a [List](#consoles-list) does.
@@ -423,7 +430,8 @@ and `Down` wrap as a [List](#consoles-list) does.
 
 ## Collections
 
-Your own lists of games, each with its name and game count. The tab appears
+Your own lists of games, each with its name, and its game count with
+**Count** on in [Layouts](layouts.md#collections). The tab appears
 once you have a collection, and `A` **Open** opens its
 [game list](#game-lists). By default it is Minimal; pick its style in
 [Layouts](layouts.md#collections). The styles work as on
@@ -451,7 +459,7 @@ To build one from a game list:
 
 1. Press `MENU` on a game.
 2. Choose **Add to collection**.
-3. Pick an existing collection, or **New Collection…** to make one and name
+3. Pick an existing collection, or **New collection…** to make one and name
    it.
 
 ![Ace Combat 5's menu in the PlayStation 2 list, with Add to collection selected](../assets/screenshots/mobile/add-to-collection.webp)
@@ -466,17 +474,23 @@ library.
       space between neighbours stays the same, so short and long names sit
       evenly along the row.
 
-## Tools
+## Apps { #tools }
 
-The built-in tools, each with its icon: **RetroAchievements**,
-**Game Tracker**, **Artwork**, **Cheats & Patches**, **Device Sync** and
-**Settings**, and **Apps** with every Android app on the phone, plus any
-apps you add to Tools from there (see
-[Android apps](launcher.md#android-apps)). By default it is a Grid; pick
-its style in [Layouts](layouts.md#tools). The styles work as on
+The built-in tools and your Android apps, each with its icon, in this order:
+
+1. **App Drawer**, with every Android app on the phone. See
+   [App Drawer](launcher.md#android-apps).
+2. The Android apps you added from the App Drawer, A to Z.
+3. The built-in tools: **Artwork & Metadata**, **Cheats & Patches**,
+   **Device Sync**, **Game Tracker** and **RetroAchievements**.
+4. **NX Settings**, the app's own [settings](settings.md). These pages write
+   it as **Apps → Settings**.
+
+By default the tab is a Grid; pick its style in
+[Layouts](layouts.md#tools). The styles work as on
 [Consoles](#consoles), except that the Grid's tiles are icons alone, one
-size on every screen: the selected tool's name and place sit in the name
-line at the top. When every tool fits on the screen, the Grid uses the
+size on every screen: the selected tool's name sits in the name line at the
+top. When every tool fits on the screen, the Grid uses the
 fewest columns that fill the rows in view, and centres the rows. With more
 tools than fit, every row is full and the rest scroll.
 
@@ -500,33 +514,35 @@ tools than fit, every row is full and the rest scroll.
 
 `A` **Open** opens the tool. `MENU` on a tool, or a long press, offers **Pin
 to Home** or **Unpin from Home**, which puts it in Home's
-[bottom row](#pinning-games-and-tools).
+[bottom row](#pinning-games-and-tools). On an Android app you added it also
+offers **Remove from Apps**.
 
 ![The RetroAchievements tool's menu with Pin to Home, over the Tools grid with RetroAchievements named at the top](../assets/screenshots/mobile/tool-menu.webp)
 
 The tools have their own pages: [RetroAchievements](retroachievements.md),
-[Game Tracker](game-tracker.md), [Artwork](artwork.md),
+[Game Tracker](game-tracker.md), [Artwork & Metadata](artwork.md),
 [Cheats & Patches](cheats.md), [Device Sync](device-sync.md) and
 [Settings](settings.md).
 
 ??? info "More detail"
     - In the Carousel each tool is only as wide as its icon, and the space
       between neighbours stays the same.
-    - RetroAchievements, Artwork, Cheats & Patches and Device Sync open in
-      the same look as Settings: large words at the bottom left under a
-      small title.
+    - RetroAchievements, Artwork & Metadata, Cheats & Patches and Device Sync
+      open in the same look as Settings: large words at the bottom left under
+      a small title.
     - On two screens a tool opens on the bottom screen.
-    - In [Kids Mode](kids-mode.md) the Tools tab is hidden during play
-      time. In the parent's full menu it gains a **Lock Kids Mode** row.
+    - During [Kids Mode](kids-mode.md)'s play time this tab is hidden, and an
+      **Apps** tab with only the allowed apps takes its place. In the
+      parent's full menu this tab starts with **Lock Kids Mode**.
 
 ## Game lists
 
 Opening a console or a collection shows its games. The page title names the
-console or collection, e.g. **Sega Genesis**, and the selected game's place
-("20 / 28"). The list is drawn in the game lists' layout from
-[Layouts → Games](layouts.md#games-tab): **List**, **Grid**, **Carousel**
-(the default) or **Minimal**. It is the same for every game list. Game
-names leave out the region and version text in brackets.
+console or collection, e.g. **Sega Genesis**. With **Count** on in Layouts it
+also gives the selected game's place, such as "20 / 28". The list is drawn in
+the game lists' layout from [Layouts → Games](layouts.md#games-tab): **List**,
+**Grid**, **Carousel** (the default) or **Minimal**. It is the same for every
+game list. Game names leave out the region and version text in brackets.
 
 The selected game's details (genre, year, publisher), achievements and
 play time ("3h 16m · Yesterday") show in a Carousel's caption and in a
@@ -551,8 +567,9 @@ auto-save from the beginning, choose **Play from start** in its menu.
 **Jumping through a long list.** `L1` / `R1` work in every layout. They step
 through the games by first letter: names starting with a digit or a symbol
 come first, then `A` to `Z`, then names starting with an accented letter.
-`Left` / `Right` move by as many games as the screen shows, and stop at the
-first and last game. Hold either button to keep going.
+Hold one to go on letter by letter; it stops at the first and the last
+letter. `Left` / `Right` move by as many games as the screen shows, and stop
+at the first and last game. Hold either one to keep going.
 
 ??? info "More detail"
     - The genre shows as pills, and **Game** for a game with none. The
@@ -568,8 +585,8 @@ first and last game. Hold either button to keep going.
       **Select** and `B` **Back** are the first to go.
     - `L1` / `R1` jump only in a console's list. Recently Played, a
       collection, Hidden games and search results aren't in name order, so
-      there they do nothing. On the [Games](#games-tab) tab `L2` / `R2`
-      jump instead.
+      there they do nothing. On the main menu's tabs `L2` / `R2` jump
+      instead.
     - In Grid and in a horizontal Carousel, `Left` / `Right` move one game.
     - `L1` from inside a letter goes to the start of the letter before it,
       as on the handheld.
@@ -589,8 +606,9 @@ filling the background or in a box on the right (see
 Rows of square tiles (or two-square-wide tiles with **Art type** on
 Landscape art), scrolling up and down as on [Consoles](#consoles-grid). The
 selected tile is ringed and in colour; the others are grey. The name line at
-the top gives the selected game's name in your accent, its place, and its
-details on a second line.
+the top gives the selected game's name in your accent, with its
+details on a second line. **Count** in
+[Layouts](layouts.md#games-tab) adds its place in the list.
 
 ![Game Boy Advance list in Grid style: Advance Wars ringed and in colour, its name in the accent with "1 / 22" and its details at the top, the other games in grey](../assets/screenshots/mobile/game-list-grid.webp)
 
@@ -688,9 +706,13 @@ Icons sit at the right of the top row:
       **Grid**, **Carousel**, **Minimal**), then the layout's own rows:
       **Orientation**, **Art type** and **Backdrop** for a Carousel, **Art
       type** for a Grid, **List art** for a List.
-    - **Home**, **Consoles**, **Collections** and **Tools** have a
+    - **Home**, **Consoles**, **Collections** and **Apps** have a
       **Layout** icon too, for that tab's own layout. Only Home's and
       Consoles' Carousels turn vertical.
+    - On a small screen (a 3.5" handheld), and on any phone held upright, only
+      the **Layout** icon shows, on the main menu too, so the words keep
+      their room. `SELECT` and `START` still open Recent and Search, and `X`
+      the Details panel.
     - [Top row](layouts.md#top-row) in Layouts hides any of the icons.
     - Without a touchscreen, `SELECT`, `START`, `X` and Layouts stand in
       for them.
@@ -747,7 +769,7 @@ switch between them.
     - The box on the screenshot follows the game lists'
       [Art type](layouts.md#backdrop-art) when it is a box kind.
     - Tapping the selected game's name or info line opens the panel too.
-    - The panel is at least 360 dp wide and never more than 80% of the
+    - The panel is at least 360 dp wide and never more than 90% of the
       screen it slides over. A long text fades at the edge where more
       scrolls in.
     - With the **Details icon** hidden in Layouts, `X` still opens it, and
@@ -755,42 +777,47 @@ switch between them.
 
 ## Context menus
 
-Press `MENU` on a game to see what you can do with it. The menu depends on
-where the game is listed. Its items come in named groups: **Play**,
-**Organise**, **Set up** and **This list**.
+Press `MENU` on a game to see what you can do with it. The menu slides in
+from the right, and depends on where the game is listed.
+
+A menu of five items or more has two tabs: **Quick**, with what you use most,
+and **More**, with the rest. `Left` / `Right`, `L1` / `R1` or a tap switch
+tabs, and `Up` / `Down` move through a tab's items. A shorter menu is one
+list, with no tabs.
 
 ![Ace Combat 5's context menu in the PlayStation 2 list: Play from start under Play; Pin to Home, Add to collection, Hide game and Rename under Organise; Game Settings and Change art under Set up](../assets/screenshots/mobile/context-menu.webp)
 
-| Group | Item | What it does |
+| Tab | Item | What it does |
 | --- | --- | --- |
-| Play | **Play from start** | Start the game from the beginning instead of its auto-save. Shown first when the game has one |
-| Play | **Netplay** | Play the game with another device. See [Netplay](netplay.md) |
-| Organise | **Pin to Home** / **Unpin from Home** | Pin the game to Home, or take it off |
-| Organise | **Add to collection** | Add the game to a collection, or start a new one |
-| Organise | **Hide game** | Hide the game from its list |
-| Organise | **Rename** | Change the name the list shows |
-| Set up | **Game Settings** | This game's own emulator settings. See [Emulator Settings](emulator-settings.md) |
-| Set up | **Fetch art** | Download art for this game. See [Artwork](artwork.md) |
-| Set up | **Change art** | Pick this game's pictures from every source, in place of **Fetch art** once the game has art. See [Change art](artwork.md#change-art) |
-| Set up | **Emulator** | Pick which emulator runs this game. See [Emulators](emulators/index.md) |
-| Set up | **Details** | Open the [Details panel](#details-panel). Shown only while its icon is hidden |
-| This list | **Remove from collection** | Take the game out of the collection you are in |
+| Quick | **Play from start** | Start the game from the beginning instead of its auto-save. Shown first when the game has one |
+| Quick | **Netplay** | Play the game with another device. See [Netplay](netplay.md) |
+| Quick | **Pin to Home** / **Unpin from Home** | Pin the game to Home, or take it off |
+| Quick | **Game Settings** | This game's own emulator settings. See [Emulator Settings](emulator-settings.md) |
+| Quick | **Fetch art** | Download art for this game. See [Artwork](artwork.md) |
+| Quick | **Change art** | Pick this game's pictures from every source, in place of **Fetch art** once the game has art. See [Change art](artwork.md#change-art) |
+| More | **Add home screen icon** | Put the game on your phone's own home screen. See [Games on the phone's home screen](launcher.md#home-screen-icons) |
+| More | **Add to collection** | Add the game to a collection, or start a new one |
+| More | **Hide game** | Hide the game from its list |
+| More | **Rename** | Change the name the list shows |
+| More | **Emulator** | Pick which emulator runs this game. See [Emulators](emulators/index.md) |
+| More | **Details** | Open the [Details panel](#details-panel). Shown only while its icon is hidden |
+| More | **Remove from collection** | Take the game out of the collection you are in |
 
-- **Hidden games** are listed in **Tools → Settings → Library → Hidden
+- **Hidden games** are listed in **Apps → Settings → Library → Hidden
   games**. Press `A` **Unhide** there to bring one back.
 - **Unassigned games** are files in an extra ROM folder that the app could
-  not match to a system. Open them from **Tools → Settings → Library →
+  not match to a system. Open them from **Apps → Settings → Library →
   Unassigned games**, and use **Console** to say which system a game belongs
   to. See [Library & ROM folders](library.md).
 
 ??? info "More detail: which items show where"
     | List | Items |
     | --- | --- |
-    | A console | **Play from start** when the game has an auto-save, **Netplay**, then **Pin to Home**, **Add to collection**, **Hide game**, **Rename**, then **Game Settings**, **Fetch art** (or **Change art**), and **Emulator** on systems with more than one emulator |
+    | A console | **Play from start** when the game has an auto-save, **Netplay**, **Pin to Home**, **Add home screen icon**, **Add to collection**, **Hide game**, **Rename**, **Game Settings**, **Fetch art** (or **Change art**), and **Emulator** on systems with more than one emulator |
     | A collection | The same, with **Remove from collection** at the end |
     | [Search](#search) results and the [Games](#games-tab) tab | The same as a console |
     | Unassigned games | **Hide game**, **Rename**, **Console** |
-    | The Android console | **Pin to Home** / **Unpin from Home**, then **Fetch art** or **Change art** |
+    | The Android console | **Pin to Home** / **Unpin from Home**, **Rename**, **Fetch art** or **Change art**, then **Remove from Android games** |
 
     - **Pin to Home** and **Unpin from Home** are offered only while the
       Home tab is shown.
@@ -804,11 +831,12 @@ where the game is listed. Its items come in named groups: **Play**,
       hints hidden, or **Netplay hint** hidden in
       [Layouts](layouts.md#page-title-and-button-hints)), **Netplay** leads
       the menu, right after **Play from start**.
-    - A group's name sits above its first item. A menu whose items are all
-      one group shows no names.
-    - A long menu shows as two columns when the screen is wide enough. The
-      columns break between two groups, so no group is split. `Left` /
-      `Right` move between the columns. `Up` / `Down` loop round the items.
+    - **Quick** also takes **Add to collection** when it would hold fewer
+      than four items without it.
+    - **Add home screen icon** is left out in [Kids Mode](kids-mode.md), while
+      NX Redux is the phone's home screen, and with a launcher that can't add
+      icons.
+    - `Up` / `Down` loop round the tab's items.
     - The menu scrolls only when the screen is too short for it.
     - The Android console holds the Android games you added. See
       [Launcher Mode & Android Games](launcher.md).
@@ -820,7 +848,8 @@ where the game is listed. Its items come in named groups: **Play**,
 
 When you hide a tab in [Layouts](layouts.md#showing-and-hiding-tabs), `MENU`
 on any item of the main menu ends with an entry for each hidden tab
-(**Games**, **Consoles**, **Collections** or **Tools**), under **Set up**. Pick one to open that tab over
+(**Games**, **Consoles**, **Collections** or **Apps**). With **Quick** and
+**More** tabs, they are at the end of **More**. Pick one to open that tab over
 the current one; `B` returns.
 
 ![Home with the Collections tab hidden, only Home, Games, Consoles and Tools along the top: Dragon Ball Z - Budokai Tenkaichi 3's menu with Play from start, Pin to Home and Collections, Collections selected](../assets/screenshots/mobile/hidden-tabs-menu.webp)

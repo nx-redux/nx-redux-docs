@@ -371,7 +371,7 @@ each time a game starts.
 ## Pad skin
 
 With no controller connected, [**Pad skin**](../appearance.md#pad-skin) in
-**Tools → Settings → Appearance** decides how a 3DS game is drawn:
+**Apps → Settings → Appearance** decides how a 3DS game is drawn:
 
 - **On** (default): the skin frames the game like a 3DS, the top screen
   above the touch screen, with the buttons around them. On a phone in

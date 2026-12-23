@@ -78,14 +78,16 @@ play.
 
 ![The Players tab in Dragon Ball Z: Budokai Tenkaichi 3's in-game menu: Player 1 and Player 2 both Empty](../assets/screenshots/mobile/in-game-players.webp){ .nx-wide }
 
-| Row | Value | `LEFT` / `RIGHT`, or a tap |
+| Row | Value | Change it to |
 | --- | --- | --- |
-| **Player 1** to **Player 4** | The controller's name, **Empty**, or the name with **(disconnected)** | Pick another connected controller, or **Empty**. Picking a controller another player has swaps the two players. |
+| **Player 1** to **Player 4** | The controller's name, **Empty**, or the name with **(disconnected)** | Another connected controller, or **Empty**. Picking a controller another player has swaps the two players. |
+
+- **With a controller:** press `A` on a row to start changing it, step
+  through the choices with `LEFT` / `RIGHT`, then press `A` or `B` to stop.
+- **By touch:** each tap on a row steps it to the next choice.
 
 ??? info "More detail"
 
-    - A tap on a row, or `A` on it, steps it to the next choice, as `RIGHT`
-      does.
     - The tab is hidden in a [netplay](netplay.md) match, where each device
       is one player.
     - Under the rows, the in-game menu's tab reads **Close the menu, then
@@ -119,7 +121,7 @@ controller and it gets the same player back. The other players carry on.
 ## Rumble
 
 Each player's rumble goes to their own controller. **Game rumble** in
-[**Tools → Settings → Controls**](controls-settings.md) sets the strength for
+[**Apps → Settings → Controls**](controls-settings.md) sets the strength for
 everyone.
 
 ??? info "More detail"

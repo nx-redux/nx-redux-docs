@@ -120,23 +120,18 @@ or the mic started from the panel bring it back too.
 ## Home on wide and large screens
 
 Home lays itself out for the screen's shape. In portrait and on most
-screens it looks as in [Main Menu](main-menu.md#home). In landscape the
-first one or two pinned games sit beside the Continue card.
+screens it looks as in [Main Menu](main-menu.md#home). A wider screen fits
+more squares in a row, and a large screen has room for more on one page.
 
 ??? info "More detail"
     On every screen the order is the same: the Continue card, your pinned
-    games, your pinned tools, then the [shelves](#shelves). The pinned
-    tools are cards the size of a pinned game's, on the same columns: the
-    tool's icon over an abstract picture, its name at the bottom left.
-    Every pinned tool shows.
+    games, then the [shelves](#shelves). Your pinned tools are small icons
+    in the bottom row.
 
-    **Landscape:** Continue and the first one or two pinned games fill the
-    first screen; the rest come below, a scroll away. A narrow landscape
-    phone has no games beside Continue.
-
-    **Large face:** a landscape screen at least 840 × 480 dp, such as an
-    unfolded Galaxy Z Fold or a tablet. The pinned games and tools go four
-    to a row, and each shelf shows up to four games in one row.
+    **Large screens:** a tablet or an unfolded Galaxy Z Fold, at least
+    800 × 600 dp with no pad skin. Home in Grid fits six games across, and a
+    panel at the bottom holds your pinned tools and the **This month** and
+    **Most played** chips.
 
 ### Shelves
 
@@ -156,13 +151,11 @@ started**, **Pick up again**), each with its own row under **Layouts → Home
 → Shelves**.
 
 ??? info "More detail"
-    - Shelves show in portrait and landscape alike. Each shelf shows only
-      when it has games, and a game is never on two shelves, the shelves
-      filling in the order of the table. A shelf holds at most 4 games; Grid
-      Home in landscape shows as many whole rows as fit within that.
-    - Each shelf has its name as a label above it; on Carousel and List Home
-      each game wears it as a badge or tag instead. A **Most played** game's
-      badge is its play time.
+    - Each shelf shows only when it has games, and a game is never on two
+      shelves: they fill in the order of the table. A shelf holds up to 4
+      games in Grid and up to 3 in the other layouts.
+    - Each game says why it is there: beside its name at the top in Grid, as
+      a tag after its name in List.
     - The game on the Continue card, your pinned games, Unassigned games and
       Android games are left off the shelves.
     - A hidden shelf takes no games, so the shelves after it can show them.
@@ -201,7 +194,7 @@ values directly everywhere.
 
 ### Settings
 
-**Tools → Settings** shows its sections on the left and the selected
+**Apps → Settings** shows its sections on the left and the selected
 section's page on the right. Moving through the sections previews each page.
 
 ### RetroAchievements

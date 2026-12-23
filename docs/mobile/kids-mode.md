@@ -10,12 +10,12 @@ Games open only in the play times. Outside them your kid sees large tiles
 of the apps you allowed, and nothing else in NX Redux opens without your
 PIN.
 
-It is made to keep a young child who taps around out of the games, Tools
-and Settings. It is not a device lock: see [Limits](#limits).
+It is made to keep a young child who taps around out of the games, the
+App Drawer and Settings. It is not a device lock: see [Limits](#limits).
 
 ## Turn it on
 
-Turn **Tools → Settings → Kids Mode → Kids Mode** On. First-run setup
+Turn **Apps → Settings → Kids Mode → Kids Mode** On. First-run setup
 offers the same on its last step, **Who's this for?**: choose **My kids**.
 
 The first time, a short **Kids Mode setup** follows:
@@ -63,7 +63,7 @@ away: on a locked day the tiles come up at once.
 
 ## Settings
 
-**Tools → Settings → Kids Mode** holds everything setup asked:
+**Apps → Settings → Kids Mode** holds everything setup asked:
 
 | Row | What it does |
 | --- | --- |
@@ -131,8 +131,8 @@ A notification reads **Kids Mode is on** while the guard watches.
 In a play time, or a timed unlock you gave, your kid gets the main menu
 with these differences:
 
-- **No Tools tab.** Settings and the Apps drawer are out of reach with it.
-- **An Apps tab** holds the allowed apps, as the same large tiles.
+- **The Apps tab** holds only the allowed apps, as the same large tiles.
+  The built-in tools, Settings and the App Drawer are out of reach.
 - **A lock icon** sits after Search at the top of the main menu's pages. It
   asks for your PIN.
 - **Game menus are shorter.** `MENU` on a game offers only what plays it
@@ -163,7 +163,7 @@ After the PIN, a sheet offers:
 | Choice | What it does |
 | --- | --- |
 | **30 min**, **1 hour**, **2 hours**, **Rest of today** | Under **Let them play**: games open for that long, counted from now. **Rest of today** lasts until midnight. |
-| **Open full menu** | The whole menu, Tools and Settings included, for you. |
+| **Open full menu** | The whole menu, the App Drawer and Settings included, for you. |
 | **Kids Mode settings** | The full menu, opened on **Settings → Kids Mode**. |
 
 ![The sheet after the parent's PIN: Let them play with 30 min, 1 hour, 2 hours and Rest of today, then For you with Open full menu and Kids Mode settings](../assets/screenshots/mobile/kids-unlock-sheet.webp){ .nx-wide }
@@ -176,14 +176,15 @@ time and an unlock overlap, games close at the later of the two ends.
 
 While you have the full menu, an amber bar sits above every page: **Back to
 Kids Mode** on the left, **Kids Mode is active** on the right. The tab row
-keeps the **Apps** tab beside the others.
+keeps your kid's **Apps** tab, just before your own **Apps** tab with the
+tools and Settings.
 
 ![The full menu in Kids Mode: the amber bar with Back to Kids Mode and Kids Mode is active above Home, and Home, Games, Consoles, Apps and Tools tabs](../assets/screenshots/mobile/kids-parent-bar.webp){ .nx-wide }
 
 - Tap **Back to Kids Mode** to hand the device back. A timed unlock you
   gave keeps running.
-- With a controller, use **Lock Kids Mode**, the first row in **Tools**. It
-  also ends a timed unlock.
+- With a controller, use **Lock Kids Mode**, the first row in your **Apps**
+  tab. It also ends a timed unlock.
 - The full menu ends by itself after 5 minutes without input, or when the
   screen turns off.
 
@@ -232,7 +233,8 @@ Kids Mode is a guard for a young child, not a lock on the device.
 - **It needs NX Redux as the home app.** If another launcher becomes the
   home app, Home leaves NX Redux and the lock can't bring your kid back.
 - **The guard runs only while games are closed.** In a play time Kids Mode
-  hides Tools, Settings and the Apps drawer, but doesn't watch other apps.
+  hides the built-in tools, Settings and the App Drawer, but doesn't watch
+  other apps.
 - **Without Usage access there is no guard,** and without Alarms &
   reminders the lock can come a few minutes late.
 - **An allowed app is trusted.** What your kid does inside it, a browser's

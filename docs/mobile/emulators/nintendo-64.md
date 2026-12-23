@@ -42,10 +42,23 @@ Nintendo console: the button printed `A` is the N64's `A`.
 - `MENU`, or `SELECT` + `START`, still opens the
   [in-game menu](../in-game-menu.md).
 
+### Button Mapping
+
+To move a Nintendo 64 button to another key, use **Options → Controls →
+Button Mapping**. The rows are `A`, `B`, **C-Up**, **C-Down**, **C-Left**,
+**C-Right**, `L`, `R` and `Z`.
+
+**C-Up** and **C-Right** start on **None**: the right stick gives all four C
+buttons, as the dimmed **C buttons** row says. On a controller without a
+right stick, or if you'd rather press a key, give them one.
+
 ??? info "More detail"
-    To move any N64 button to another key, such as **C-Left** or `Z`, use
-    **Options → Controls → Button Mapping**; see
-    [Button Mapping](../controls.md#button-mapping).
+    - `R2`, `L3` and `R3` do nothing by default, so they are free to take a C
+      button. A trigger works as well as any other key.
+    - Give **C-Up** or **C-Right** a key another button uses, and that button
+      goes to **None**. **Reset to default** puts every row back.
+    - See [Button Mapping](../controls.md#button-mapping) for where to find
+      the page and how to bind a key.
 
 ## Rumble
 

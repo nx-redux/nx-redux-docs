@@ -76,21 +76,21 @@ it.
       **Cable Link**, which reads **Cable Link runs mGBA on both devices**.
     - **Wi-Fi settings** shows with the line **Connect to Wi-Fi first**.
     - For a Game Boy Advance game the menu first reads **Reading the
-      game...** while it works out how the game links.
+      game…** while it works out how the game links.
 
 ### Hosting
 
 The host's screen shows the phone's name and address and **Waiting for
-player...**. The other device must be on the same Wi-Fi. When a player
+player…**. The other device must be on the same Wi-Fi. When a player
 connects, the game starts. `B` **Cancel** stops hosting.
 
-![Hosting over Wi-Fi: the phone's name and IP address (blurred), “Other device must be on the same Wi-Fi”, “Waiting for player...” and Cancel](../assets/screenshots/mobile/netplay-host.webp)
+![Hosting over Wi-Fi: the phone's name and IP address (blurred), “Other device must be on the same Wi-Fi”, “Waiting for player…” and Cancel](../assets/screenshots/mobile/netplay-host.webp)
 
 ??? info "More detail"
 
     - The screen stays on while it waits.
     - When a player connects, the status reads **Player connected**, then
-      **Sending saves...**.
+      **Sending saves…**.
     - If a joiner is turned away, such as one on another emulator, the host
       keeps waiting for the next one.
 
@@ -101,13 +101,13 @@ on the same network, phones and handhelds alike, such as **Contra III - The
 Alien Wars (192.168.1.23)**. Press `A` on the host to join. `B` goes back to
 the menu.
 
-![Select Host over the game list, reading “Searching for hosts...”](../assets/screenshots/mobile/netplay-join.webp)
+![Select Host over the game list, reading “Searching for hosts…”](../assets/screenshots/mobile/netplay-join.webp)
 
 ??? info "More detail"
 
-    - After `A`, the screen reads **Connecting...**, then **Receiving
-      saves...**, then **Connected - starting game...**.
-    - The list reads **Searching for hosts...** until a host shows up. After
+    - After `A`, the screen reads **Connecting…**, then **Receiving
+      saves…**, then **Connected - starting game…**.
+    - The list reads **Searching for hosts…** until a host shows up. After
       two minutes with none it says **No host found.**
 
 ### Different versions of one game
@@ -146,7 +146,7 @@ play the Game Boy Advance's real link cable.
 3. If they don't connect, open the USB notification on one phone and switch
    **USB controlled by** to the other phone.
 
-![Hosting over USB Cable: “Connect the phone to the handheld's bottom port, or to another phone.” and “Starting USB link...”](../assets/screenshots/mobile/netplay-usb.webp)
+![Hosting over USB Cable: “Connect the phone to the handheld's bottom port, or to another phone.” and “Starting USB link…”](../assets/screenshots/mobile/netplay-usb.webp)
 
 - **Android asks once to allow a VPN.** It only carries the cable link.
   Turn off any other always-on VPN app first: it blocks the cable.
@@ -306,8 +306,8 @@ Legend of Zelda: Four Swords, Pokémon Ruby with Sapphire, and so on.
    The two games can differ, as two cartridges on one cable can.
 2. Both set **Connection** to **Cable Link**.
 3. One picks **Host Game**, the other **Join Game** and then the host.
-4. The phones swap games and saves (**Sending game...** / **Receiving
-   game...** with a percentage), and the game starts on both.
+4. The phones swap games and saves (**Sending game…** / **Receiving
+   game…** with a percentage), and the game starts on both.
 
 Each phone runs both players' Game Boy Advances on mGBA, whichever emulator
 the folder uses, and only button presses cross the network.
@@ -342,7 +342,7 @@ settings → mGBA**, under **Cable Link**:
     - mGBA's page is listed in Default settings even when gpSP is your Game
       Boy Advance emulator.
     - The two phones compare their games as they play. If they drift apart
-      the screen reads **Syncing...** while the host's game is copied over.
+      the screen reads **Syncing…** while the host's game is copied over.
     - `B` and Android's Back never leave a session: use the in-game menu.
 
 ## Saves
@@ -439,10 +439,10 @@ the room after 60 seconds: see
 
 | Notice | What it means |
 | --- | --- |
-| **Waiting for the other player... (N s)** | The other device stopped sending. The match ends if it doesn't come back within 30 seconds. |
+| **Waiting for the other player… (N s)** | The other device stopped sending. The match ends if it doesn't come back within 30 seconds. |
 | **Other player paused (N s)** | The other player opened their menu or left the app. |
 | **Netplay ended** | The other player left or the connection was lost. You keep playing on your own. |
-| **Syncing...** | Cable Link: the two games drifted apart and the host's is being copied over. |
+| **Syncing…** | Cable Link: the two games drifted apart and the host's is being copied over. |
 
 ??? info "More detail"
 

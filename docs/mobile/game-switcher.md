@@ -4,9 +4,9 @@ The Game Switcher shows your recent games, ready to resume any of them where
 you left off. Open it with `SELECT` (**Recent**) on the main menu or in a game
 list, or tap the **Recent** icon at the top right.
 
-It has two layouts, picked in
-[**Tools → Settings → Layouts → Game Switcher → Layout**](layouts.md#game-switcher-layout):
-**Full screen** (the default) and **List**.
+It has two layouts, picked in [**Apps → Settings → Layouts → Game Switcher →
+Layout**](layouts.md#game-switcher-layout): **Full screen** (the default) and
+**List**.
 
 ??? info "More detail"
 
@@ -21,7 +21,8 @@ Each game fills the screen with its picture, with its name, console and place
 in the list, such as **1 / 23**. The info line above the hints shows its
 play time and when you last played it, its achievements, and its genre,
 year and publisher, as the Game Switcher's
-[Info](layouts.md#game-info) rows in Layouts pick.
+[Info](layouts.md#game-info) rows in Layouts pick. When the screen is too
+narrow for the whole line beside the hints, it is left out.
 
 - `LEFT` / `RIGHT`, or a swipe, move between games.
 - `A` **Resume**, or a tap on the picture, continues the game.
@@ -70,7 +71,7 @@ rows.
         2. its screenshot,
         3. its generated abstract picture.
 
-    - With no recent games, the List shows the same **No Recents** screen as
+    - With no recent games, the List shows the same **No recents** screen as
       Full screen.
 
 ## The picture
@@ -88,14 +89,14 @@ art comes from.
     1. the screenshot of its resume point,
     2. that box kind, then its 3D box art, its 2D box art, then its wheel,
        shown in a case,
-    3. **No Preview**.
+    3. **No preview**.
 
 ## Play time and achievements
 
 The info line follows **Layouts → Game Switcher → Info** (Details,
 Achievements, Play time) and
 [**Button hints**](layouts.md#page-title-and-button-hints) in
-**Tools → Settings → Layouts**, in both layouts.
+**Apps → Settings → Layouts**, in both layouts.
 
 ??? info "More detail"
 
@@ -124,7 +125,7 @@ PICO-8 is the exception for now (see [Emulators](emulators/index.md#limits)).
 ## Only resumable games are listed
 
 The switcher lists only recent games that can be resumed. With none, it shows
-**No Recents** and **Play a game to see it here**. Android games are never
+**No recents** and **Play a game to see it here**. Android games are never
 listed. With [Save on quit](emulator-settings.md#save-on-quit-and-a-resumes)
 off, it lists every recent game instead, and `A` starts them fresh.
 

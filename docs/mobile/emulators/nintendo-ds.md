@@ -277,8 +277,8 @@ microphone:
 - **Don't allow**: the game hears a made-up blow instead, so blowing puzzles
   can still be passed. The app doesn't ask again.
 
-Change your answer later in
-**Tools → Settings → Library → [Microphone access](../library.md#microphone-access)**.
+Change your answer later in **Apps → Settings → Library → [Microphone
+access](../library.md#microphone-access)**.
 
 The Mic is off each time a game starts, and is not saved.
 
@@ -297,7 +297,7 @@ The Mic is off each time a game starts, and is not saved.
 ## Pad skin
 
 With no controller connected, [**Pad skin**](../appearance.md#pad-skin) in
-**Tools → Settings → Appearance** decides how a DS game is drawn:
+**Apps → Settings → Appearance** decides how a DS game is drawn:
 
 - **On** (default): the skin frames the game like a DS, the top screen
   above the touch screen, with the buttons around them. On a phone in

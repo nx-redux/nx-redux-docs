@@ -128,7 +128,7 @@ to go back a page.
       menu**: **Pad skin** On or Off, and its **Pad theme**. See
       [Pad skin](appearance.md#pad-skin).
     - Then a page each for the **Home**, **Consoles**, **Collections** and
-      **Tools** layouts: **Layout**, with **Orientation** or **Art type**
+      **Apps** layouts: **Layout**, with **Orientation** or **Art type**
       where the layout has them, and a picture that follows your choice.
 
     ![Setup · Step 11/18: Home layout, with Layout Minimal, Continue, and a picture of the layout](../assets/screenshots/mobile/first-run-layout-home.webp){ .nx-wide }
@@ -151,7 +151,7 @@ to go back a page.
 
     ![Setup · Step 18/18: Ready, player one, with Press Start](../assets/screenshots/mobile/first-run-ready.webp){ .nx-wide }
 
-Everything setup asks can be changed later in **Tools → Settings**.
+Everything setup asks can be changed later in **Apps → Settings**.
 
 ??? info "More detail"
     - After the welcome, the page title counts the steps, such as
@@ -173,7 +173,7 @@ access**, which makes the library faster:
 - Select the row, turn the switch on in Android's page, then come back.
 - Choose **Continue** to go on, with or without it.
 
-Change it later in **Tools → Settings → Library → All files access**.
+Change it later in **Apps → Settings → Library → All files access**.
 
 ??? info "More detail: what All files access is for"
     The app uses it to read your library faster, to show its own folder
@@ -222,6 +222,7 @@ You can add these yourself, and the app makes some when it needs them:
 | Folder or file | What it is |
 | --- | --- |
 | `Shaders/` | Your own [shaders](in-game-menu.md#your-own-shaders) |
+| `Overlays/<TAG>/` | Your own [overlays](in-game-menu.md#your-own-overlays), a folder per console |
 | `Textures/N64/` | [Nintendo 64](emulators/nintendo-64.md) texture packs |
 | `Logs/` | Log files, while the [Debug log](about.md#debug-log) is on |
 | `kids-mode.flag` | There while [Kids Mode](kids-mode.md#forgotten-pin) is on |
@@ -278,7 +279,7 @@ still add extra ROM folders.
     files access and a home folder of your own.
 
 Turn All files access off later and the app switches to this folder. The
-**All files access** row in **Tools → Settings → Library** says so, and the
+**All files access** row in **Apps → Settings → Library** says so, and the
 games and saves in your own home folder are out of reach until
 you turn the access back on. Then the app goes back to your home folder by
 itself.
@@ -340,7 +341,7 @@ Right after the home folder, the app asks **Add a ROMs folder?**
   moved.
 - Choose **Skip** to go on without one.
 
-You can add more folders later in **Tools → Settings → Library → Add ROM
+You can add more folders later in **Apps → Settings → Library → Add ROM
 folder**. See [Library & ROM folders](library.md).
 
 ## Android games
@@ -354,9 +355,9 @@ When the app finds games installed on your phone, the last folder step asks
   the Consoles tab.
 - Choose **Not now** to leave them out.
 
-The question is asked once. Change the list any time in **Tools → Settings
-→ Library → Android games**. See
-[Launcher Mode & Android Games](launcher.md).
+The question is asked once. Add more later from **Apps → App Drawer**: press
+`MENU` on an app and pick **Add to Android games**. See
+[Launcher Mode & Android Games](launcher.md#android-games).
 
 ??? info "More detail"
     On an install that already has a library, the question can show once as a

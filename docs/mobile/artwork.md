@@ -1,16 +1,16 @@
 # Artwork
 
-**Tools → Artwork & Metadata** fetches box art and screenshots for your games, and
+**Apps → Artwork & Metadata** fetches box art and screenshots for your games, and
 each game's [info](#game-info): its synopsis, genre, year and publisher. It
 works through your whole library in the background, and you can keep playing
 while it runs.
 
-![Tools → Artwork & Metadata: a small Artwork & Metadata label with Fetch missing details (lit), Fetch by console and Settings as large words at the bottom left](../assets/screenshots/mobile/artwork.webp){ .nx-wide }
+![Apps → Artwork & Metadata: a small Artwork & Metadata label with Fetch missing details (lit), Fetch by console and Settings as large words at the bottom left](../assets/screenshots/mobile/artwork.webp){ .nx-wide }
 
 The page opens with the actions as large words at the bottom left, under a
 small **Artwork & Metadata** label. While a fetch runs or is paused, a line at the top
 of the page shows how far it is. `A` opens
-a word and `B` goes back to Tools. The words are:
+a word and `B` goes back to the Apps tab. The words are:
 
 | Row | What it does |
 | --- | --- |
@@ -575,7 +575,7 @@ another kind when one is missing.
     | **The box** in Backdrop | The box, drawn in a case. A wheel keeps its own shape. Without any, an empty case. |
     | **List art**, with a boxed kind | The same chain, starting from the picture List art names |
     | **The game panel** header | The same chain. Without any, the console's logo. |
-    | **The [Game Switcher](game-switcher.md)**, when a game has no resume screenshot | The same chain. Without any, **No Preview**. |
+    | **The [Game Switcher](game-switcher.md)**, when a game has no resume screenshot | The same chain. Without any, **No preview**. |
 
     Portrait art comes after the boxes in each chain.
 
@@ -584,8 +584,7 @@ another kind when one is missing.
     | Place | What it shows |
     | --- | --- |
     | **Home's Continue card** | The game's last frame, then the screenshot |
-    | **[RetroAchievements](retroachievements.md)** game list | The screenshot, then the 3D box art, then the 2D cover |
-    | **[Game Tracker](game-tracker.md)** | The 3D box art, then the 2D cover, then the screenshot |
+    | **[RetroAchievements](retroachievements.md)** game list and **[Game Tracker](game-tracker.md)** | The square art, then the 2D cover, the screenshot, then the 3D box art |
 
     - Android games keep their screenshot as the last fallback for a box and
       the game panel header.

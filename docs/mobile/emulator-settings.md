@@ -1,6 +1,6 @@
 # Emulator Settings
 
-**Tools → Settings → Emulation → Default settings** opens **Emulator Settings**. It
+**Apps → Settings → Emulation → Default settings** opens **Emulator Settings**. It
 sets each emulator's options for a whole console, without starting a game
 first.
 
@@ -92,9 +92,9 @@ What you set here is the console's setting, the same as the in-game menu's
       screen**: **System default**, **Main screen** or **Second screen**. See
       [Dual Screens & External Displays](dual-screen.md#for-one-console).
     - **Screen Scaling**, **Screen Sharpness**, **Overlay**, the offsets,
-      **Pad Opacity (landscape)** and **Debug HUD** are in the in-game menu
-      only. Keep them for the console with **Save Changes → Save for
-      console** there.
+      **Pad Opacity (landscape)**, **Touch Controls** and **Debug HUD** are in
+      the in-game menu only. Keep them for the console with **Save Changes →
+      Save for console** there.
     - The in-game [Emulator](in-game-menu.md#emulator) page leaves out the
       options that only take effect when a game starts.
     - When the app cannot read an emulator's options outside a game,
@@ -115,7 +115,7 @@ Each row follows the level under it until you change it, and reads
 1. The game's own setting, from Game Settings or the in-game
    **Save Changes → Save for game**.
 2. The emulator's, from this page or **Save Changes → Save for console**.
-3. **Tools → Settings → Controls → Turbo**, for every console.
+3. **Apps → Settings → Controls → Turbo**, for every console.
 
 So a game can change only its **Turbo Period**, and still follow a
 **Hold Turbo Button** you change later in Settings.
@@ -124,9 +124,10 @@ So a game can change only its **Turbo Period**, and still follow a
     - The settings are per emulator, not per console. Game Boy Advance on
       gpSP (`GBA`) and on mGBA (`MGBA`) keep their own turbo, and a game
       played on both has its own settings on each.
-    - On Game Boy, Game Boy Color, Super Game Boy and Game Boy Advance the
-      page also has **TA / TB Turbo**. See
-      [Game Boy & Game Boy Advance](emulators/game-boy.md#turbo).
+    - On Game Boy, Game Boy Color, Super Game Boy, Game Boy Advance, NES and
+      Famicom Disk System the page also has **TA / TB Turbo**. See [Game Boy &
+      Game Boy Advance](emulators/game-boy.md#turbo) and [NES and Famicom Disk
+      System](emulators/other-systems.md#nes-and-famicom-disk-system).
     - The other shortcuts are set for a console or a game in the in-game
       [Options → Controls → Shortcuts](in-game-menu.md#shortcuts).
 
@@ -180,7 +181,7 @@ the game, and choose **Game Settings**. The same page opens over the list, for t
 
 ## Save on quit and A resumes
 
-Two switches in **Tools → Settings → Emulation**, both **On** by default,
+Two switches in **Apps → Settings → Emulation**, both **On** by default,
 decide how games pick up where you left them.
 
 | Row | On (the default) | Off |
@@ -210,7 +211,7 @@ game, not only those it can resume. Your battery saves are kept either way.
 
 ## Pause when unfocused
 
-Whether a game pauses while another app takes over is set in **Tools →
+Whether a game pauses while another app takes over is set in **Apps →
 Settings → System → Pause when unfocused**. See
 [System](about.md#pause-when-unfocused).
 
@@ -219,7 +220,7 @@ The second screen has its own section in Settings: see
 
 ## Default emulators
 
-Some consoles can run on more than one emulator. **Tools → Settings →
+Some consoles can run on more than one emulator. **Apps → Settings →
 Emulation → Default emulators** picks the emulator for a game with
 no emulator of its own.
 

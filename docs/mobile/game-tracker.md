@@ -1,6 +1,6 @@
 # Game Tracker
 
-**Tools → Game Tracker** shows how long you have played each game. The app
+**Apps → Game Tracker** shows how long you have played each game. The app
 records every play session on its own, with nothing to set up.
 
 ![Game Tracker: 1m 52s in the title, then each game with its box art, total, average session and play count, from Kirby - Nightmare in Dream Land down](../assets/screenshots/mobile/game-tracker.webp){ .nx-wide }

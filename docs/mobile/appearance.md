@@ -1,6 +1,6 @@
 # Appearance
 
-**Tools → Settings → Appearance** sets the look of the app: the pad skin,
+**Apps → Settings → Appearance** sets the look of the app: the pad skin,
 the colours and where the on-screen buttons sit. The menu
 styles have their own category, [Layouts](layouts.md).
 
@@ -137,7 +137,7 @@ setting's value. It shows on the Settings pages, a game's
 [in-game menu](in-game-menu.md).
 
 - **Auto** (default) uses a dark shade of the Accent; its circle shows that
-  shade with an **A**. With the White accent, Auto gives Teal.
+  shade with an **A**. With the White accent, Auto gives **Graphite**.
 - Or pick one of nine dark colours, shown as swatches: **Teal**, **Red**,
   **Rust**, **Bronze**, **Moss**, **Navy**, **Plum**, **Wine** and
   **Graphite**. Text on them is light.

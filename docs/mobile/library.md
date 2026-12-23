@@ -42,7 +42,7 @@ out of an extra folder.
 
 ## Settings → Library
 
-**Tools → Settings → Library** shows what the library holds and every folder
+**Apps → Settings → Library** shows what the library holds and every folder
 it reads, in one list.
 
 ![Settings, with Library open beside the sections: the counts with Rescan, Home folder, + Add ROM folder (selected), All files access, Microphone access, Saves and Android games](../assets/screenshots/mobile/settings-library.webp){ .nx-wide }
@@ -58,7 +58,6 @@ it reads, in one list.
 | **Saves** | Save formats, and export or import your saves. See [Saves](#saves). |
 | **Import BIOS** | Copy BIOS files in from a folder, files, a zip or RetroArch. See [Import BIOS](#import-bios). |
 | **Clear Download Play data** | Shows the space the games kept from DS and 3DS Download Play take. `A` asks, then deletes them; each downloads again the next time you join it. See [DS Download Play](local-wireless.md#ds-download-play). |
-| **Android games** | How many apps are in the Android console. Opens the picker. See [Launcher Mode & Android Games](launcher.md#android-games). |
 | **Unassigned games** | Only when some games have no console. Shows how many, and opens their list. See [Unassigned games](#unassigned-games). |
 | **Hidden games** | Only when some games are hidden. Shows how many, and opens their list: `A` on a game shows it again. |
 
@@ -163,7 +162,7 @@ the app.
 
 ## Import BIOS
 
-**Tools → Settings → Library → Import BIOS** copies BIOS files into your
+**Apps → Settings → Library → Import BIOS** copies BIOS files into your
 home folder's `Bios/<CONSOLE>/` folders, each under the name its emulator
 reads. You can still put them in `Bios/` by hand; see
 [BIOS files](emulators/index.md#bios-files).
@@ -215,7 +214,7 @@ why. `A` or `B` on **Done** goes back to Library.
 
 ## Unassigned games
 
-Games the app couldn't match to a console are listed under **Tools →
+Games the app couldn't match to a console are listed under **Apps →
 Settings → Library → Unassigned games**. The row shows only while there are
 some. They don't show on the main menu.
 
@@ -265,13 +264,14 @@ Roms/Dreamcast (DC)/
 ## Android games as a console
 
 Android games you add show as an **Android** console on the Consoles tab.
-Add them on first setup, or later in **Tools → Settings → Library →
-Android games**. See [Launcher Mode & Android Games](launcher.md).
+Add them on first setup, or later from **Apps → App Drawer**: press `MENU` on
+the app and pick **Add to Android games**. See
+[Launcher Mode & Android Games](launcher.md#android-games).
 
 ## Rescanning
 
 After adding or removing games outside the app, use **Rescan** in
-**Tools → Settings → Library**.
+**Apps → Settings → Library**.
 
 If you take out an SD card, the games from extra folders on it are left out
 until the card is back. Nothing is lost.
@@ -350,7 +350,7 @@ and `.userdata/` for the rest. Without All files access, they are in
 `Android/media/com.nxredux.mobile/`. See
 [Getting Started](getting-started.md#choose-a-home-folder).
 
-**Tools → Settings → Library → Saves** sets how saves are named, and copies
+**Apps → Settings → Library → Saves** sets how saves are named, and copies
 them out and back in:
 
 | Row | Values | Default | What it does |
@@ -363,7 +363,7 @@ them out and back in:
 
 A line under the page's title says where your saves are kept.
 
-**Tools → Settings → Library → Saves → Export saves** writes one zip of
+**Apps → Settings → Library → Saves → Export saves** writes one zip of
 your saves, states and slot pictures, which unzips onto a handheld card as it
 is.
 
@@ -376,7 +376,7 @@ Nothing in the app deletes a ROM.
 
 ### Import saves
 
-**Tools → Settings → Library → Saves → Import saves** copies saves into the
+**Apps → Settings → Library → Saves → Import saves** copies saves into the
 app. First-run setup offers the same choices on its **Bring your saves** step.
 
 | Option | Reads |
@@ -451,7 +451,8 @@ there, and each file it skipped, with the reason.
     - Pinned games, recents and play time are kept in the home folder's
       `.userdata/shared/`. Hidden games are kept in
       `.userdata/android/hidden.txt`, so they stay on this phone and don't
-      sync. Hidden games can be shown again from **Tools → Settings → Library → Hidden games**.
+      sync. Hidden games can be shown again from **Apps → Settings → Library →
+      Hidden games**.
     - Cores keep the battery save in memory while you play. The file in
       `Saves/<TAG>/` is updated after each save write and when you quit.
       Save states are kept per emulator, in `.userdata/shared/<TAG>-<core>/`.

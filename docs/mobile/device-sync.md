@@ -1,6 +1,6 @@
 # Device Sync
 
-**Tools → Device Sync** moves your progress between the phone and an NX Redux
+**Apps → Device Sync** moves your progress between the phone and an NX Redux
 handheld (TrimUI Brick, Brick Pro or Smart Pro S), over a USB-C cable or
 Wi-Fi. It works the same way as the handheld's
 [Device Sync](../handheld/apps/device-sync.md), and the two talk to each
@@ -36,7 +36,7 @@ one wins.
    **same Wi-Fi network**.
 2. Close any running game. Device Sync won't start while a game is open,
    and no game starts while a sync runs.
-3. Open **Tools → Device Sync** on both devices.
+3. Open **Apps → Device Sync** on both devices.
 4. Pick **Sync via cable** (the default) or **Sync via Wi-Fi**, the same on
    both devices, and press `A` **Start**. The devices look for each other.
 5. When they have found each other, the phone asks **Sync with the device
@@ -45,7 +45,7 @@ one wins.
    same way, then press `A` **Sync**. `B` **Cancel** goes back without
    copying anything.
 
-![Tools → Device Sync: Sync with your handheld, the Sync ROMs switch Off, then Sync via cable and Sync via Wi-Fi](../assets/screenshots/mobile/device-sync.webp){ .nx-wide }
+![Apps → Device Sync: Sync with your handheld, the Sync ROMs switch Off, then Sync via cable and Sync via Wi-Fi](../assets/screenshots/mobile/device-sync.webp){ .nx-wide }
 
 While it runs, the page shows each step and file. When it ends, it shows how
 many files each side got, such as **Sync complete: 12 files received, 5
@@ -105,6 +105,9 @@ Sync** notification. A stopped sync keeps the files it already copied.
     - Both devices send and receive in the same session, so one run brings
       both up to date. A second run right after copies almost nothing.
     - A file missing on one device is copied over.
+    - An empty save on the handheld never replaces a save on this phone. The
+      end then says how many were not copied, such as **1 empty save on the
+      handheld was not copied: this phone's save is kept.**
     - Save states only work with the emulator that made them; states for an
       emulator the other device doesn't have are copied but unused.
     - macOS leftovers (`._*` files, `.DS_Store`) are skipped, and so are

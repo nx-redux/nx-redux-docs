@@ -10,7 +10,7 @@ pick a game, play. Home keeps your last game, this month's play and your
 pinned favourites one press away, and you can switch any of it off, down to a
 [five-game screen](handheld/guide/five-game-menu.md). Underneath, standalone
 emulators, netplay, achievements, media tools and more wait in the Tools tab
-and pause menus until you ask for them.
+(**Apps** on Android) and pause menus until you ask for them.
 
 ![NX Redux on Home in the Minimal layout: the Home, Games, Consoles, Collections and Tools tabs along the top, Pick a game selected in the accent, and the New and Not started games below as outlined names](assets/screenshots/mobile/home.webp)
 

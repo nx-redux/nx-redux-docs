@@ -1,12 +1,12 @@
 # RetroAchievements
 
 NX Redux for Android supports [RetroAchievements](https://retroachievements.org/),
-with offline play. **Tools → RetroAchievements** is the home for the feature:
+with offline play. **Apps → RetroAchievements** is the home for the feature:
 sign in, browse your achievements and change its settings there. Once you are
 signed in, game lists also show a game's achievements in a
 [panel](#on-game-lists).
 
-![Tools → RetroAchievements in two panes: the username (blurred), 48 points and the last sync time, then Profile (highlighted), Achievements, Sync now and Settings on the left, and the profile on the right](../assets/screenshots/mobile/ra-home.webp){ .nx-wide }
+![Apps → RetroAchievements in two panes: the username (blurred), 48 points and the last sync time, then Profile (highlighted), Achievements, Sync now and Settings on the left, and the profile on the right](../assets/screenshots/mobile/ra-home.webp){ .nx-wide }
 
 The page looks like [Settings](settings.md). Under a small
 **RetroAchievements** label it shows your username, your points and when you
@@ -36,7 +36,7 @@ last synced, then its rows as large words: **Profile**, **Achievements**,
 You need a free [retroachievements.org](https://retroachievements.org/)
 account.
 
-1. Open **Tools → RetroAchievements → Settings**.
+1. Open **Apps → RetroAchievements → Settings**.
 2. Choose **Sign in**, enter your **Username** and **Password**, and choose
    **Sign in**. You type on the [NX keyboard](about.md#keyboard): `SELECT`
    goes to the next field and `START` signs in.
