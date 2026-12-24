@@ -1,13 +1,13 @@
 # Settings
 
-Open **Tools → Settings** for the app's settings. They are split into seven
+Open **Apps → Settings** for the app's settings. They are split into seven
 sections, or eight while a second screen is connected.
 
 ![Settings: the sections Library, Emulation, Appearance, Layouts, Controls, Second screen, Kids Mode and System as a block of words at the bottom left, Library in the accent, with Library's rows previewed on the right](../assets/screenshots/mobile/settings.webp){ .nx-wide }
 
 | Section | What it holds |
 | --- | --- |
-| [**Library**](library.md#settings-library) | Your games and consoles with **Rescan**, the home folder, your ROM folders, All files access, **Saves**, **Import BIOS**, **Clear Download Play data**, Android games, and the Unassigned and Hidden games |
+| [**Library**](library.md#settings-library) | Your games and consoles with **Rescan**, the home folder, your ROM folders, All files access, **Saves**, **Import BIOS**, **Clear Download Play data**, and the Unassigned and Hidden games |
 | [**Emulation**](emulator-settings.md) | **Default emulators**, **Default settings** for each emulator's options, **GPU driver**, **Save on quit**, **A resumes**, and the **DS Download Play** and **3DS Download Play** switches |
 | [**Appearance**](appearance.md) | Pad skin, Pad theme, Accent, Secondary accent, Button layout and Unselected art |
 | [**Layouts**](layouts.md) | Each tab's layout, page title and info, the top row, the button hints and the Game Switcher |

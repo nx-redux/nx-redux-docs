@@ -1,6 +1,6 @@
 # Controls settings
 
-**Tools → Settings → Controls** sets how strong the vibration is, your
+**Apps → Settings → Controls** sets how strong the vibration is, your
 in-game shortcuts and turbo, and which controller buttons are `SELECT`, `START` and
 `MENU`. The rows work as on every [Settings](settings.md#buttons) page:
 `Left` / `Right` step a value, and `A` or a tap flips a switch or picks a
@@ -43,7 +43,7 @@ Which consoles rumble, and the Nintendo 64's Rumble Pak: see
 ## Button layout
 
 Moves and resizes the on-screen buttons, for one console at a time. Open it
-from **Tools → Settings → [Appearance](appearance.md#button-layout) → Button
+from **Apps → Settings → [Appearance](appearance.md#button-layout) → Button
 layout**, or during a game from the in-game menu's **Options → Controls →
 Adjust buttons**. The Appearance row reads **Custom** once any console has a
 change, and `A` opens its page:
@@ -121,11 +121,10 @@ overlap to the eye, and two buttons' touch areas never overlap.
 
 ## Shortcuts
 
-Actions you can run during play: from a controller button or a `MENU` +
-button combination, or from up to four touch buttons on the on-screen pad.
-Out of the box no controller button is bound, and **Touch button 3** and
-**Touch button 4** are **Save State** and **Load State**. Every console and
-game uses these, unless its in-game
+Actions you can run during play: from a controller button or a `MENU` + button
+combination, or from up to four touch buttons on the on-screen pad. Out of the
+box nothing is set: no controller button is bound, and every touch button is
+**None**. Every console and game uses what you set here, unless its in-game
 [Options → Controls → Shortcuts](in-game-menu.md#shortcuts) page sets its own.
 The turbo shortcuts are on the [Turbo](#turbo) page.
 
@@ -189,8 +188,8 @@ button to the game.
 ### Touch buttons
 
 **Touch button 1** to **Touch button 4** each put a button on the on-screen
-pad for one action. **None** leaves it off the pad. A hold action works
-while your finger stays on it, and a toggle flips with each tap.
+pad for one action. **None**, the default, leaves it off the pad. A hold
+action works while your finger stays on it, and a toggle flips with each tap.
 
 - With a [pad skin](controls.md#pad-skins), all four sit in the row under
   the skin's screen.
@@ -208,14 +207,19 @@ Move the row with the other buttons in [Button layout](#button-layout).
       action, which reads **Turbo A**, **Turbo B** and so on. See
       [Turbo](#turbo).
     - Two touch buttons can have the same action.
+    - A one-screen console's skin with no touch button set has no row: the
+      game's screen takes its room.
+    - On a [second screen](dual-screen.md#shortcuts) the game panel shows
+      **Save** and **Load** tiles while **Touch button 1** and **Touch
+      button 2** are **None**.
     - The touch buttons are hidden during a netplay match. While a game's
       [local wireless](local-wireless.md) is on, the save, load, fast
       forward, rewind and reset buttons are hidden.
 
 ### Clear all
 
-Sets every shortcut to **None** and takes every touch button off the pad,
-**Save State** and **Load State** included. It asks first. The turbo
+Sets every shortcut to **None** and takes every touch button off the pad. It
+asks first. The turbo
 shortcuts stay: the [Turbo](#turbo) page has its own reset. With no
 controller connected, it still clears the hidden shortcut rows.
 
@@ -256,9 +260,12 @@ one game.
       pressed the whole time.
     - Turbo is off during a [netplay](netplay.md) match and a link session,
       so the players stay in step.
-    - Game Boy, Game Boy Color and Game Boy Advance already have turbo
-      buttons of their own. See
-      [Game Boy & Game Boy Advance](emulators/game-boy.md#turbo).
+    - Game Boy, Game Boy Color, Super Game Boy, Game Boy Advance, NES and
+      Famicom Disk System already have turbo buttons of their own. To fire
+      those at your **Turbo Period** and **Turbo Duty Cycle**, use **TA / TB
+      Turbo** on the console's Turbo page. See
+      [Game Boy & Game Boy Advance](emulators/game-boy.md#turbo) and
+      [NES and Famicom Disk System](emulators/other-systems.md#nes-and-famicom-disk-system).
 
 ## System buttons
 

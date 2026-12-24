@@ -33,7 +33,7 @@ game; see [Local Multiplayer](multiplayer.md).
 ### Pad skins
 
 A skin comes in seven colours, picked with
-[**Pad theme**](appearance.md#pad-theme) in **Tools → Settings →
+[**Pad theme**](appearance.md#pad-theme) in **Apps → Settings →
 Appearance**: **NX Carbon** (the default), **NX Onyx**, **NX Obsidian**,
 **NX Plasma**, **NX Ember**, **NX Volt** and **NX Tide**.
 [**Pad skin**](appearance.md#pad-skin) on the same page turns the skin on
@@ -44,8 +44,8 @@ screen such as the Galaxy Z Fold's cover screen, the unfolded Fold and
 tablets, and every console has its own buttons in them (see
 [Each console's buttons](#each-consoles-buttons)).
 
-- A row of [touch shortcuts](#touch-shortcuts) sits under the skin's
-  screen.
+- The [touch shortcuts](#touch-shortcuts) you set sit in a row under the
+  skin's screen.
 - The [in-game menu](in-game-menu.md) opens inside the skin's screen.
 - A touch on the skin's screen reaches the game, so a Nintendo DS or 3DS
   touch screen works as it is drawn.
@@ -72,8 +72,8 @@ tablets, and every console has its own buttons in them (see
 
 In landscape the skin is one handheld held sideways: the screen in the
 middle, the d-pad or stick in the left grip and the face buttons in the
-right grip, with the shoulder buttons above them. The touch shortcuts sit
-under the screen. Where the window is tall enough, the small buttons
+right grip, with the shoulder buttons above them. The touch shortcuts you
+set sit under the screen. Where the window is tall enough, the small buttons
 (`MENU`, `SELECT`, `START` and the like) stack in a column on each side.
 
 ![The landscape pad skin round Sonic & Knuckles: the screen in the middle with the SAVE and LOAD shortcuts under the game, and a grip of buttons either side](../assets/screenshots/mobile/pad-landscape.webp){ .nx-wide }
@@ -116,13 +116,17 @@ The menus have no on-screen pad: you use them by touch.
 
 Up to four touch buttons sit in a row under the skin's screen, each for an
 action you choose in
-[**Shortcuts**](controls-settings.md#touch-buttons). Out of the box the row
-has **Save** and **Load**, for the save state slot you used last.
+[**Controls → Shortcuts**](controls-settings.md#touch-buttons), such as
+**Save State** and **Load State**. Out of the box none is set.
+
+- With none set there is no row: the game's screen takes its room too. The
+  DS, 3DS and Wii U skins keep the row for **SWAP**.
 
 - A hold action works while your finger stays on it; a toggle lights while
   it is on.
-- The row hides while the in-game menu is open, and during a
-  [netplay](netplay.md) match.
+- The row hides while the in-game menu is open. During a
+  [netplay](netplay.md) match the buttons hide too, and their room stays
+  empty.
 - While a game's [local wireless](local-wireless.md) is linked with
   another device, save, load, fast forward, rewind and reset are hidden.
 - On the DS and 3DS, **SWAP** sits in the middle of the row, between your
@@ -138,6 +142,10 @@ whole screen. Two things stay on screen, see-through, in the bottom corners:
   [mic button](emulators/nintendo-ds.md#microphone).
 
 They hide while the in-game menu is open.
+
+To get the same full screen with no controller, set
+[**Touch Controls**](in-game-menu.md#touch-controls) to **Hide** in the
+in-game menu.
 
 ![Mario Kart DS full screen with a controller connected: the round mic button at the bottom left and the Save and Load pills at the bottom right](../assets/screenshots/mobile/pad-corner-buttons.webp){ .nx-wide }
 
@@ -199,7 +207,7 @@ console doesn't have:
 
 ### Pad themes
 
-**Pad theme** in **Tools → Settings → [Appearance](appearance.md#pad-theme)**
+**Pad theme** in **Apps → Settings → [Appearance](appearance.md#pad-theme)**
 picks the skin's colour, in portrait and landscape, in the menus and in
 games:
 
@@ -271,20 +279,23 @@ It opens from three places:
 
 | Where | What it sets |
 | --- | --- |
-| **Tools → Settings → Emulation → Default settings**, the emulator, then **Controls → Button Mapping** | The console's mapping. See [Emulator Settings](emulator-settings.md#an-emulators-settings). |
+| **Apps → Settings → Emulation → Default settings**, the emulator, then **Controls → Button Mapping** | The console's mapping. See [Emulator Settings](emulator-settings.md#an-emulators-settings). |
 | A game's context menu → **Game Settings**, then **Controls → Button Mapping** | That game's mapping. See [Game Settings](emulator-settings.md#game-settings). |
 | The in-game menu's **Options → [Controls](in-game-menu.md#controls) → Button Mapping** | The game you are playing. Changes apply at once; keep them with [Save Changes](in-game-menu.md#save-changes), **Save for console** or **Save for game**. |
 
 The page has a row for each console button, by the console's own name, such
 as `×` `○` `□` `△` on PlayStation or **C-Left** on Nintendo 64, with the
-controller key that does it.
+controller key that does it. On Nintendo 64, **C-Up** and **C-Right** start
+on **None**: the right stick does them (see
+[Nintendo 64](emulators/nintendo-64.md#button-mapping)).
 
 ![Settings, Emulation, Sony PlayStation (PS) › Button Mapping at its defaults: × on A, ○ on B, □ on X, △ on Y, then L1, R1 and L2 on their own keys](../assets/screenshots/mobile/button-mapping-ps.webp){ .nx-wide }
 
 - Select a row, then press the key to bind to it. These keys can be bound:
   `A`, `B`, `X`, `Y`, `L1`, `R1`, `L2`, `R2`, `L3` and `R3`.
-- Binding swaps: the key that had the job takes the row's old key, so every
-  button keeps a key.
+- Binding swaps: the button that had the key takes the row's old key, so
+  every button keeps a key. Only a Nintendo 64 row on **None** has no key to
+  give: the button that had the key goes to **None**.
 - While a row waits for a key, `B` binds like any other key. Use Back (the
   system back) or tap the screen to cancel. A key that can't be bound
   leaves the row waiting, and its line names the keys that can.
@@ -312,6 +323,7 @@ be bound, and no other row can take them:
 | Nintendo DS | `SELECT` + `L1` swaps screens, `SELECT` + `R1` stylus, `SELECT` + `LEFT` / `RIGHT` previous or next layout, `SELECT` + `UP` / `DOWN` inset corner |
 | Nintendo 3DS | `SELECT` + `LEFT` / `RIGHT` layout, `SELECT` + `L1` swaps screens, `SELECT` + `R1` stylus |
 | Nintendo Wii U | `SELECT` + `LEFT` / `RIGHT` layout, `SELECT` + `L1` swaps screens |
+| Nintendo 64 | The right stick is the C buttons |
 | Every console | `SELECT` + `START` opens the in-game menu |
 
 ??? info "More detail"
@@ -366,7 +378,7 @@ or the Sega [Controller Type](emulators/sega.md#controller-type)
 
 The app vibrates in two ways: a tick under your thumb on the on-screen pad,
 and the game's own rumble. Set how strong each one is, or turn it off, in
-[**Tools → Settings → Controls**](controls-settings.md).
+[**Apps → Settings → Controls**](controls-settings.md).
 
 ### Pad vibration
 
@@ -452,8 +464,8 @@ saves). To feel a game's rumble:
 | `SELECT` | Open the [Game Switcher](game-switcher.md). The main menu's hint reads **Recent**. |
 | `START` | On the main menu, [search](main-menu.md#search) your games. In a game list, [search that list's games](main-menu.md#searching-a-game-list) |
 | `MENU`, or a long press | Open the context menu |
-| `L1` / `R1` | Switch main menu tabs. In a console's game list, jump to the previous or next letter |
-| `L2` / `R2` | Jump to the previous or next letter on the [Games tab](main-menu.md#games-tab) and the Consoles, Collections and Tools tabs |
+| `L1` / `R1` | Switch main menu tabs. In a console's game list, jump to the previous or next letter; hold to keep going |
+| `L2` / `R2` | Jump to the previous or next letter on the [Games tab](main-menu.md#games-tab) and the Consoles, Collections and Apps tabs; hold to keep going |
 | `SELECT` + `Left` / `Right` | Switch the page to its previous or next [layout](main-menu.md#switching-layouts) |
 | `Left` / `Right` | In a game list drawn as a List, Minimal or a vertical Carousel, move a page. See [Game lists](main-menu.md#game-lists) |
 
@@ -496,18 +508,18 @@ window), there is no hint bar:
 
 ## Game-list context menu
 
-Press `MENU`, or long-press a game, for its context menu: Pin to Home, Add
-to collection, Hide game, Rename, Game Settings, Netplay, Fetch art or
-Change art, and Emulator. See [Context menus](main-menu.md#context-menus) for what each does
+Press `MENU`, or long-press a game, for its context menu: **Quick** has
+Netplay, Pin to Home, Game Settings and Fetch art or Change art, and
+**More** has the rest, such as Add to collection, Hide game, Rename and
+Emulator. See [Context menus](main-menu.md#context-menus) for what each does
 and where it shows.
 
 ??? info "More detail: menu order"
-    - A game with a save state starts the menu with **Play from start**.
-    - While the Netplay hint is hidden, or with touch alone, **Netplay**
-      comes next.
+    - A game with a save state starts **Quick** with **Play from start**.
+    - **Netplay** comes next, for a game that has it.
     - With the
       [Details icon](layouts.md#top-row)
-      hidden, **Details** joins the **Set up** items.
+      hidden, **Details** joins **More**.
     - With [Kids Mode](kids-mode.md) on, the menu offers play items only.
 
 ## In-game menu

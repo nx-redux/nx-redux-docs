@@ -54,6 +54,14 @@ the on-screen pad the **DISK** button does the same.
 | `X`, `Y` | Turbo `A`, turbo `B` (`TA` and `TB` on the on-screen pad). On by default; turn them off with **Turbo Enable** under **Options → Emulator → Input**. |
 | `R2` | Insert a coin (Vs. System games) |
 
+The emulator fires turbo `A` and `B` at its own speed. To fire them at the
+app's [Turbo Period and Turbo Duty Cycle](../controls-settings.md#turbo)
+instead, set **TA / TB Turbo** to **App** (**Emulator** is the default) on
+the console's or game's Turbo page: in the game's **Options → Controls →
+Turbo**, or in [Emulator Settings](../emulator-settings.md#turbo). That page
+has no **Toggle Turbo X** or **Toggle Turbo Y**, since `X` and `Y` are turbo
+already.
+
 ### Neo Geo Pocket / Color
 
 | Control | Neo Geo Pocket |
@@ -141,6 +149,11 @@ inserted; loose `(Disk 1 of 2)` files get an `.m3u`, as
 | `L2` | Open the PX68K menu (disk swap and options) |
 | `R2` | Show the on-screen keyboard |
 | `L3`, `R3` | Mouse buttons |
+
+What a game writes to its disks is kept when the disks are in a `.zip`: the
+changes are saved with the game's saves, and the zip stays as it is. A loose
+disk image is only read, so a save the game writes to it is not kept. Zip the
+disks of a game that saves to its own disk.
 
 There are no achievements: RetroAchievements doesn't support the X68000.
 

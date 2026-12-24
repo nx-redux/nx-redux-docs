@@ -86,7 +86,7 @@ Eight consoles have a second emulator, each with its own tag:
 | Sega SG-1000 | `SG1000` (PicoDrive), `GPGX` (Genesis Plus GX) |
 | Sega CD | `SEGACD` (PicoDrive), `GPGX` (Genesis Plus GX) |
 
-- For a whole console: **Tools → Settings → Emulation → Default
+- For a whole console: **Apps → Settings → Emulation → Default
   emulators**.
 - For one game: press `MENU` on it in a game list, or long-press it, and
   pick **Emulator**. This wins over the default.
@@ -206,7 +206,7 @@ slower, or not start, so it is something to try.
 
 To add a driver and use it for every Vulkan game:
 
-1. Open **Tools → Settings → Emulation → GPU driver**.
+1. Open **Apps → Settings → Emulation → GPU driver**.
 2. Choose **Add driver** and pick the driver's `.zip` file.
 3. Press `A` on the driver, or tap it, and choose **Use this driver**. Its
    row now says **In use**.

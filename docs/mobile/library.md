@@ -16,14 +16,15 @@ The app matches the files in an extra folder to a console by the folder's
 name or the file's extension. Anything left over lands in
 [Unassigned games](#unassigned-games) until you pick its console.
 
-The app never deletes a game. It moves games only inside the home folder,
-while **Move them into <home>/Roms** is on during setup. It never moves games
+The app never deletes a game. It moves games only inside the home folder:
+during setup, while **Move them into <home>/Roms** is on, and on a scan that
+finds games [outside a console folder](#plain-folders). It never moves games
 out of an extra folder.
 
 ??? info "More detail"
     During [first-run setup](getting-started.md#first-run-setup), the home
     folder's page offers **Move them into <home>/Roms** (on by default) when
-    some of its games are outside `Roms/`. An extra folder's page only says
+    some of its games are not in a console folder. An extra folder's page only says
     what it found.
 
     Files in an extra folder are matched to a console:
@@ -42,7 +43,7 @@ out of an extra folder.
 
 ## Settings → Library
 
-**Tools → Settings → Library** shows what the library holds and every folder
+**Apps → Settings → Library** shows what the library holds and every folder
 it reads, in one list.
 
 ![Settings, with Library open beside the sections: the counts with Rescan, Home folder, + Add ROM folder (selected), All files access, Microphone access, Saves and Android games](../assets/screenshots/mobile/settings-library.webp){ .nx-wide }
@@ -58,7 +59,6 @@ it reads, in one list.
 | **Saves** | Save formats, and export or import your saves. See [Saves](#saves). |
 | **Import BIOS** | Copy BIOS files in from a folder, files, a zip or RetroArch. See [Import BIOS](#import-bios). |
 | **Clear Download Play data** | Shows the space the games kept from DS and 3DS Download Play take. `A` asks, then deletes them; each downloads again the next time you join it. See [DS Download Play](local-wireless.md#ds-download-play). |
-| **Android games** | How many apps are in the Android console. Opens the picker. See [Launcher Mode & Android Games](launcher.md#android-games). |
 | **Unassigned games** | Only when some games have no console. Shows how many, and opens their list. See [Unassigned games](#unassigned-games). |
 | **Hidden games** | Only when some games are hidden. Shows how many, and opens their list: `A` on a game shows it again. |
 
@@ -157,13 +157,14 @@ the app.
       highlighted in the list.
     - When picking the home folder, a line under the title says what the
       folder is: **Empty folder**, **NX Redux folder**, or **Has other files:
-      games found in it will be sorted into Roms**. An SD card's root can be
-      the home folder; the phone's storage root has no **Use** button.
+      only games in its Roms folder will show** (first setup offers to sort
+      them instead). An SD card's root can be the home folder; the phone's
+      storage root has no **Use** button.
     - An export over a file of the same name asks **Replace <name>?** first.
 
 ## Import BIOS
 
-**Tools → Settings → Library → Import BIOS** copies BIOS files into your
+**Apps → Settings → Library → Import BIOS** copies BIOS files into your
 home folder's `Bios/<CONSOLE>/` folders, each under the name its emulator
 reads. You can still put them in `Bios/` by hand; see
 [BIOS files](emulators/index.md#bios-files).
@@ -215,7 +216,7 @@ why. `A` or `B` on **Done** goes back to Library.
 
 ## Unassigned games
 
-Games the app couldn't match to a console are listed under **Tools →
+Games the app couldn't match to a console are listed under **Apps →
 Settings → Library → Unassigned games**. The row shows only while there are
 some. They don't show on the main menu.
 
@@ -265,16 +266,37 @@ Roms/Dreamcast (DC)/
 ## Android games as a console
 
 Android games you add show as an **Android** console on the Consoles tab.
-Add them on first setup, or later in **Tools → Settings → Library →
-Android games**. See [Launcher Mode & Android Games](launcher.md).
+Add them on first setup, or later from **Apps → App Drawer**: press `MENU` on
+the app and pick **Add to Android games**. See
+[Launcher Mode & Android Games](launcher.md#android-games).
 
 ## Rescanning
 
 After adding or removing games outside the app, use **Rescan** in
-**Tools → Settings → Library**.
+**Apps → Settings → Library**.
 
 If you take out an SD card, the games from extra folders on it are left out
 until the card is back. Nothing is lost.
+
+### Games outside a console folder { #plain-folders }
+
+In the home folder, every console's games sit in a folder named
+`<Name (TAG)>`. Games you copy into a plain folder, such as `Roms/GBA/`, or
+straight into `Roms/`, are moved into their console's folder when you use
+**Rescan**. A notice says so, such as **Moved 3 games from Roms/GBA to
+Roms/Game Boy Advance (GBA)**. Scans the app starts itself never move them.
+
+??? info "More detail"
+    - The console comes from the folder's name or the file's extension, as
+      for an extra folder. A file the app can't place stays where it is.
+    - A game whose console folder already has a file of the same name stays
+      too, and so does one that needs its own folder, such as a PSP game's
+      `EBOOT.PBP`. The notice says how many could not be moved.
+    - A game's artwork, its name in `map.txt`, and its place in Recents and
+      your collections move with it.
+    - A plain folder left empty is removed.
+    - To keep a folder as it is, for another app for one, keep it outside
+      the home folder and add it as an extra folder.
 
 ??? info "More detail"
     - The app keeps the scanned library in an index, so it starts without
@@ -350,7 +372,7 @@ and `.userdata/` for the rest. Without All files access, they are in
 `Android/media/com.nxredux.mobile/`. See
 [Getting Started](getting-started.md#choose-a-home-folder).
 
-**Tools → Settings → Library → Saves** sets how saves are named, and copies
+**Apps → Settings → Library → Saves** sets how saves are named, and copies
 them out and back in:
 
 | Row | Values | Default | What it does |
@@ -363,7 +385,7 @@ them out and back in:
 
 A line under the page's title says where your saves are kept.
 
-**Tools → Settings → Library → Saves → Export saves** writes one zip of
+**Apps → Settings → Library → Saves → Export saves** writes one zip of
 your saves, states and slot pictures, which unzips onto a handheld card as it
 is.
 
@@ -376,7 +398,7 @@ Nothing in the app deletes a ROM.
 
 ### Import saves
 
-**Tools → Settings → Library → Saves → Import saves** copies saves into the
+**Apps → Settings → Library → Saves → Import saves** copies saves into the
 app. First-run setup offers the same choices on its **Bring your saves** step.
 
 | Option | Reads |
@@ -451,7 +473,8 @@ there, and each file it skipped, with the reason.
     - Pinned games, recents and play time are kept in the home folder's
       `.userdata/shared/`. Hidden games are kept in
       `.userdata/android/hidden.txt`, so they stay on this phone and don't
-      sync. Hidden games can be shown again from **Tools → Settings → Library → Hidden games**.
+      sync. Hidden games can be shown again from **Apps → Settings → Library →
+      Hidden games**.
     - Cores keep the battery save in memory while you play. The file in
       `Saves/<TAG>/` is updated after each save write and when you quit.
       Save states are kept per emulator, in `.userdata/shared/<TAG>-<core>/`.

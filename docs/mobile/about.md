@@ -1,6 +1,6 @@
 # System
 
-**Tools → Settings → System** is the last Settings section. It holds the
+**Apps → Settings → System** is the last Settings section. It holds the
 app-wide settings, the app's version and your device's details, and the
 licenses. The settings come first, then the **About** and **Licenses**
 groups:
@@ -18,7 +18,8 @@ groups:
 **Player name** is the name games show for you, such as in local
 multiplayer. Until you set one, it is your device's name. Press `A` on the
 row to type a new one, up to 10 characters, with the
-[keyboard](#keyboard). Clear it to go back to the device's name.
+[keyboard](#keyboard). Emoji are left out, since the consoles can't show
+them. Clear it to go back to the device's name.
 
 | Console | Where the name shows |
 | --- | --- |

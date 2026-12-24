@@ -65,7 +65,7 @@ A wired display never gets this question. Change the answer any time in
 ## The main menu
 
 With a second screen in use, everything you do in the main menu happens on
-the bottom screen: the tabs, game lists, Tools, Settings, the Apps drawer
+the bottom screen: the tabs, game lists, tools, Settings, the App Drawer
 and every prompt. The top screen follows what you highlight.
 
 - **A game**, in a game list, on the Games tab, on Home or in the
@@ -112,6 +112,8 @@ the shelf to start it.
       the **N games** counts, since the top screen shows them. A vertical
       **Carousel** or **Backdrop** runs across the screen instead, and the
       vertical layouts are not offered.
+    - The **Apps** tab as a **Grid** keeps the selected app's name above its
+      tiles, since the top screen doesn't show it.
     - The [Details panel](main-menu.md#details-panel) opens on the
       bottom screen: from the info icon, from the game's context menu, or
       with a tap on the achievements on the top screen.
@@ -128,7 +130,7 @@ the shelf to start it.
 
 With a second screen in use, each screen can hold one app, so you can watch
 a video on the top screen and play an Android game on the bottom one. This
-covers apps in **Tools**, tools pinned to Home, and
+covers apps in the **Apps** tab, apps pinned to Home, and
 [Android games](launcher.md).
 
 - **The first app opens on the top screen.** The menu stays on the bottom
@@ -175,13 +177,13 @@ Each action names its app, such as **Close Netflix**.
       in the background.
     - After a game that took the top screen, the menu has it again.
     - The **Top screen** button shows on a touchscreen only.
-    - Highlighting **Apps** in Tools shows nothing on the top screen. `A`
+    - Highlighting **App Drawer** shows nothing on the top screen. `A`
       opens it on the bottom screen, like any other tool.
     - Opening the app that is already on the top screen keeps it there.
 
 ## Settings
 
-**Tools → Settings → Second screen** has the system-wide settings. The
+**Apps → Settings → Second screen** has the system-wide settings. The
 **Second screen** section, between **Controls** and **System**, shows only
 while a second screen is connected.
 
@@ -326,11 +328,11 @@ The tab is a grid of tiles. Your
 
 | Shortcut | Shows when | What it does |
 | --- | --- | --- |
-| Your touch buttons | Always | **Save** and **Load** by default, each naming its slot, such as **Slot 2**. A tile works as its button on the pad does: a hold action runs while you hold the tile. |
+| Your touch buttons | Always | **Save** and **Load** until you set your own, each naming its slot, such as **Slot 2**. A tile works as its button on the pad does: a hold action runs while you hold the tile. |
 | **Swap disc** | A game with more than one disc | Puts the next disc in. The tile shows the disc in use, such as `1/2`. |
 | **Fast forward** | Always | Turns fast forward on or off. Filled while on. |
 | **Rewind** | The console's [Rewind](in-game-menu.md#options) is on | Turns rewind on or off. Filled while on. |
-| **Mic** | A Nintendo DS or 3DS game | Shows or hides the pad's mic button, for every DS and 3DS game. Filled while shown. See [Microphone](emulators/nintendo-ds.md#microphone). |
+| **Mic** | A Nintendo DS or 3DS game | Shows or hides the pad's mic button, for this game. Filled while shown. See [Microphone](emulators/nintendo-ds.md#microphone). |
 | **Reset** | Always | Restarts the game. It asks first. |
 
 Under the tiles, a strip shows your save-state slots, each with its

@@ -2,7 +2,7 @@
 
 NX Redux uses [libretro](https://www.libretro.com/)'s cheat
 collection, and [PCSX2](https://pcsx2.net/)'s game patches for the
-PlayStation 2. Download them once from **Tools → Cheats & Patches**, then turn
+PlayStation 2. Download them once from **Apps → Cheats & Patches**, then turn
 cheats on and off on the **Cheats** tab of a game's
 [in-game menu](in-game-menu.md#cheats). PS2 patches and cheats work
 differently: see [PlayStation 2](#playstation-2).
@@ -12,7 +12,7 @@ Patches is part of the app.
 
 ## Downloading the cheats
 
-Open **Tools → Cheats & Patches** and choose **Download (about 39 MB)**.
+Open **Apps → Cheats & Patches** and choose **Download (about 39 MB)**.
 
 - You need about 400 MB of free space. With less, it stops with **Not enough
   space (needs about 400 MB free)**.
@@ -43,7 +43,7 @@ Dolphin's own codes instead. Its 60 FPS and widescreen codes are on the
 With the cheats installed, the page offers **Check for updates** and
 **Remove**.
 
-![Tools → Cheats & Patches, installed: 28 systems, 29974 files, the last update's date, and Check for updates and Remove](../assets/screenshots/mobile/cheat-database.webp){ .nx-wide }
+![Apps → Cheats & Patches, installed: 28 systems, 29974 files, the last update's date, and Check for updates and Remove](../assets/screenshots/mobile/cheat-database.webp){ .nx-wide }
 
 - **Check for updates** downloads again only when libretro's cheats or
   PCSX2's patches have changed, or when the app now has cheats for systems
@@ -120,7 +120,7 @@ Nintendo 3DS and Atari 2600.
 ![The in-game menu's Cheats tab on Alleyway, with Infinite time in bonus room turned On](../assets/screenshots/mobile/in-game-cheats.webp){ .nx-wide }
 
 If no cheat file matches the game, the tab says **No cheats for this game.**
-and how to add some: download them with **Tools → Cheats & Patches**, or add a
+and how to add some: download them with **Apps → Cheats & Patches**, or add a
 RetroArch `.cht` file to the game's `Cheats/<TAG>/` folder.
 
 The tab is hidden while the game is linked to another device: in a netplay

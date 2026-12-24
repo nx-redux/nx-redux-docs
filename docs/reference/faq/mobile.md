@@ -94,7 +94,7 @@ There is nothing to set up. See
 
 ## Can I sync saves with my handheld?
 
-Yes. **Tools → Device Sync** carries saves and save states between the phone
+Yes. **Apps → Device Sync** carries saves and save states between the phone
 and an NX Redux handheld, over Wi-Fi or a USB-C cable. Update the handheld to
 the latest NX Redux first. ROMs sync too when you turn them on, with
 **All files access** allowed. See [Device Sync](../../mobile/device-sync.md).
@@ -124,7 +124,7 @@ Yes. **Button Mapping** binds each console button to a controller key, for
 a whole console or one game. Open it from the in-game menu's
 [Options](../../mobile/in-game-menu.md#options) **→ Controls**, from
 **Game Settings** in a game's context menu, or for the console from
-**Tools → Settings → Emulation → Default settings**. See
+**Apps → Settings → Emulation → Default settings**. See
 [Button Mapping](../../mobile/controls.md#button-mapping).
 
 Out of the box, face buttons go by the letter each key sends: your
@@ -146,7 +146,7 @@ wrong thing, bind it in
 
 ## Can I move or resize the on-screen buttons?
 
-Yes. **Tools → Settings → Appearance → Button layout** moves and resizes
+Yes. **Apps → Settings → Appearance → Button layout** moves and resizes
 the button groups of each console's pad skin. In a game, the same editor is
 **Adjust buttons** in the in-game menu's **Options → Controls**. See
 [Button layout](../../mobile/controls-settings.md#button-layout).
@@ -158,7 +158,7 @@ turn [Pad skin](../../mobile/appearance.md#pad-skin) off.
 
 Yes. Search, rename, sign-ins and every other text prompt use NX Redux's own
 keyboard, which works with the d-pad or touch. To use your phone's keyboard
-instead, for a password manager or swipe typing, set **Tools → Settings →
+instead, for a password manager or swipe typing, set **Apps → Settings →
 System → Keyboard** to **Android**. See
 [Keyboard](../../mobile/about.md#keyboard).
 
@@ -186,7 +186,8 @@ follows it. NX Redux has no text size setting of its own. See
 
 ## Where does the game artwork come from?
 
-The app fetches it. Open **Tools → Artwork** and pick **Fetch missing art**,
+The app fetches it. Open **Apps → Artwork & Metadata** and pick
+**Fetch missing details**,
 or **Fetch by console**. To fetch one game, press `MENU` on it and pick
 **Fetch art**, or **Change art** once it has art, to pick the pictures you
 like. See [Artwork](../../mobile/artwork.md).
@@ -197,7 +198,7 @@ like. See [Artwork](../../mobile/artwork.md).
       you put there yourself is used too.
     - Resting on a game in a list also fetches its missing art in the
       background. Turn that off with **Fetch art and info when browsing**
-      in **Tools → Artwork → Settings**.
+      in **Apps → Artwork & Metadata → Settings**.
 
 ## Where do a game's genre, year and publisher come from?
 
@@ -219,14 +220,15 @@ works without an account, on an allowance shared with other players.
 - **TheGamesDB** and **SteamGridDB** are only used with your own free API
   key.
 
-Set them in **Tools → Artwork → Settings**. See
+Set them in **Apps → Artwork & Metadata → Settings**. See
 [Artwork](../../mobile/artwork.md).
 
 ## Can I use the app as my home screen?
 
-Yes. Turn on **Use as home screen** in **Tools → Settings → System**. The
+Yes. Turn on **Use as home screen** in **Apps → Settings → System**. The
 phone's Home key then brings you back to the app's **Home** tab. You can also
-open any Android app from **Tools → Apps**, and add apps to **Tools**. See
+open any Android app from **Apps → App Drawer**, and add apps to the
+**Apps** tab. See
 [Launcher Mode & Android Games](../../mobile/launcher.md).
 
 ## Why do Android games have no play time?
@@ -253,12 +255,12 @@ as an unfolded Fold held sideways, some pages split into two panes. See
 ## I removed my SD card and some games disappeared
 
 Games from a folder on a card that is not mounted are left out until the card
-is back. **Tools → Settings → Library** marks the folder **Not available**. Nothing is lost. See
-[Library & ROM folders](../../mobile/library.md).
+is back. **Apps → Settings → Library** marks the folder **Not available**.
+Nothing is lost. See [Library & ROM folders](../../mobile/library.md).
 
 ## How do I use Kids Mode, and what if I forget the PIN?
 
-**Tools → Settings → Kids Mode** opens games only in the play times you
+**Apps → Settings → Kids Mode** opens games only in the play times you
 set, behind a 6-digit PIN. Outside them your child sees large tiles of the
 apps you allowed. It needs NX Redux as the home screen.
 
@@ -269,7 +271,7 @@ cleared; your play times and allowed apps stay. See
 
 ## How do I send a log with a bug report?
 
-Turn on **Tools → Settings → System → Debug log**, then repeat the
+Turn on **Apps → Settings → System → Debug log**, then repeat the
 problem. The app writes a log file each time it or a game starts, to the
 `Logs` folder in your home folder, such as
 `20261109-203153-game-PS2-armsx2.log`. Attach that file to your report. No
@@ -278,7 +280,7 @@ computer is needed. See
 
 ## Will a still picture burn into my OLED screen?
 
-**Screen care** guards against it, and is on by default in **Tools →
+**Screen care** guards against it, and is on by default in **Apps →
 Settings → System**. Everything on screen shifts by a tiny step every 2
 minutes, and a game left alone dims after 5 minutes without input. See
 [Screen care](../../mobile/about.md#screen-care).

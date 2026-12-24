@@ -1,6 +1,6 @@
 # Menu Layouts
 
-**Tools → Settings → Layouts** sets each main menu tab's layout and its
+**Apps → Settings → Layouts** sets each main menu tab's layout and its
 options, hides tabs, shelves and parts of the page title, picks what shows
 about a game, and sets the top row, the button hints and the Game
 Switcher. For what each layout looks like, see [Main Menu](main-menu.md).
@@ -19,7 +19,8 @@ on a group to open its page, and `B` to come back.
 | [**Games**](#games-tab) | The game lists' layout (**Backdrop** for a Carousel with Backdrop on), or **Hidden** |
 | [**Consoles**](#consoles) | The Consoles tab's layout, or **Hidden** |
 | [**Collections**](#collections) | The Collections tab's layout, or **Hidden** |
-| [**Tools**](#tools) | The Tools tab's layout, or **Hidden** |
+| [**Apps**](#tools) | The Apps tab's layout, or **Hidden** |
+| [**Widgets**](#widgets) | **Shown**, **Locked** or **Hidden** |
 | **Every page** | |
 | [**Top row**](#top-row) | **Show**, **Hide** or **Custom** |
 | [**Button hints**](#page-title-and-button-hints) | **Show** or **Hide** |
@@ -93,7 +94,7 @@ list: a console's, a collection's, search results and Recent.
 | [**Backdrop**](#backdrop-art) | On, Off | On | Layout Carousel |
 | **Art type** | Square art, Landscape art | Square art | Layout Grid |
 | [**List art**](#list-art) | Screenshot, Mix, 3D box art, 2D box art, Wheel, None | Screenshot | Layout List |
-| [**Page title**](#page-title-and-button-hints): **Console**, **Name**, **Count** | Show, Hide | Show | Always |
+| [**Page title**](#page-title-and-button-hints): **Console**, **Name**, **Count** | Show, Hide | **Console** and **Name** Show, **Count** Hide | Always |
 | [**Info**](#game-info): **Details**, **Description**, **Achievements**, **Play time** | Show, Hide | Show | On a phone's single screen |
 
 ??? info "More detail"
@@ -165,7 +166,7 @@ See [Artwork](artwork.md#where-each-image-shows) for every place.
 | **Layout** | List, Grid, Carousel, Minimal | Carousel | While Consoles is visible |
 | [**Orientation**](main-menu.md#orientation) | Horizontal, Vertical | Horizontal | Layout Carousel |
 | [**Background**](#consoles-background) | Controller, Background, None | Controller | Layout List or Carousel |
-| [**Page title**](#page-title-and-button-hints): **Name**, **Count** | Show, Hide | Show | While Consoles is visible |
+| [**Page title**](#page-title-and-button-hints): **Name**, **Count** | Show, Hide | **Name** Show, **Count** Hide | While Consoles is visible |
 
 ### Background { #consoles-background }
 
@@ -188,23 +189,92 @@ What shows with the consoles in the List and Carousel layouts:
 | --- | --- | --- | --- |
 | [**Visible**](#showing-and-hiding-tabs) | Show, Hide | Show | Always |
 | **Layout** | List, Grid, Carousel, Minimal | Minimal | While Collections is visible |
-| [**Page title**](#page-title-and-button-hints): **Name**, **Count** | Show, Hide | Show | While Collections is visible |
+| [**Page title**](#page-title-and-button-hints): **Name**, **Count** | Show, Hide | **Name** Show, **Count** Hide | While Collections is visible |
 
-## Tools
+## Apps { #tools }
 
 | Row | Values | Default | Shows |
 | --- | --- | --- | --- |
 | [**Visible**](#showing-and-hiding-tabs) | Show, Hide | Show | Always |
-| **Layout** | List, Grid, Carousel, Minimal | Grid | While Tools is visible |
-| [**Page title**](#page-title-and-button-hints): **Name**, **Count** | Show, Hide | Show | While Tools is visible |
+| **Layout** | List, Grid, Carousel, Minimal | Grid | While Apps is visible |
+| [**Page title**](#page-title-and-button-hints): **Name**, **Count** | Show, Hide | **Name** Show, **Count** Hide | While Apps is visible |
 | [**App icons**](launcher.md#app-icons) | Original, Minimal | Original | Always |
+
+## Widgets
+
+The Widgets page holds Android widgets from the apps on your device, such as
+a clock, a calendar or your music player. It sits to the left of Home, and
+is off until you turn it on here.
+
+| Row | Values | Default |
+| --- | --- | --- |
+| **Visible** | Show, Hide | Hide |
+| **Lock** | On, Off | Off |
+
+- **Lock** set to **On** keeps your widgets as they are: a long press and
+  `Y` don't open Edit, so nothing is moved, resized or removed by
+  accident. An empty page can still get its first widget.
+- **Open the page** with `L1`, `Left` or a swipe from Home, as for any
+  [tab](main-menu.md#tabs), or go right past the last tab. It has no top row
+  and no word among the tabs. The app never opens on it.
+
+### Adding widgets
+
+An empty page reads **Add widgets from the apps installed on this device.**
+
+1. Press `A`, or tap **Add widget**.
+2. Pick an app. Each one shows how many widgets it has, and opens to a
+   picture of each with its name and its size, such as **2 × 1**.
+3. Pick a widget. Android may ask to allow it first, and some widgets open
+   a setup page of their own.
+
+The page is then in Edit, with the new widget selected. To add more, press
+`Y` **Edit**, then `X` **Add widget**.
+
+### With a controller or the pad
+
+| Button | What it does |
+| --- | --- |
+| D-pad | Move between the widgets |
+| `A` **Open** | Open the widget's app |
+| `Y` **Edit** | Change the page |
+
+In Edit, `A` **Select** opens the widget's menu, `X` **Add widget** adds one
+and `B` **Done** ends Edit. The menu has:
+
+- **Move**: `Left` / `Up` move the widget earlier on the page, `Right` /
+  `Down` later. `A` ends the move.
+- **Size**: `Left` / `Right` change its width, `Up` / `Down` its height. `A`
+  ends it.
+- **Remove** takes it off the page.
+
+The buttons inside a widget work by touch only.
+
+### By touch
+
+- Tap a widget to select it. Your next taps go to the widget itself.
+- Long-press anywhere on the page to edit. Drag a widget to move it, or drag
+  a handle on the left, right or bottom edge to resize it. The cross at its
+  corner removes it, and the floating **+** adds one.
+- Tap outside the widgets to end Edit.
+
+??? info "More detail"
+    - The **Widgets** row is left out on a device without Android widgets.
+    - The page is hidden in [Kids Mode](kids-mode.md), and while the menu is
+      on a [second screen](dual-screen.md).
+    - Hiding the page keeps its widgets for when you show it again.
+    - Uninstall an app and its widgets leave the page.
+    - Your widgets stay on this device: Android's backup doesn't bring them
+      to another one.
 
 ## Page title and button hints
 
-Each tab's **Page title** group shows or hides the parts of the line under
-the top row: the selected game's **Console**, the page's **Name** and its
-**Count**. A hidden part is left out and the rest closes up; the line goes
-only when all of it is hidden.
+Each tab's **Page title** group shows or hides the parts of the line under the
+top row: the selected game's **Console**, the page's **Name** and its
+**Count**. **Count** is hidden by default. It is the selected game's place in
+a list and on the Apps tab, such as **3 / 15**, and the number of games on
+Consoles and Collections. A hidden part is left out and the rest closes up;
+the line goes only when all of it is hidden.
 
 In a console's game list the console's name stands in the top row. It
 follows the Games tab's **Console**, not [Tab name](#top-row); a
@@ -213,8 +283,8 @@ collection's name follows **Tab name**.
 **Button hints** (on the Layouts page) set to **Hide** removes the hints
 from the main menu's bottom row and the game lists. Hints share that row
 with Home's pinned tools, and the row is dropped when it has nothing to
-show. Other screens, such as Settings and the in-game menu, keep their
-hints.
+show. The Game Switcher and the Widgets page follow it too. The apps,
+Settings and the in-game menu always keep their hints.
 
 When a bar has more hints than fit, `A` **Select** and `B` **Back** are
 dropped first, since those buttons do what you'd expect.
@@ -308,10 +378,10 @@ Set a tab's row to **Hide** to take it out of the tab row. Hide all of them
 for a Home-only menu.
 
 A hidden tab is still one press away, and so is Settings, which lives in
-Tools:
+Apps:
 
 - Press `MENU` on any item of the main menu. After the item's own options,
-  the menu offers **Games**, **Consoles**, **Collections** and **Tools**
+  the menu offers **Games**, **Consoles**, **Collections** and **Apps**
   for each tab that is hidden and has something in it.
 - Or touch and hold the tab row (or the **NX Redux** title).
 
@@ -342,10 +412,11 @@ underneath, where you left it.
 default. It asks first: `A` resets, `B` keeps everything.
 
 ??? info "More detail: what it resets"
-    Every tab shown (Games too), each tab's layout, orientation and art
-    rows, the shelves, **Stats**, the Consoles **Background**, every
-    **Page title**, **Info** and **Top row** row, **Button hints**,
-    **Netplay hint** and the Game Switcher's **Layout**.
+    Every tab shown (Games too), the [Widgets](#widgets) page hidden with its
+    **Lock** off (your widgets are kept), each tab's layout, orientation and
+    art rows, the shelves, **Stats**, the Consoles **Background**, every
+    **Page title**, **Info** and **Top row** row, **Button hints**, **Netplay
+    hint** and the Game Switcher's **Layout**.
 
 ??? info "Games without artwork"
     A game with no screenshot or box art gets a generated abstract picture,
