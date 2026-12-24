@@ -226,7 +226,8 @@ On touch, tap a tab to show it, tap a picture to use it, and tap beside the
 panel to close it.
 
 **Delete** asks first, such as **Delete the 3D box?** Once deleted, a fetch
-leaves that kind empty until you pick a picture for it here.
+leaves that kind empty until you pick a picture for it here. A game whose
+**2D box** you deleted can still get a 3D one.
 
 ??? info "More detail: small previews, and picks that stay"
 

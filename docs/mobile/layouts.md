@@ -283,8 +283,8 @@ collection's name follows **Tab name**.
 **Button hints** (on the Layouts page) set to **Hide** removes the hints
 from the main menu's bottom row and the game lists. Hints share that row
 with Home's pinned tools, and the row is dropped when it has nothing to
-show. Other screens, such as Settings and the in-game menu, keep their
-hints.
+show. The Game Switcher and the Widgets page follow it too. The apps,
+Settings and the in-game menu always keep their hints.
 
 When a bar has more hints than fit, `A` **Select** and `B` **Back** are
 dropped first, since those buttons do what you'd expect.

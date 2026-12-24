@@ -122,8 +122,9 @@ and `SELECT` for the Game Switcher. The first game list, or the
 [Games](#games-tab) tab, shows **Game list tips**: `Y` for
 [Netplay](netplay.md) and `X` for the game's achievements.
 
-**Got it** (`A`) closes a tip until the next time the app starts. **Don't
-show again** (`B`) closes it for good.
+**Got it** (`A`, or `B`) closes a tip until the next time the app starts.
+**Don't show again** closes it for good: press `Right` to select it, then
+`A`.
 
 ![The Tips dialog over the Minimal Home: MENU for the highlighted item's menu, a line for a controller with no MENU button, START searches your games and SELECT opens the Game Switcher, with Got it selected and Don't show again](../assets/screenshots/mobile/main-menu-tips.webp){ .nx-wide }
 

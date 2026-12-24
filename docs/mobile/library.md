@@ -16,14 +16,15 @@ The app matches the files in an extra folder to a console by the folder's
 name or the file's extension. Anything left over lands in
 [Unassigned games](#unassigned-games) until you pick its console.
 
-The app never deletes a game. It moves games only inside the home folder,
-while **Move them into <home>/Roms** is on during setup. It never moves games
+The app never deletes a game. It moves games only inside the home folder:
+during setup, while **Move them into <home>/Roms** is on, and on a scan that
+finds games [outside a console folder](#plain-folders). It never moves games
 out of an extra folder.
 
 ??? info "More detail"
     During [first-run setup](getting-started.md#first-run-setup), the home
     folder's page offers **Move them into <home>/Roms** (on by default) when
-    some of its games are outside `Roms/`. An extra folder's page only says
+    some of its games are not in a console folder. An extra folder's page only says
     what it found.
 
     Files in an extra folder are matched to a console:
@@ -276,6 +277,26 @@ After adding or removing games outside the app, use **Rescan** in
 
 If you take out an SD card, the games from extra folders on it are left out
 until the card is back. Nothing is lost.
+
+### Games outside a console folder { #plain-folders }
+
+In the home folder, every console's games sit in a folder named
+`<Name (TAG)>`. Games you copy into a plain folder, such as `Roms/GBA/`, or
+straight into `Roms/`, are moved into their console's folder when you use
+**Rescan**. A notice says so, such as **Moved 3 games from Roms/GBA to
+Roms/Game Boy Advance (GBA)**. Scans the app starts itself never move them.
+
+??? info "More detail"
+    - The console comes from the folder's name or the file's extension, as
+      for an extra folder. A file the app can't place stays where it is.
+    - A game whose console folder already has a file of the same name stays
+      too, and so does one that needs its own folder, such as a PSP game's
+      `EBOOT.PBP`. The notice says how many could not be moved.
+    - A game's artwork, its name in `map.txt`, and its place in Recents and
+      your collections move with it.
+    - A plain folder left empty is removed.
+    - To keep a folder as it is, for another app for one, keep it outside
+      the home folder and add it as an extra folder.
 
 ??? info "More detail"
     - The app keeps the scanned library in an index, so it starts without

@@ -112,6 +112,8 @@ the shelf to start it.
       the **N games** counts, since the top screen shows them. A vertical
       **Carousel** or **Backdrop** runs across the screen instead, and the
       vertical layouts are not offered.
+    - The **Apps** tab as a **Grid** keeps the selected app's name above its
+      tiles, since the top screen doesn't show it.
     - The [Details panel](main-menu.md#details-panel) opens on the
       bottom screen: from the info icon, from the game's context menu, or
       with a tap on the achievements on the top screen.

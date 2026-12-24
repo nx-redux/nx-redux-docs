@@ -30,13 +30,16 @@ The first time, a short **Kids Mode setup** follows:
    closed. Pick at least one: **Continue** stays off until you do.
 3. **Play times.** One row per day, each **Locked** or a time range. Open a
    day to change it. See [Play times](#play-times).
-4. **Usage access.** **Grant** opens Android's page; turn NX Redux on there
+4. **Notifications.** Only when a day has a play time, and only where
+   Android asks for it. **Grant** lets the warning reach your kid in any
+   app, ten minutes before games close.
+5. **Usage access.** **Grant** opens Android's page; turn NX Redux on there
    and come back. It lets NX Redux send your kid back from apps that aren't
    allowed. **Skip** goes on without it.
-5. **Alarms & reminders.** Only where Android asks for it. **Grant** lets
+6. **Alarms & reminders.** Only where Android asks for it. **Grant** lets
    the warning and the lock come on time; without it they can come a few
    minutes late.
-6. **Use as home screen.** Required: Kids Mode only turns on while NX Redux
+7. **Use as home screen.** Required: Kids Mode only turns on while NX Redux
    is the home app. Choose **Use as home screen** and say yes to Android's
    question. This step is skipped when NX Redux is the home app already.
    See [Use as home screen](launcher.md#use-as-home-screen).
@@ -175,9 +178,8 @@ time and an unlock overlap, games close at the later of the two ends.
 ### The full menu
 
 While you have the full menu, an amber bar sits above every page: **Back to
-Kids Mode** on the left, **Kids Mode is active** on the right. The tab row
-keeps your kid's **Apps** tab, just before your own **Apps** tab with the
-tools and Settings.
+Kids Mode** on the left, **Kids Mode is active** on the right. The **Apps**
+tab is your own, with the tools and Settings.
 
 ![The full menu in Kids Mode: the amber bar with Back to Kids Mode and Kids Mode is active above Home, and Home, Games, Consoles, Apps and Tools tabs](../assets/screenshots/mobile/kids-parent-bar.webp){ .nx-wide }
 

@@ -243,7 +243,7 @@ in your file manager to see it. See [Saves](library.md#saves).
       files, the picker says games found in it will be sorted into `Roms`.
     - When the folder already holds games, the next page says **Found N
       games in** the folder, a line per console.
-    - Games outside `Roms/`, and a console split over two folders, are tidied
+    - Games not in a console folder, and a console split over two folders, are tidied
       into `Roms/` while **Move them into …/Roms** is on (the default). The
       switch shows only when there is something to tidy.
 
