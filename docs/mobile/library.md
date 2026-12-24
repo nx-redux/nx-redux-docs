@@ -156,8 +156,9 @@ the app.
       highlighted in the list.
     - When picking the home folder, a line under the title says what the
       folder is: **Empty folder**, **NX Redux folder**, or **Has other files:
-      games found in it will be sorted into Roms**. An SD card's root can be
-      the home folder; the phone's storage root has no **Use** button.
+      only games in its Roms folder will show** (first setup offers to sort
+      them instead). An SD card's root can be the home folder; the phone's
+      storage root has no **Use** button.
     - An export over a file of the same name asks **Replace <name>?** first.
 
 ## Import BIOS
