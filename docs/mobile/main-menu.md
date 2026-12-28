@@ -53,7 +53,7 @@ dropped when it has nothing to show.
 | [**Apps**](#tools) | The built-in tools, Settings included, the App Drawer and the Android apps you added |
 
 - **Switch tabs** with `L1` / `R1`, tap a tab, or swipe the page sideways.
-  `Left` / `Right` switch tabs too.
+  `Left` / `Right` switch tabs too, in layouts they do not scroll.
 - An empty tab, such as Collections before you make one, is left out.
   Games and Consoles show once the library has games.
 - You can hide any tab in [Layouts](layouts.md#showing-and-hiding-tabs).
@@ -62,13 +62,12 @@ dropped when it has nothing to show.
 
 ??? info "More detail"
     - The tab order wraps around.
-    - `Left` / `Right` switch tabs:
-        - in List and Minimal, and in a Vertical Carousel, always;
-        - in a Grid, from the first or last column of a row (the d-pad
-          moves along the row first);
-        - in a Horizontal Carousel, when you push past the first or last
-          item;
-        - on Home, when you push past the left or right edge.
+    - `Left` / `Right` switch tabs in List and Minimal, and in a Vertical
+      Carousel. Where they scroll, they never leave the tab:
+        - in a Horizontal Carousel, a press past the first or last item goes
+          round to the other end; a held button stops there;
+        - in a Grid, on Home's pinned tools and on the Widgets page, they
+          stop at the end.
     - Holding `Left` / `Right` never runs on through the tabs: each switch
       takes a fresh press.
     - Swiping sideways switches tabs in List, Minimal and Grid. The page
@@ -237,7 +236,7 @@ The same games in one row, drawn as a game list's
 
 | Button | What it does |
 | --- | --- |
-| `Left` / `Right` | Move along the carousel. Past either end, switch tab |
+| `Left` / `Right` | Move along the carousel. It goes round at either end; a held button stops at the end |
 | `Up` / `Down` | In a vertical carousel, move along it; `Down` past its end goes to the pinned tools |
 
 ### Minimal
@@ -291,7 +290,7 @@ it has a game list's [title icons](#title-icons).
 | --- | --- |
 | `L1` / `R1` | Switch tabs |
 | `L2` / `R2` | Jump to the first game of the previous or next letter. Hold it to keep going |
-| `Left` / `Right` | Switch tabs, as on the other tabs |
+| `Left` / `Right` | Switch tabs in List, Minimal and a vertical Carousel. In a Grid or a horizontal Carousel, move along the row |
 | `A` **Resume** / **Open** | Launch the game |
 | `X` **Details** | Open the [Details panel](#details-panel) |
 | `Y` **Netplay** | Play the game with another device, for games that have [netplay](netplay.md) |
@@ -314,9 +313,6 @@ like the other [hidden tabs](#hidden-tabs).
       [Android console](launcher.md#the-android-console).
     - With Button hints on, the hints sit in the bottom row: **Options**,
       **Netplay**, **Details**, then `R2` **Jump**.
-    - `Left` / `Right` switch tabs as on any tab: always in List, Minimal
-      and a vertical Carousel, past the ends of a row in a
-      horizontal one, and from the first or last column in a Grid.
     - The highlight follows the game through a rescan, a hide or a newly
       added Android game.
 
@@ -364,8 +360,8 @@ selected one is lit, with a ring round its tile; its name sits at the top.
 
 ![Consoles tab in Grid style: console logos on tiles, Arcade selected with a ring and "Arcade · 1 game" at the top, the others in grey](../assets/screenshots/mobile/consoles-grid.webp)
 
-- `Up` / `Down` move a row, `Left` / `Right` along it. From the first or
-  last column, `Left` / `Right` switch tab.
+- `Up` / `Down` move a row, `Left` / `Right` along it, stopping at its
+  ends.
 - Swipe up and down to scroll, sideways to switch tab.
 
 ??? info "More detail: rows and columns"
@@ -588,7 +584,8 @@ at the first and last game. Hold either one to keep going.
       collection, Hidden games and search results aren't in name order, so
       there they do nothing. On the main menu's tabs `L2` / `R2` jump
       instead.
-    - In Grid and in a horizontal Carousel, `Left` / `Right` move one game.
+    - In Grid and in a horizontal Carousel, `Left` / `Right` move one game. A
+      Carousel goes round at either end; a held button stops there.
     - `L1` from inside a letter goes to the start of the letter before it,
       as on the handheld.
 
