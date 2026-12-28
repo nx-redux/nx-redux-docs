@@ -107,13 +107,17 @@ The usual suspects, in order:
    the [BIOS checklist](../../handheld/emulators/index.md#bios-checklist) for yours.
 2. **Arcade games** — wrong romset version or missing BIOS/parent zip; see
    the [Arcade page](../../handheld/emulators/arcade.md).
-3. **The logs** — every emulator writes a log to
-   `.userdata/<platform>/logs/<TAG>.txt` on the SD card (e.g.
+3. **The logs** — turn on
+   [Debug logging](../../handheld/settings/developer.md#debug-logging)
+   (off by default), then start the game again. Every emulator now writes a
+   log to `.userdata/<platform>/logs/<TAG>.txt` on the SD card (e.g.
    `.userdata/tg5040/logs/GBA.txt`). The last lines usually name the
    problem.
 
 ## Where do I report bugs or ask questions?
 
 On the [NX Redux GitHub repository](https://github.com/nx-redux/nx-handheld)
-via Issues. For emulator problems, attach the matching log file from
+via Issues. For emulator problems, turn on
+[Debug logging](../../handheld/settings/developer.md#debug-logging), repeat
+the problem and attach the matching log file from
 `.userdata/<platform>/logs/` — it makes issues much faster to diagnose.
